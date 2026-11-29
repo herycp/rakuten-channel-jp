@@ -2,6 +2,7 @@ name: Rotate Rakuten H-7 to H+1 XMLTV EPG
 
 on:
   schedule:
+    # Berjalan tiap 6 jam untuk merotasi jendela H-7..H+1 dan menyegarkan EPG + VOD
     - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
@@ -13,6 +14,10 @@ on:
         description: "Jumlah worker paralel VOD (default: 16)"
         required: false
         default: "16"
+      no_vod_cache:
+        description: "Abaikan cache VOD dan ambil ulang semua dari API? (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -34,6 +39,8 @@ jobs:
         run: |
           ANCHOR="${{ inputs.anchor_date || '' }}"
           WORKERS="${{ inputs.workers || '16' }}"
+          NO_CACHE="${{ inputs.no_vod_cache || 'false' }}"
+
           ARGS=(
             --past-days 7
             --future-days 1
@@ -46,19 +53,34 @@ jobs:
             --out-xml epg.xml
             --out-gz epg.xml.gz
           )
+
           if [ -n "$ANCHOR" ]; then
             ARGS+=(--anchor-date "$ANCHOR")
           fi
+
+          if [ "$NO_CACHE" = "true" ]; then
+            ARGS+=(--no-vod-cache)
+          fi
+
           python scripts/generate_xmltv.py "${ARGS[@]}"
+
+          # Pastikan kedua file output benar-benar terbentuk sebelum tahap git add
+          test -s epg.xml
+          test -s epg.xml.gz
+          ls -lh epg.xml epg.xml.gz
 
       - name: Commit and push rotated EPG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add epg.xml epg.xml.gz data/epg_cache
+
+          mkdir -p data/epg_cache
+          git add -A epg.xml epg.xml.gz data/epg_cache
+
           if git diff --staged --quiet; then
             echo "Tidak ada perubahan pada EPG."
           else
             git commit -m "chore: rotate H-7..H+1 Rakuten XMLTV EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi
