@@ -1,0 +1,106 @@
+name: Daily Rakuten EPG & M3U (04:00 WIB)
+
+on:
+  schedule:
+    # 04:00 WIB (UTC+7) = 21:00 UTC
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      anchor_date:
+        description: "Tanggal acuan YYYY-MM-DD (kosongkan untuk hari ini JST)"
+        required: false
+        default: ""
+      workers:
+        description: "Jumlah worker paralel VOD (default: 16)"
+        required: false
+        default: "16"
+      no_vod_cache:
+        description: "Abaikan cache VOD dan ambil ulang semua dari API? (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg-and-m3u:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate H-7 to H+1 XMLTV & Gzip in parallel
+        run: |
+          ANCHOR="${{ inputs.anchor_date || '' }}"
+          WORKERS="${{ inputs.workers || '16' }}"
+          NO_CACHE="${{ inputs.no_vod_cache || 'false' }}"
+
+          ARGS=(
+            --past-days 7
+            --future-days 1
+            --schedule-workers 6
+            --workers "$WORKERS"
+            --timeout 15
+            --retries 2
+            --backoff 0.5
+            --cache-dir data/epg_cache
+            --out-xml epg.xml
+            --out-gz epg.xml.gz
+          )
+
+          if [ -n "$ANCHOR" ]; then
+            ARGS+=(--anchor-date "$ANCHOR")
+          fi
+
+          if [ "$NO_CACHE" = "true" ]; then
+            ARGS+=(--no-vod-cache)
+          fi
+
+          python scripts/generate_xmltv.py "${ARGS[@]}"
+
+          test -s epg.xml
+          test -s epg.xml.gz
+          ls -lh epg.xml epg.xml.gz
+
+      - name: Generate M3U playlist from cached EPG JSON
+        run: |
+          ANCHOR="${{ inputs.anchor_date || '' }}"
+          EPG_RAW_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/epg.xml.gz"
+
+          M3U_ARGS=(
+            --cache-dir data/epg_cache
+            --epg-url "$EPG_RAW_URL"
+            --out-m3u rakuten.m3u
+          )
+
+          if [ -n "$ANCHOR" ]; then
+            M3U_ARGS+=(--date "$ANCHOR")
+          fi
+
+          python scripts/generate_m3u.py "${M3U_ARGS[@]}"
+
+          test -s rakuten.m3u
+          ls -lh rakuten.m3u
+
+      - name: Commit and push EPG and M3U
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          mkdir -p data/epg_cache
+          git add -A epg.xml epg.xml.gz rakuten.m3u data/epg_cache
+
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan pada EPG maupun M3U."
+          else
+            git commit -m "chore: daily rotate Rakuten EPG & M3U at 04:00 WIB ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git
+            push
+          fi
