@@ -1,0 +1,32 @@
+{
+  "id": 588029,
+  "title": "The Gift is the Gift",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/3f8f2d27-4f51-4bd7-9604-c38493c8d9f9.jpg",
+  "description": "Bello is very surprised when he hears the King saying that it's better to give gifts than to receive them. How can that be possible? Bello will do his best to prove that theory. Unfortunately his attempts will not turn out right for Goomo.",
+  "channelId": 128,
+  "duration": 685.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11774,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237003/as_237003.m3u8",
+  "vodStart": "2026-11-24T06:44:48.000+09:00",
+  "vodEnd": "2026-12-01T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237003/as_237003.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237003/as_237003.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

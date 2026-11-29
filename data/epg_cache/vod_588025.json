@@ -1,0 +1,32 @@
+{
+  "id": 588025,
+  "title": "The Story",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/9e57e76a-5b3b-40c9-9f8b-45ec11b39fe6.jpg",
+  "description": "Rita has a lot of good qualities but patience is not one of them. That's why she's incappable of waiting until bedtime to read the next chapter of a book the Queen is guarding. The kid will join forces with Bello in a crazy attempt to get the book, and know as soon as possible how the story ends.",
+  "channelId": 128,
+  "duration": 689.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11774,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236999/as_236999.m3u8",
+  "vodStart": "2026-11-29T07:33:41.000+09:00",
+  "vodEnd": "2026-12-06T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236999/as_236999.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236999/as_236999.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

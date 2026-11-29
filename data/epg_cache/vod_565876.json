@@ -1,0 +1,32 @@
+{
+  "id": 565876,
+  "title": "地面反力をスイングカタリストで理解しろ！簡単飛距離UP！！最新スイング解析ソフトレッスン",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/4b5b3e0c-27fb-4335-9c42-c6474ff5b5a6.jpg",
+  "description": "日本一の超ハイテク解析機器『スイングカタリスト』。横方向、回転、上下の３つのデータで東ブクロ（さらば青春の光）のスイングを徹底解析。数々のプロからも褒められてきた東ブクロのスイングの数値は！？",
+  "channelId": 123,
+  "duration": 3420.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(C)刺激ストロング",
+  "seriesId": 7264,
+  "seriesTitle": "GOLFわでしこ",
+  "seasonId": 7379,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_222369/as_222369.m3u8",
+  "vodStart": "2023-03-01T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_222369/as_222369.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_222369/as_222369.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

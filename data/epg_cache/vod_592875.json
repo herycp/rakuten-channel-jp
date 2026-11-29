@@ -1,0 +1,32 @@
+{
+  "id": 592875,
+  "title": "#398",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/6935bd08-f3ae-43dd-a68c-27fbdd1d9cd7.jpg",
+  "description": "ジャイアント馬場が1972年に旗揚げした「全日本プロレス」。宮原健斗、諏訪魔、青柳優馬、青柳亮生、大森北斗らが「ゼンニチ新時代」を築く。今回は、『世界最強タッグ決定リーグ戦(中盤戦)12.8エディオンアリーナ大阪』をお届け！",
+  "channelId": 132,
+  "duration": 4701.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 12286,
+  "seriesTitle": "全日本プロレス　ALL JAPAN B-Banquet",
+  "seasonId": 13120,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_402367/as_402367.m3u8",
+  "vodStart": "2025-01-01T00:00:00.000+09:00",
+  "vodEnd": "2027-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_402367/as_402367.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_402367/as_402367.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 470450,
+  "title": "#34 南のおばけムシ",
+  "thumbnailUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/ANIM2/resized_32aca9859c1cd3c0f8c26475cd4273126d6fb93ec8fd4ee6fdfd5d4f7fb580df_as411210resizedminashigohatch198934jpg_1920_1080.jpeg",
+  "description": "ところどころに葉が全くない木のある森。怪物がいると言われていた。しかし、それはヨナクニサンという巨大なチョウがふ化するために葉を食べてしまったからだった。みんな無事にふ化して、南の島に帰らなければならない。",
+  "channelId": 53,
+  "duration": 1415.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(Ｃ)タツノコプロ",
+  "seriesId": 12909,
+  "seriesTitle": "昆虫物語みなしごハッチ　1989年版",
+  "seasonId": 13743,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252989/as_252989.m3u8",
+  "vodStart": "2025-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252989/as_252989.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252989/as_252989.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

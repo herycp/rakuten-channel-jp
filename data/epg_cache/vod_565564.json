@@ -1,0 +1,32 @@
+{
+  "id": 565564,
+  "title": "くりいむレモン[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/18afd2e7-c40b-4443-b970-5859cc286071.jpg",
+  "description": "17歳の高校生である亜美には、2歳年上の大学生の兄・ヒロシがいた。ふたりは再婚した両親の連れ子であり、血はつながっていなかったが、互いに秘めた想いを抱えていた。そんなある日、亜美の友人である由美が家に遊びに来た。勝手にヒロシの部屋へとあがりこんだ由美に、亜美は嫉妬心を隠せないでいたが、それがきっかけでヒロシと亜美は互いの感情に気づくのだが…。",
+  "channelId": 122,
+  "duration": 4608.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） 2004「くりいむレモン」製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429619/as_429619.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429619/as_429619.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429619/as_429619.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

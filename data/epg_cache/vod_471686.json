@@ -1,0 +1,32 @@
+{
+  "id": 471686,
+  "title": "第14話 ワイルド・キッズ",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/b4e1fea4a9bb0c32/as_412028_resized_bakuretsu_tenshi_14.jpg",
+  "description": "ニューヨークの街で、メグは3人の孤児たちと盗みで暮らしを立てていた。ある日子供たちは、傷ついて気絶した正体不明の長髪の女がハドソン川を流れて来たのを見つけて介抱する。仲間ではない者に情けをかけたことを怒るメグ。だが、そこへ突然、彼らの住処の屋根を引き剥がし、酷薄そうな美貌の女が飛び込んできた。",
+  "channelId": 52,
+  "duration": 1408.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)2003 GONZO/爆天計画",
+  "seriesId": 23072,
+  "seriesTitle": "爆裂天使",
+  "seasonId": 24572,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412028/as_412028.m3u8",
+  "vodStart": "2026-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412028/as_412028.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412028/as_412028.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

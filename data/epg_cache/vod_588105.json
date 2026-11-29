@@ -1,0 +1,32 @@
+{
+  "id": 588105,
+  "title": "vol.2",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b2b79612-2380-418e-9813-ddfeab0798dc.jpg",
+  "description": "Ninja Gorilla is in his bright green tutu! He’s got his leg warmers on and he’s ready to go. Are you ready to dance along with Ninja?：Crocodile Wiggle and Snap / Feather star / Fiddler Crab Tango / Japanese Crane / Jellyfish / Kangaroo / Sifaka",
+  "channelId": 128,
+  "duration": 474.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11049,
+  "seriesTitle": "Let's Dance",
+  "seasonId": 11777,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237079/as_237079.m3u8",
+  "vodStart": "2026-11-25T19:05:21.000+09:00",
+  "vodEnd": "2026-12-02T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237079/as_237079.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237079/as_237079.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

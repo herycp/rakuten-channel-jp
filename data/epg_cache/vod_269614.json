@@ -1,0 +1,32 @@
+{
+  "id": 269614,
+  "title": "海を渡る波止場の風",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/33eec990a3c3f4bf/as_230054_resized_249_umiwowataruhatobakaze.jpg",
+  "description": "現金輸送機遭難事件の謎を追って、鹿児島は桜島に現れたマイトガイ旭が陰謀を粉砕する、お馴染み流れ者シリーズ第二弾。",
+  "channelId": 62,
+  "duration": 4701.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "(c)1960日活株式会社",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230054/as_230054.m3u8",
+  "vodStart": "2026-11-29T05:03:11.000+09:00",
+  "vodEnd": "2026-12-06T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230054/as_230054.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230054/as_230054.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 588215,
+  "title": "Sleep on a Cloud",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/ea1b12ab-1aab-4afa-a8d3-9b25973f55df.jpg",
+  "description": "Dinosaurs aren't all fierce, especially when they're made by Kooki and if you can't go to sleep, she'll teach you to make a soft fluffy cloud cushion.",
+  "channelId": 128,
+  "duration": 660.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11361,
+  "seriesTitle": "Kooki's Crafty Show",
+  "seasonId": 12116,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_240539/as_240539.m3u8",
+  "vodStart": "2026-11-27T03:13:28.000+09:00",
+  "vodEnd": "2026-12-04T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_240539/as_240539.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_240539/as_240539.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

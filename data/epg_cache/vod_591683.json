@@ -1,0 +1,32 @@
+{
+  "id": 591683,
+  "title": "#1 挑戦者紹介SP",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/0d9732ba-ce7c-4c1c-8db9-4032045caab5.jpg",
+  "description": "番組史上最も過酷な闘いが始まる。舞台はカナダ最北の地。季節はすでに冬。6名の最強サバイバーが50日間の生き残りを懸けて極限に挑む。",
+  "channelId": 131,
+  "duration": 2430.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2024 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 17371,
+  "seriesTitle": "ALONE 〜地獄の極寒サバイバル",
+  "seasonId": 18523,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_293206/as_293206.m3u8",
+  "vodStart": "2024-06-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_293206/as_293206.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_293206/as_293206.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

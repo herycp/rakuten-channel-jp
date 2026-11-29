@@ -1,0 +1,32 @@
+{
+  "id": 590909,
+  "title": "アインシュタイン：天才脳の行方と秘密",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0f58be2e-fc64-4fdc-9bf1-4d8383a4787e.jpg",
+  "description": "科学の世界を激変させ、天才の定義を作りだした男・アインシュタイン。死後、研究者によって持ち去られたという、彼の「脳」の行方を追う！",
+  "channelId": 131,
+  "duration": 4903.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C) 2021 A&E Television Networks. All Rights Reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_318/as_318.m3u8",
+  "vodStart": "2021-08-23T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_318/as_318.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_318/as_318.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

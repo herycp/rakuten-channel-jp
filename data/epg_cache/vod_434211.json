@@ -1,0 +1,32 @@
+{
+  "id": 434211,
+  "title": "大脱出３【吹替版】[R15+]",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/RCMIE/images/as_361335_resized_escape_plan_3.jpg",
+  "description": "中国全土を顧客に持つ世界的ハイテク企業ジャン社の社長令嬢ダヤが何者かに誘拐された。かつてジャン社に雇われ、ダヤの身辺警護を務めたシェン・ローは、世界唯一の脱獄のプロフェッショナル レイ・ブレスリンを訪ねる。ダヤは今まで誰も出たものはおらず全容が謎に包まれた秘密監獄“悪魔砦”に囚われているとの情報をデローサから得たレイは、シェン、そしてデローサとともにダヤの救出に動く。",
+  "channelId": 60,
+  "duration": 5830.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（C）2018 GEORGIA FILM FUND 63, LLC All rights reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361335/as_361335.m3u8",
+  "vodStart": "2024-09-01T00:00:00.000+09:00",
+  "vodEnd": "2031-03-04T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361335/as_361335.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361335/as_361335.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

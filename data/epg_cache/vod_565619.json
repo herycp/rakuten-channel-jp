@@ -1,0 +1,32 @@
+{
+  "id": 565619,
+  "title": "汚れたレオタード[R15+]",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/3ca8050a-23dd-4ee5-acc9-7c0a9fa3df7f.jpg",
+  "description": "ボルティモアの専門学校でダンスを学ぶセシリア。夢を追いかけ、友人も思い出も全て置いて故郷のニューヨークを飛び出してきた。しばらくして、目立った実績も残せず落ち込んだセシリアは帰郷を決意する。久しぶりに再会した友人たちは自分の生きる道を見つけ、新しいコミュニティを築いていて眩しい。惨めな自分の存在に嫌気がさしたセシリアは、DJとして活躍する人気者のトムとすがる様に肉体関係を結ぶのだが…。",
+  "channelId": 122,
+  "duration": 4759.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（C）2019 Diamond Soles, LLC",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_436632/as_436632.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2028-11-15T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_436632/as_436632.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_436632/as_436632.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

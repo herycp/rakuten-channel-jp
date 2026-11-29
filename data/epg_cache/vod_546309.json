@@ -1,0 +1,32 @@
+{
+  "id": 546309,
+  "title": "第14食目 アドベンチャーゲーム回",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_441830/images/resized_chomipa_season12_14.jpg",
+  "description": "素敵な和のお衣装で引き続き登場の3人！  衣装協力：原宿POP Hiroko Tokumine  「今年は◯◯の秋にしたい」などそろそろ涼しくなり始めて欲しい9月中旬に思いを馳せつつ今回挑戦するのは…！？  【燃えよ小宇宙　ちょみぱ最後の戦い！】 なんと！ちょみらんの方が、ちょみぱ3キャラが登場するテキストアドベンチャーゲームを作ってくれました！ 3人でセリフを朗読したり、突っ込んだりしながら遊んでみます！  久々の朗読劇と様々な小ネタに大盛りあがりとなりました！   【調味料擬人化計画〜敵キャラデザインを考えよう〜】 先ほどのゲームで登場したワン大佐、トゥ将軍、スリィ皇帝。 キャラ絵が無かったので、3人でどんな姿なのか考えてみよう！というコーナー   次回更新10/3（金）はいよいよ新しーずん13開幕！  お楽しみに！   【大事なお知らせ】 9/26に予定していましたイベント「ちょみぱ 夏祭り」ですが開催延期となりました。 日程が確定次第改めてご案内させて頂きます。  ------------------ お便りは公式XまでDMにてどしどしお送り下さい！ https://twitter.com/ChoMiPa  映像で「本編」+映像おまけ「デザートタイム」が視聴可能なRakuten TV 音声で「本編」+音声限定「おまけ」コーナーが視聴可能なstand.fm （スタンドエフエム）様 映像で「本編」アーカイブ追加中のdアニメ様 毎日12：00頃更新で無料で放送中！Rチャンネル と「ちょみぱ」展開サイト拡大中！ ------------------ 合計1,500話以上の声優コンテンツが見放題となる 「Rakuten TV 声優チャンネル」（月額550円）加入で全話見放題！ ---------------",
+  "channelId": 52,
+  "duration": 2402.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 21904,
+  "seriesTitle": "ちょうみりょうぱーてぃー",
+  "seasonId": 29398,
+  "seasonTitle": "しーずん12",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441830/as_441830.m3u8",
+  "vodStart": "2026-11-28T13:30:14.000+09:00",
+  "vodEnd": "2026-12-05T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441830/as_441830.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441830/as_441830.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 470370,
+  "title": "#06 クラシックカーの秘密　（後編）",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c30/hls-drm/as_411130/images/as_411130_resized_mahhagogogo_06.jpg",
+  "description": "クラシックカーに秘められた財宝を狙うギャング団のボス、鬼河原に捕まってしまった剛と黒沢老人。だが、財宝の隠し場所を突き止めた剛は、鬼河原に取り引きを申し出る。",
+  "channelId": 58,
+  "duration": 1541.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(Ｃ)タツノコプロ",
+  "seriesId": 12309,
+  "seriesTitle": "マッハGoGoGo",
+  "seasonId": 13143,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c30-amgplt0018-default-amg01287-avod-Anime3-avod-hls-drm-avod/as_411130/as_411130.m3u8",
+  "vodStart": "2025-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c30-amgplt0018-default-amg01287-avod-Anime3-avod-hls-drm-avod/as_411130/as_411130.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c30-amgplt0018-default-amg01287-avod-Anime3-avod-hls-drm-avod/as_411130/as_411130.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

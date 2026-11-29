@@ -1,0 +1,32 @@
+{
+  "id": 565886,
+  "title": "キャットファイト　格闘家がバナナを咥えたら… VOL1[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/51d8506b-83a4-4f1b-a693-449462aac98d.jpg",
+  "description": "ADULT SPORTS EXPO2020 3DAYSの1日目。敗者には容赦ない“お仕置き”が待っている！",
+  "channelId": 124,
+  "duration": 1405.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "R15+",
+  "copyright": "(C)Cat Panic Entertainment",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_202990/as_202990.m3u8",
+  "vodStart": "2026-11-22T18:49:12.000+09:00",
+  "vodEnd": "2026-11-29T23:59:59.000+09:00",
+  "_vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_202990/as_202990.m3u8",
+  "_playableUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_202990/as_202990.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 588122,
+  "title": "Parrot / Cheetah / Giant Tortoise / Asian Elephant",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/a176d803-a89d-4538-9c88-eefcd51e7a64.jpg",
+  "description": "Join Afrina Hanna and friends as they unleash their artistic ability and draw us some very cool animals.",
+  "channelId": 128,
+  "duration": 603.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11050,
+  "seriesTitle": "My Drawing",
+  "seasonId": 11778,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237096/as_237096.m3u8",
+  "vodStart": "2026-11-27T14:04:04.000+09:00",
+  "vodEnd": "2026-12-04T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237096/as_237096.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237096/as_237096.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

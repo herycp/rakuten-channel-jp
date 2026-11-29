@@ -1,0 +1,32 @@
+{
+  "id": 565727,
+  "title": "箱根湯本 前編[PG12]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/0e4672b2-25a9-4bfd-a6fe-fc95f2af3a67.jpg",
+  "description": "みひろと古川真奈美が箱根登山鉄道に揺られて箱根湯本へ。「かっぱ天国」という変わった名前の温泉施設で、果たしてかっぱと遭遇できたのか！？前後編に渡りご紹介します。",
+  "channelId": 123,
+  "duration": 1622.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "PG12",
+  "copyright": "(C)刺激ストロング",
+  "seriesId": 7272,
+  "seriesTitle": "湯らり鉄道 女子ふたり旅",
+  "seasonId": 7389,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_109180/as_109180.m3u8",
+  "vodStart": "2022-10-01T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_109180/as_109180.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_109180/as_109180.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

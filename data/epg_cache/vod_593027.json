@@ -1,0 +1,32 @@
+{
+  "id": 593027,
+  "title": "#16",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/74b192f5-254f-459b-a298-7ff208675e92.jpg",
+  "description": "Appare!の藍井すずと橋本あみ、そしてMCとしてヒャダインが出演。次回出演するメンバーに答えてほしいトークテーマを数珠繋ぎでつないでいく「Appare!リレートーク」のコーナー、さらに第1回放送で食レポをやってみたいと希望したAppare!のために用意された「エアーで食レポ！なんでしょう？」のコーナーをお届け。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_438878/as_438878.m3u8",
+  "vodStart": "2026-01-01T00:00:00.000+09:00",
+  "vodEnd": "2029-01-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_438878/as_438878.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_438878/as_438878.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 612536,
+  "title": "【第1回】ゲスト：江口拓也",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_468988/images/yakushahoudan_01_1795176490517.jpg",
+  "description": "記念すべき第1回目のゲストは、江口拓也さん。仕事のない新人時代に何を考えどのように過ごしていたのか、どんなふうにモチベーションを維持していたのかなど、ざっくばらんにお話いただきました。家では料理をすることも多いという江口さんですが、料理と芝居には通ずるものがあるそうで？（135文字）",
+  "channelId": 52,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(C)Frontier Works Inc.",
+  "seriesId": 27865,
+  "seriesTitle": "役者放談",
+  "seasonId": 30381,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_468988/as_468988.m3u8",
+  "vodStart": "2026-11-27T15:00:30.000+09:00",
+  "vodEnd": "2026-12-04T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_468988/as_468988.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_468988/as_468988.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

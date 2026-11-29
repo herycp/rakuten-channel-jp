@@ -1,0 +1,32 @@
+{
+  "id": 434132,
+  "title": "沈黙の粛清【字幕版】[R15+]",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/16a3861492e315ad/as_361256_resized_code_of_honor.jpg",
+  "description": "ドラッグの取引現場でギャングたちが何者かに皆殺しにされる事件が発生。愛する家族をギャングに殺された米軍特殊部隊出身のロバート・サイクス大佐が捜査線上に浮かび上がるが、その後もサイクスは復讐と自らの正義を執行するため街の悪党たちを次々に血祭りに上げていく。同じ部隊出身のFBI捜査官ポーターは懸命にサイクスを追跡するが神出鬼没の彼を止めることができないのだが…",
+  "channelId": 60,
+  "duration": 6385.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（C）2015 Code of Honor Productions, LLC.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361256/as_361256.m3u8",
+  "vodStart": "2024-09-01T00:00:00.000+09:00",
+  "vodEnd": "2030-11-24T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361256/as_361256.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361256/as_361256.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

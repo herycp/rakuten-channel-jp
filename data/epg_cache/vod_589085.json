@@ -1,0 +1,32 @@
+{
+  "id": 589085,
+  "title": "男女決勝ステップラダー",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/4a830a87-1aab-4a32-95f1-80b853ce8ed1.jpg",
+  "description": "木村広人vs原田招雄、高坂麻衣vs谷川章子、清水弘子vs高坂麻衣、北岡義実vs木村広人",
+  "channelId": 129,
+  "duration": 5566.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "（ｃ）スカイA",
+  "seriesId": 9377,
+  "seriesTitle": "パーフェクトボウリング",
+  "seasonId": 11140,
+  "seasonTitle": "第3回ＭＫチャリティカップ",
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_208638/as_208638.m3u8",
+  "vodStart": "2023-05-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_208638/as_208638.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_208638/as_208638.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

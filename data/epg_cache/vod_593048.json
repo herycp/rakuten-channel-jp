@@ -1,0 +1,32 @@
+{
+  "id": 593048,
+  "title": "#32",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/14b2bc94-0cac-4d65-aa2f-fa9deeef3d8f.jpg",
+  "description": "Appare!の七瀬れあと藍井すず、そしてMCとしてヒャダインが出演。「Appare!リレートーク」では、「最近見た映画は？」のお題に、七瀬が11回観たというある映画への愛について熱く語る。そして、お題に沿って最高にぶち上がるセットリストをヒャダインとAppare!で考えていく新コーナー「私のセトリでぶち上がれ！Appare!セットリスト」がスタート。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_440682/as_440682.m3u8",
+  "vodStart": "2026-02-01T00:00:00.000+09:00",
+  "vodEnd": "2028-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_440682/as_440682.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_440682/as_440682.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

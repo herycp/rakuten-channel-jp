@@ -1,0 +1,32 @@
+{
+  "id": 557314,
+  "title": "第6話 カナンの初サボリ",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_443447/images/resized_kanachoro_ep06_Thumbnail_main.jpg",
+  "description": "次から次へと偶然が重なって、教室の掃除用ロッカーの中で密着してしまったカナンと供犠クン。なんだかいいムードになってキスまでしそうになるが、結局、未遂に終わる。 次の日、供犠クンは突然カナンを海へと連れ出した。 学校をサボって、開放的な海で二人っきり。すごく青春っぽい、最高のシチュエーション。 もしかして、供犠クンは昨日の続きを……キスをするつもりなのでは！？ 「まだ心の準備が……ダメダメダメーっ！」 ",
+  "channelId": 52,
+  "duration": 1420.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)nonco・講談社／カナン様はあくまでチョロい製作委員会",
+  "seriesId": 27179,
+  "seriesTitle": "カナン様はあくまでチョロい",
+  "seasonId": 29543,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_443447/as_443447.m3u8",
+  "vodStart": "2026-11-29T00:30:23.000+09:00",
+  "vodEnd": "2026-12-06T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_443447/as_443447.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_443447/as_443447.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 592454,
+  "title": "全日本プロレス 2003チャンピオンカーニバル③",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/6c1021f0-654c-41aa-886f-a78017c48386.jpg",
+  "description": "2003年4月12日東京・日本武道館で行われた川田利明復帰戦や三冠ヘビー級選手権試合などの模様をお届け！（出場者：武藤敬司、小島聡、川田利明、渕正信、大谷晋二郎、田中将斗、天龍源一郎、橋本真也、嵐）",
+  "channelId": 132,
+  "duration": 6300.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 7020,
+  "seriesTitle": "GAORAプロレスミュージアム",
+  "seasonId": 7134,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140468/as_140468.m3u8",
+  "vodStart": "2022-10-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140468/as_140468.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140468/as_140468.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

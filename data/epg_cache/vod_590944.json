@@ -1,0 +1,32 @@
+{
+  "id": 590944,
+  "title": "#3 野砲",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/3192391d-75a5-4628-90f1-363b0e32b290.jpg",
+  "description": "中国初の手銃から21世紀の非直接照準カノン砲。野砲をすべての戦場で使える有効な武器に進化させたその技術の歴史を振り返る。",
+  "channelId": 131,
+  "duration": 2676.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C) 2021 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 4958,
+  "seriesTitle": "ガニー軍曹のミリタリー大百科",
+  "seasonId": 4697,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_353/as_353.m3u8",
+  "vodStart": "2021-08-23T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_353/as_353.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_353/as_353.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

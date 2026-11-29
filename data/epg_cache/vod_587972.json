@@ -1,0 +1,32 @@
+{
+  "id": 587972,
+  "title": "Best Friend Forever",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/5136a6d6-6908-4c4b-9128-f1b8abef8ed0.jpg",
+  "description": "Goomo thinks Bello is his best friend. But, does Bello feel the same about him? Goomo sets out to test their friendship but the constant testing makes Bello run in the opposite direction.Upset with each other, they go off to play with \"other friends\", but they discover that nobody is more fun and understands your special nature like your BFF (Best Friend Forever).",
+  "channelId": 128,
+  "duration": 688.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236946/as_236946.m3u8",
+  "vodStart": "2026-11-26T08:51:52.000+09:00",
+  "vodEnd": "2026-12-03T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236946/as_236946.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236946/as_236946.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

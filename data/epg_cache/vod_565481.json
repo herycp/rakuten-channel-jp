@@ -1,0 +1,32 @@
+{
+  "id": 565481,
+  "title": "未来の足音[R15+]",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/ba4e113f-be5d-49a6-9e5c-72922f970939.jpg",
+  "description": "元カレの自殺後、心に傷を負い実家に戻っていた乃亜（優梨まいな）は、自分を取り戻そうと街に戻りバイト先のバーでマスターと再会する。また親友のナツ（若月まりあ）は、地元で幼馴染みの工員・勇夫と再開する。一方、ナツの祖父・仁志は家事代行の美奈子（白木優子）に心を癒されていたが、実は美奈子は大きなトラウマを抱えていた。それぞれのカップルが、つらい過去や後悔を抱えながらも前を向いて歩き始めるが…。",
+  "channelId": 122,
+  "duration": 5305.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_190328/as_190328.m3u8",
+  "vodStart": "2026-11-26T19:50:03.000+09:00",
+  "vodEnd": "2026-12-03T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_190328/as_190328.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_190328/as_190328.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

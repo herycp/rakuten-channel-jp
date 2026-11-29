@@ -1,0 +1,32 @@
+{
+  "id": 588189,
+  "title": "vol.13",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/84e3ca40-5a19-4505-86fd-6f41cb2dc7a2.jpg",
+  "description": "Piglet has received a letter from an animal friend with a problem. Can Piglet fix it?：Frigatebird Stealing Food / Frigatebird Stealing Sticks / Harpy Eagle Pesticide",
+  "channelId": 128,
+  "duration": 591.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11357,
+  "seriesTitle": "Fix It With Piglet",
+  "seasonId": 12112,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_240513/as_240513.m3u8",
+  "vodStart": "2026-11-22T20:08:54.000+09:00",
+  "vodEnd": "2026-11-29T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_240513/as_240513.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_240513/as_240513.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

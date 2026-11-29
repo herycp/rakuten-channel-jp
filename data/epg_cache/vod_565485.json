@@ -1,0 +1,32 @@
+{
+  "id": 565485,
+  "title": "再会の浜辺[R15+]",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/a251e2fe-3eb5-4752-8579-62df6387ae97.jpg",
+  "description": "白い砂浜とコバルトブルーの海が美しい南の島。ミカヨ（涼川絢音）と夫・準一は平凡ながらも幸せな日々を過ごしていた。しかし、町はずれの巨大廃墟で作業服姿の準一や同僚の吉井をはじめ数名の作業員が地雷探知機を手に撤去作業中、準一は地雷を踏んでしまい帰らぬ人に。そんな中、同僚の吉井は準一宅の通夜に向かい、ミカヨと対面する。吉井には元刑事という肩書があり、妻の浮気に逆上し殺人を犯してしまった過去があった。そしてミカヨとも…。",
+  "channelId": 122,
+  "duration": 5106.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248244/as_248244.m3u8",
+  "vodStart": "2026-11-26T00:19:40.000+09:00",
+  "vodEnd": "2026-12-03T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248244/as_248244.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248244/as_248244.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

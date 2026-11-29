@@ -1,0 +1,32 @@
+{
+  "id": 589040,
+  "title": "決勝ステップラダー",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/51581d42-cec1-41df-95f4-0fdcfeacb65e.jpg",
+  "description": "金田恵子vs斉藤志乃ぶ、中谷優子vs金田恵子、清水弘子vs金田恵子",
+  "channelId": 129,
+  "duration": 3795.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "（ｃ）スカイA",
+  "seriesId": 9377,
+  "seriesTitle": "パーフェクトボウリング",
+  "seasonId": 10107,
+  "seasonTitle": "第21回六甲クイーンズオープントーナメント",
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_154957/as_154957.m3u8",
+  "vodStart": "2023-03-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_154957/as_154957.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_154957/as_154957.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

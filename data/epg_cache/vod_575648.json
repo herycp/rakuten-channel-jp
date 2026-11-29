@@ -1,0 +1,32 @@
+{
+  "id": 575648,
+  "title": "第16話 美しき白銀の神よ",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_448853/images/resized_kamino_shizuku_16_1785497314605.jpg",
+  "description": "富士山の見える豊多香の別荘で読み上げられた『第五の使徒』。ロベールは聞くなり、「命をかける覚悟をしておけ」と雫と一青に警告する。『第五の使徒』が指しているのはマッターホルンだと察した2人は、それぞれ登頂することを決意し、スイスへと渡った。マッターホルン麓の街・ツェルマットに到着した雫は、スイスへ向かう飛行機の中で出会ったCA・山下真紀とともに登山のガイドを探すが、予約をしていないため追い返されてしまう。望みをかけて入った、ワインバーのような最後の一軒でも、店主のアンディから「山をわかっている登山家しかガイドしない」と断られてしまう。諦めて店を出ていこうとした時、「どこの国のワインか当てられたらガイドを引き受けてやってもいい」とワインを渡される。",
+  "channelId": 52,
+  "duration": 1422.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)亜樹直・オキモト・シュウ・講談社／TVアニメ「神の雫」製作委員会",
+  "seriesId": 27191,
+  "seriesTitle": "神の雫",
+  "seasonId": 29555,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_448853/as_448853.m3u8",
+  "vodStart": "2026-11-26T16:30:38.000+09:00",
+  "vodEnd": "2026-12-03T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_448853/as_448853.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_448853/as_448853.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

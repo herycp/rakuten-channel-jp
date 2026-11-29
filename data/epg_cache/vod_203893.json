@@ -1,0 +1,32 @@
+{
+  "id": 203893,
+  "title": "第4話 法壇",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_155064_anime-_20reikenzan02_004.jpg",
+  "description": "七星門の陰謀を村人の前で暴くだけでは、修行をしなくとも仙人になれるという安易な夢を見た者たちの目を覚ませることはできないと悟った王陸は、何均らを仲間に引き込み、新たな教派を名乗って村人たちの前で芝居を打った。",
+  "channelId": 52,
+  "duration": 1420.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "（C）霊剣山製作委員会",
+  "seriesId": 2295,
+  "seriesTitle": "霊剣山",
+  "seasonId": 2220,
+  "seasonTitle": "叡智への資格",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155064/as_155064.m3u8",
+  "vodStart": "2021-08-23T00:00:00.000+09:00",
+  "vodEnd": "2100-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155064/as_155064.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155064/as_155064.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

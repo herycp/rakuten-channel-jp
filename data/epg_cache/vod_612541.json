@@ -1,0 +1,32 @@
+{
+  "id": 612541,
+  "title": "【第6回】ゲスト：中井和哉・後編",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_468993/images/yakushahoudan_05-06_1795176396308.jpg",
+  "description": "第5回と第6回は、2回にわたって中井和哉さんをゲストにお迎え。 第6回では、観客と空気感を共有する朗読劇ならではの面白さや、マイク前での表現、奥行きを生む演技について、さらに声優業界でも無視できない存在となってきた音声AIについてなど、幅広いテーマで盛り上がりました。 最後には、変化する時代の中でこれから声優を目指す次世代へ向けたメッセージも！（171文字）",
+  "channelId": 52,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(C)Frontier Works Inc.",
+  "seriesId": 27865,
+  "seriesTitle": "役者放談",
+  "seasonId": 30381,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_468993/as_468993.m3u8",
+  "vodStart": "2026-11-28T16:00:15.000+09:00",
+  "vodEnd": "2026-12-05T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_468993/as_468993.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_468993/as_468993.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

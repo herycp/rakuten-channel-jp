@@ -1,0 +1,32 @@
+{
+  "id": 588135,
+  "title": "Crab / Eagle / Red River Hog / Scarlet Ibis",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/de1d2c4b-2294-49ef-b20f-e76d65f133d4.jpg",
+  "description": "Join Afrina Hanna and friends as they unleash their artistic ability and draw us some very cool animals.",
+  "channelId": 128,
+  "duration": 604.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11050,
+  "seriesTitle": "My Drawing",
+  "seasonId": 11778,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237109/as_237109.m3u8",
+  "vodStart": "2026-11-22T15:37:47.000+09:00",
+  "vodEnd": "2026-11-29T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237109/as_237109.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237109/as_237109.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

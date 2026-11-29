@@ -1,0 +1,32 @@
+{
+  "id": 593049,
+  "title": "#33",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0ba73691-dffe-498f-b127-d91d6cc00ba5.jpg",
+  "description": "Appare!の永堀ゆめと藤宮めい、そしてMCとしてヒャダインが出演。ヒャダインが作詞・作曲したメジャーデビュー曲「大爆走！しゅばどかーん！」の発売を控え、MVの撮影裏話などをトーク。「Appare!のせーの！で気持ちあわせるで〜」のコーナーでは、「町田って何県？」などのお題に、3人が息を合わせて回答する。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_440683/as_440683.m3u8",
+  "vodStart": "2026-02-01T00:00:00.000+09:00",
+  "vodEnd": "2028-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_440683/as_440683.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_440683/as_440683.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 275623,
+  "title": "第1話 〜 第6話",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_233524_resized_SHOW_BY_ROCK__E3_81_97_E3_82_87_EF_BD_9E_E3_81_A8_01.jpg",
+  "description": "解子のルルルルーム(プラズマジカ編) / 打ち込め！俺達の紅蓮の炎を白球に込め(以下略) / 解子のルルルルーム(クリティクリスタ編) / 竹馬の友 / 解子のルルルルーム☆(トライクロニカ編) / 運命の出会い",
+  "channelId": 52,
+  "duration": 1080.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(c)2012,2016 SANRIO CO.,LTD.　SHOWBYROCK!! 製作委員会",
+  "seriesId": 10972,
+  "seriesTitle": "SHOW BY ROCK!!しょ〜と!!",
+  "seasonId": 11700,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_233524/as_233524.m3u8",
+  "vodStart": "2023-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_233524/as_233524.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_233524/as_233524.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

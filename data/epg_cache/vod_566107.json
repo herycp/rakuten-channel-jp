@@ -1,0 +1,32 @@
+{
+  "id": 566107,
+  "title": "出番ですよ！オニギリズ3",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/a57d26c2-6aa9-4aa0-8e1b-1f918a345526.jpg",
+  "description": "オリエンタルラジオの中田敦彦が初めてキャラクター・デザイン&監督を担当したアニメの第3弾！",
+  "channelId": 124,
+  "duration": 235.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)日活・チャンネルNECO　",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262677/as_262677.m3u8",
+  "vodStart": "2026-11-28T22:18:42.000+09:00",
+  "vodEnd": "2026-12-05T23:59:59.000+09:00",
+  "_vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262677/as_262677.m3u8",
+  "_playableUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262677/as_262677.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

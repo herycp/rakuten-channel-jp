@@ -1,0 +1,32 @@
+{
+  "id": 589743,
+  "title": "日本全国撮りパチの旅4（後半）",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/ac99f513-dbad-401a-bc13-56a517f8e575.jpg",
+  "description": "朝一、ミリオンゴッド〜神々の凱旋〜、ウシオ。好調もつかの間、気づけば飲まれてしまう展開。そんな状況を打破するため、ウシオがある策に出ます！",
+  "channelId": 130,
+  "duration": 3300.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "（ｃ）エンタメ〜テレ",
+  "seriesId": 6696,
+  "seriesTitle": "パチスロ〜ライフ",
+  "seasonId": 6738,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207436/as_207436.m3u8",
+  "vodStart": "2026-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207436/as_207436.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207436/as_207436.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

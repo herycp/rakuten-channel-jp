@@ -1,0 +1,32 @@
+{
+  "id": 565674,
+  "title": "チャイナ服対決[R15+]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/7ebf2623-6bba-4006-b593-3b1f680db0d1.jpg",
+  "description": "最終戦は麻雀の本場チャイナ服対決！待望のポロリはやってくるのか！？第3代リアル脱衣麻雀の女王が決定する！",
+  "channelId": 123,
+  "duration": 5331.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "R15+",
+  "copyright": "(C)刺激ストロング",
+  "seriesId": 8301,
+  "seriesTitle": "リアル脱衣麻雀　ポロリは罰符です！",
+  "seasonId": 7388,
+  "seasonTitle": "シーズン3",
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103637/as_103637.m3u8",
+  "vodStart": "2022-08-30T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103637/as_103637.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103637/as_103637.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

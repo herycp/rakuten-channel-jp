@@ -1,0 +1,32 @@
+{
+  "id": 603192,
+  "title": "準決勝",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/70cb05f2-ecc3-4422-ae50-e394c59afc1a.jpg",
+  "description": "琵琶湖艇王が今年もやって来た！初代王者・冨本タケルを倒し、琵琶湖艇王の座を虎視眈々と狙う腕利き琵琶湖ガイドが再び集結。第2回となる今大会はなんと「ハードベイト縛り」。猛者達はハードベイトのみで春の琵琶湖をどう攻略するのか!?準決勝の様子をお届けします。",
+  "channelId": 136,
+  "duration": 5334.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "(c)内外出版社",
+  "seriesId": 9789,
+  "seriesTitle": "琵琶湖艇王",
+  "seasonId": 10178,
+  "seasonTitle": "第2回",
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/rakuten-tv-japan-fishg-rakutenjp-vod/as_138503/as_138503.m3u8",
+  "vodStart": "2022-11-28T00:00:00.000+09:00",
+  "vodEnd": "2027-11-27T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/rakuten-tv-japan-fishg-rakutenjp-vod/as_138503/as_138503.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/rakuten-tv-japan-fishg-rakutenjp-vod/as_138503/as_138503.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

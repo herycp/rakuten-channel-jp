@@ -1,0 +1,32 @@
+{
+  "id": 592248,
+  "title": "#6",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/f26f70c7-839f-4180-aa9d-9894022f2a92.jpg",
+  "description": "お昼のキャンプ飯では「遊び心が最大の味付け」だと気づく。そして「あつまれじゅんいちの森」に挑戦しようとした矢先にスタッフから衝撃の事実が！その結果、危ないデザートが誕生!?そして、大物ゲストが登場！",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)下手キャン製作委員会",
+  "seriesId": 5624,
+  "seriesTitle": "じゅんいちダビッドソンの下手なキャンプでごめんなさい",
+  "seasonId": 5384,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140260/as_140260.m3u8",
+  "vodStart": "2022-04-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140260/as_140260.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140260/as_140260.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

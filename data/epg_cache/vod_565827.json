@@ -1,0 +1,32 @@
+{
+  "id": 565827,
+  "title": "東京郊外編② [R15+]",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/e53a3d3d-3aac-417e-9b1c-55f8b1ac0245.jpg",
+  "description": "紅葉の中で昼休憩。休憩前にとったアンケートでお酒が飲めると思っていたら、結果はまさかのラムネ。結果に納得いかない2人は、スタッフが仕組んでいるじゃないかとクレームを入れる！？2つ目のダンジョン「小松沢レジャー農園」で、スーパーなど店頭では買うことのできない「熟した椎茸」を収穫体験。ビールと採れたての椎茸の試食をめぐって、超過激な暴露話を披露する！",
+  "channelId": 123,
+  "duration": 1620.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "R15+",
+  "copyright": "(c)刺激ストロング",
+  "seriesId": 9714,
+  "seriesTitle": "ともちゃん＆みのりんのかまってちゃんクエスト",
+  "seasonId": 10067,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_189701/as_189701.m3u8",
+  "vodStart": "2023-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_189701/as_189701.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_189701/as_189701.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

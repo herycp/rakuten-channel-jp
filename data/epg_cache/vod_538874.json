@@ -1,0 +1,32 @@
+{
+  "id": 538874,
+  "title": "SWITCH.6 多聞くん今どっち!?",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_441125/images/resized_TamonKun_ep06_Thumbnail.jpg",
+  "description": "センター争奪戦を経て多聞の新たな一面に心打たれたうたげ。そんなある日、ポチの散歩中に導かれるように多聞の家へ——そして屋上で思い詰める多聞を全力で制止する事態に！？センターを逃した悔しさに揺れる多聞は、うたげに自分の秘めた弱さをぶつけてしまい—？「多聞くんが作ったケーキなら、粘土でもガトーショコラ！」",
+  "channelId": 52,
+  "duration": 1420.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)師走ゆき・白泉社／多聞くん今どっち！？製作委員会",
+  "seriesId": 26923,
+  "seriesTitle": "多聞くん今どっち！？",
+  "seasonId": 28960,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441125/as_441125.m3u8",
+  "vodStart": "2026-11-24T18:00:13.000+09:00",
+  "vodEnd": "2026-12-01T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441125/as_441125.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441125/as_441125.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

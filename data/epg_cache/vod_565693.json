@@ -1,0 +1,32 @@
+{
+  "id": 565693,
+  "title": "#2[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/2490aeba-5a86-4062-b2d2-c79f9530113a.jpg",
+  "description": "「金時鶴見店」で繰り広げられる、自腹３万円“乗り打ちバトル”後半戦！番組とは関係なく打ち始め、『パチスロ押忍！番長２』で上乗せしまくりのすぎ。に対し、波に乗れず、面目丸つぶれの魚拓とじゃい。『北斗』『モンハン』…で後半戦の巻き返しを狙う！成瀬心美もセクシービギナーズラックで、まさかの“ジャグ連”か！？運命の結果発表…果たして、第１回乗り打ちバトルの結末は！？",
+  "channelId": 123,
+  "duration": 1746.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "R15+",
+  "copyright": "(C)刺激ストロング",
+  "seriesId": 7281,
+  "seriesTitle": "木村魚拓のパチスロ爆笑伝説",
+  "seasonId": 7398,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103668/as_103668.m3u8",
+  "vodStart": "2022-08-30T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103668/as_103668.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103668/as_103668.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

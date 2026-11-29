@@ -1,0 +1,32 @@
+{
+  "id": 565511,
+  "title": "フルムーンラバーズ[R15+]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/e0c940d6-fe74-4d8a-a2f9-a80680e02e19.jpg",
+  "description": "２２歳同士のカップル・ユミ(奥田 咲)とマコト。共に愛し合い、同棲する二人だったが、ミュージシャンを目指すマコトが東京で一旗上げるために上京し、遠距離恋愛となる。毎日のように連絡を取り合う二人だったが、世間の冷たさをお互いが知ることとなり、やがて疎遠となっていく。その10年後、二人が33歳になった時、夢をあきらめかけていたマコトの前に突然マユミが現れ…。",
+  "channelId": 122,
+  "duration": 4893.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_330480/as_330480.m3u8",
+  "vodStart": "2026-11-27T03:51:22.000+09:00",
+  "vodEnd": "2026-12-04T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_330480/as_330480.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_330480/as_330480.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

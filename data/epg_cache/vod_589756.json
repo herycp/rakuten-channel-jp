@@ -1,0 +1,32 @@
+{
+  "id": 589756,
+  "title": "日本全国撮りパチの旅11（前半）",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e4b1fcd8-2117-4d27-b8df-f342bedd8b10.jpg",
+  "description": "今回二人が訪れたのは千葉県柏市の「楽園柏店」しんのすけは、宇宙一詳しいと豪語する6号機の新台「HEY!鏡」を実戦。一方のウシオは皆の批判をものともせず「ツインドラゴンハナハナ」へ。",
+  "channelId": 130,
+  "duration": 3300.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "（ｃ）エンタメ〜テレ",
+  "seriesId": 6696,
+  "seriesTitle": "パチスロ〜ライフ",
+  "seasonId": 6738,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207449/as_207449.m3u8",
+  "vodStart": "2026-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207449/as_207449.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207449/as_207449.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

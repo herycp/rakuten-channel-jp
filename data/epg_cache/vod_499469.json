@@ -1,0 +1,32 @@
+{
+  "id": 499469,
+  "title": "吾輩は猫である！",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436519/images/as_436519_resized_wagahaiha_nekodearu.jpg",
+  "description": "借金のカタにとられた1匹の白猫。その猫が原因で4人の男女の運命が複雑に絡み合い物語が展開していく。対戦相手を半殺しにして留置場に入れられた女格闘家・美那（ミナ）。出所してきた彼女を待っていたライバルのアンナは美那が記憶喪失に陥っていることに気づくが、美那はすぐさま地下格闘技大会に出場させられることに。闇の仕事にアルバイトに来た男・行方 （ナメカタ）。彼はひょんなことから白猫を巡る逃亡劇に巻き込まれてゆく。友達がいないスケボー少女すず。愛する白猫が奪われた彼女は、スケボーとパルクールを駆使して組織に忍び込む。息をつかせぬスリル、キレのある伏線と回収、少し前までは普通だった4人と1匹の織りなすドラマが新鮮なカタルシスへ結実する。",
+  "channelId": 60,
+  "duration": 6820.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2021「吾輩は猫である！」製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436519/as_436519.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436519/as_436519.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436519/as_436519.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

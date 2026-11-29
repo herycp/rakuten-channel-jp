@@ -1,0 +1,32 @@
+{
+  "id": 587977,
+  "title": "Radio Goomo",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b3532263-ddbd-4bd5-bc2a-3881bd5fa2b4.jpg",
+  "description": "Goomo’s discovers a noisy Heavy Metal Rock music box which he thinks is awesome but drives everyone elso on Jammbo crazy. Something must be done! Bello and Mina fool Goomo with a magic trick that makes the box “disappear”.Without his \"Wamma Jamma\" box Goomo is distraught.Bello and Mina realize how important Goomo’s music is to him and make the box reappear.In the process Goomo realizes that it's ok if they don't like his music, he has plenty of music boxes to satisfy everyone!",
+  "channelId": 128,
+  "duration": 692.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236951/as_236951.m3u8",
+  "vodStart": "2026-11-23T02:52:38.000+09:00",
+  "vodEnd": "2026-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236951/as_236951.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_236951/as_236951.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 499428,
+  "title": "スプートニク（THE SPUTNIK）【吹替版】",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436478/images/as_436478_resized_sputnik.jpg",
+  "description": "ある事がきっかけで医師免許剥奪の瀬戸際に立つタチアナが、軍関係者の依頼を受け、謎の秘密施設に送り込まれた。そこには一人の男が隔離されており、様々な検査が行われていた。男はコンスタンティンという宇宙飛行士であり、なんと彼は地球へ帰還する際に、宇宙空間で謎の生物に寄生されていたのだ。夜になるとコンスタンティンはうめき声をあげ、口から未知の生物を吐き出すのである。そして、その生物は自由に動き回り、人間を捕食して満足すると再び宿主であるコンスタンティンの体内に戻っていく。軍はこの謎の生物を兵器化するために、コンスタンティンとの共生を断って分離するようタチアナに命じるが、タチアナは自分が取るべき行動について悩み、やがて信念を持って行動に出るのであった。",
+  "channelId": 60,
+  "duration": 6832.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C） NMG Studio LLC 2020",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436478/as_436478.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2028-10-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436478/as_436478.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436478/as_436478.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

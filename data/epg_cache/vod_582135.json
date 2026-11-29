@@ -1,0 +1,32 @@
+{
+  "id": 582135,
+  "title": "企画11[PG12]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8b471f6d-8ef1-424e-892c-d96fe0b89fca.jpg",
+  "description": "0",
+  "channelId": 123,
+  "duration": 1622.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "PG12",
+  "copyright": "(c)DUALIS",
+  "seriesId": 7277,
+  "seriesTitle": "アキバノトリコ",
+  "seasonId": 7394,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RSGSR-rakutenJP/as_189705/as_189705.m3u8",
+  "vodStart": "2023-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RSGSR-rakutenJP/as_189705/as_189705.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RSGSR-rakutenJP/as_189705/as_189705.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

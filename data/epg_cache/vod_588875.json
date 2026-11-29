@@ -1,0 +1,32 @@
+{
+  "id": 588875,
+  "title": "第2話 ぼくはかいぞく",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/803b76f0-27d2-4778-a777-9380251e8de8.jpg",
+  "description": "にこにこ島にやって来たのは、海賊の男の子、ぽろり。 海賊に反対するじゃじゃ丸は島から追い出そうとするが、ぽろりがやってきた理由を知ると、すぐに考えを変える。ぽろりがにこにこ島に来た理由とは…。",
+  "channelId": 128,
+  "duration": 448.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "(C)「にこにこ・ぷん NEO」製作委員会／スタジオじゃぴぽ",
+  "seriesId": 27014,
+  "seriesTitle": "にこにこ・ぷん NEO",
+  "seasonId": 29052,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440651/as_440651.m3u8",
+  "vodStart": "2026-11-28T14:26:23.000+09:00",
+  "vodEnd": "2026-12-05T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440651/as_440651.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440651/as_440651.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

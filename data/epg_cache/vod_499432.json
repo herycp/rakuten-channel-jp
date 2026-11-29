@@ -1,0 +1,32 @@
+{
+  "id": 499432,
+  "title": "かくも長き道のり",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436482/images/as_436482_resized_kakumo_nagaki_michinori.jpg",
+  "description": "2017年の伊参スタジオ映画祭シナリオ大賞で審査員奨励賞を受賞した屋良朝建の脚本を、屋良朝建自ら監督を務めて映画化したラブストーリー。主人公、椎名遼子は25歳の新人女優。オーディションで連続ドラマに抜擢されたばかりだ。夏の終わりに４カ月ぶりに故郷の山の中の村に帰って来た。2５歳年上の恋人、村木順次と別れるように所属事務所から迫られていたのだ。村木は元プロの賭博師で、今は山の中で静かに暮らしている。孤児として生きてきた遼子にとっては唯一愛する人。女優を目指す遼子を支えてくれた、かけがえのない存在。別れの決断は出来ないでいた。一方、事務所はマネージャーを現地に放ち、身辺整理を迫るのだが、遼子には思いもよらない危機が迫っていた。",
+  "channelId": 60,
+  "duration": 4274.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2021 かくも長き道のり All Rights Reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436482/as_436482.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436482/as_436482.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436482/as_436482.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

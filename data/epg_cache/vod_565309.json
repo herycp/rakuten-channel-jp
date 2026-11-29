@@ -1,0 +1,32 @@
+{
+  "id": 565309,
+  "title": "ともしび[R15+]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/b013568c-79bd-4cca-845c-62481831d507.jpg",
+  "description": "公立図書館に勤める八島裕子は、普段は同僚と親しく交わることもない大人しい女の子。しかし、彼女には別の一面があった。本を届けている不動産屋で合鍵をこっそり拝借しては、職場からほど近くに建つマンションの部屋に忍び込み、住人を怖がらせて追い出しているのだ。彼女はマンションの202号室に住む青年・越野守を一方的に慕い、何とかして彼を独占したいと願っていた。",
+  "channelId": 122,
+  "duration": 4733.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） 2004ユーロスペース",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100501/as_100501.m3u8",
+  "vodStart": "2022-08-30T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100501/as_100501.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100501/as_100501.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

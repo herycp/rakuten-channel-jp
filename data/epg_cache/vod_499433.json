@@ -1,0 +1,32 @@
+{
+  "id": 499433,
+  "title": "クローゼット closet",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436483/images/as_436483_resized_closet.jpg",
+  "description": "タイトルとなった「クローゼット」に込められた二重の意味は何か？数々の海外映画祭で多数受賞・上映中の本作は日本だけでなく世界中のソーシャルディスタンス時代の私たちに静かに刺さる必見の映画となっている。寄り添う誰かがいれば君は死ななかったのか？交通事故で“男性機能“が不能になった男。一生SEXも出来ず子供も作れない。そんな男がたどり着いた場所は「添い寝屋」。そこは10代〜70代までの男女のお客が来る人間交差点。傍目には幸せに見える生活の中で、本当に親しい周りの人に【心のSOS】を出せない大人たち。救いようの無い孤独感と絶望感を抱えた男。そして孤独と絶望の中で生きる一人の女性に「一緒に死んで欲しい」と乞われる。彼の選択は...。",
+  "channelId": 60,
+  "duration": 5642.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2020映画「クローゼット」製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436483/as_436483.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436483/as_436483.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436483/as_436483.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

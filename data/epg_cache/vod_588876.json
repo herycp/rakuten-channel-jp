@@ -1,0 +1,32 @@
+{
+  "id": 588876,
+  "title": "第3話 ハヒフホ・カレー①",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/5887d393-1f98-4e36-af39-5297146da046.jpg",
+  "description": "ぴっころが美味しいカレーライスを作ると知って、大喜びのぽろりとじゃじゃ丸は、カレーをいただく代わりにぴっころのお手伝いをすることに。ところが、ぴっころのいない間に勝手なことをしてしまい大ピンチに！！",
+  "channelId": 128,
+  "duration": 465.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "(C)「にこにこ・ぷん NEO」製作委員会／スタジオじゃぴぽ",
+  "seriesId": 27014,
+  "seriesTitle": "にこにこ・ぷん NEO",
+  "seasonId": 29052,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440652/as_440652.m3u8",
+  "vodStart": "2026-11-26T14:52:12.000+09:00",
+  "vodEnd": "2026-12-03T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440652/as_440652.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440652/as_440652.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
