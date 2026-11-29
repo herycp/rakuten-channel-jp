@@ -208,12 +208,11 @@ def fetch_vod_api(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate VOD M3U dari program dengan vodStatus == 1 memakai episodeId")
+    parser = argparse.ArgumentParser(description="Generate VOD M3U (tanpa EPG) dari program vodStatus == 1")
     parser.add_argument("--anchor-date", default="", help="Tanggal acuan YYYY-MM-DD (default: hari ini JST)")
     parser.add_argument("--past-days", type=int, default=7, help="Hari ke belakang (default: 7 -> H-7)")
     parser.add_argument("--future-days", type=int, default=1, help="Hari ke depan (default: 1 -> H+1)")
     parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori file programs_YYYY-MM-DD.json")
-    parser.add_argument("--epg-url", default="", help="URL EPG XML/GZ untuk x-tvg-url")
     parser.add_argument("--platform", default="WEB", help="Platform API (default: WEB)")
     parser.add_argument("--workers", type=int, default=16, help="Worker paralel panggil API VOD (default: 16)")
     parser.add_argument("--timeout", type=float, default=15.0, help="Timeout HTTP detik (default: 15.0)")
@@ -327,11 +326,8 @@ def main():
 
     sorted_programs = sorted(vod_programs, key=sort_key)
 
-    lines: list[str] = []
-    if args.epg_url.strip():
-        lines.append(f'#EXTM3U x-tvg-url="{escape_attr(args.epg_url.strip())}"')
-    else:
-        lines.append("#EXTM3U")
+    # Header M3U murni tanpa x-tvg-url (tanpa EPG)
+    lines: list[str] = ["#EXTM3U"]
 
     written_count = 0
     drm_count = 0
@@ -345,12 +341,12 @@ def main():
         ch_name = ch_meta.get("title") or item["ch_id"]
         stamp = item["dt_start"].strftime("%m/%d %H:%M") if item["dt_start"].year > 1 else ""
         display_title = f"[{stamp}] {item['title']}" if stamp else item["title"]
-        group_title = "Rakuten VOD / Catchup" if args.group_mode == "vod" else f"VOD - {ch_name}"
+        group_title = "Rakuten VOD" if args.group_mode == "vod" else f"VOD - {ch_name}"
         logo = pick_url(vod_data, ["thumbnailUrl", "posterUrl"], fallback=item["logo"])
 
+        # Tanpa tvg-id agar tidak terikat dengan EPG
         extinf = [
             "#EXTINF:-1",
-            f'tvg-id="{escape_attr(item["ch_id"])}"',
             f'tvg-name="{escape_attr(display_title)}"',
         ]
         if logo:
