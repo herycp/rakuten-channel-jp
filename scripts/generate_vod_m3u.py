@@ -42,19 +42,75 @@ def pick_url(item: dict, keys: list[str], fallback: str = "") -> str:
     return fallback
 
 
+def is_manifest_url(val: str) -> bool:
+    if not val.startswith(("http://", "https://")):
+        return False
+    lower = val.lower()
+    return (
+        ".m3u8" in lower
+        or ".mpd" in lower
+        or "/vod/" in lower
+        or "manifest" in lower
+    )
+
+
+def extract_vod_stream_url(item: dict) -> str:
+    if not isinstance(item, dict):
+        return ""
+    for key in ("_vodUrl", "vodUrl", "streamUrl", "hlsUrl", "playUrl"):
+        val = clean_text(item.get(key))
+        if val.startswith(("http://", "https://")):
+            return val
+
+    generic_url = clean_text(item.get("url"))
+    if is_manifest_url(generic_url):
+        return generic_url
+
+    return ""
+
+
+def is_vod_enabled(prog: dict) -> bool:
+    if not isinstance(prog, dict):
+        return False
+
+    vod_status = prog.get("vodStatus")
+    if vod_status not in (None, False, 0, "0", "", "NONE", "DISABLED", "FALSE"):
+        return True
+
+    vod_obj = prog.get("vod")
+    if isinstance(vod_obj, dict) and vod_obj:
+        return True
+
+    if clean_text(prog.get("vodId")):
+        return True
+
+    if extract_vod_stream_url(prog):
+        return True
+
+    return False
+
+
+def get_vod_lookup_id(prog: dict) -> str:
+    if not isinstance(prog, dict):
+        return ""
+    vod_obj = prog.get("vod")
+    if isinstance(vod_obj, dict):
+        for key in ("id", "vodId", "contentId", "programId"):
+            val = clean_text(vod_obj.get(key))
+            if val:
+                return val
+    for key in ("vodId", "id"):
+        val = clean_text(prog.get(key))
+        if val:
+            return val
+    return ""
+
+
 def parse_iso_dt(iso_str: str) -> datetime | None:
     try:
         return datetime.fromisoformat(iso_str)
     except (ValueError, TypeError):
         return None
-
-
-def is_vod_enabled(prog: dict) -> bool:
-    if prog.get("vodStatus") in (1, "1", True):
-        return True
-    if extract_vod_stream_url(prog):
-        return True
-    return False
 
 
 def get_window_dates(anchor_str: str = "", past_days: int = 7, future_days: int = 1) -> list[date]:
@@ -84,15 +140,10 @@ def build_license_key(license_url: str, referer: str = DEFAULT_REFERER) -> str:
     return f"{license_url}|R{{SSM}}|"
 
 
-def extract_vod_stream_url(item: dict) -> str:
-    for key in ("_vodUrl", "vodUrl", "streamUrl", "hlsUrl", "playUrl", "url"):
-        val = clean_text(item.get(key))
-        if val.startswith(("http://", "https://")):
-            return val
-    return ""
-
-
 def extract_vod_drm(vod_item: dict, vod_url: str, container_data: dict | None = None) -> dict:
+    if not isinstance(vod_item, dict):
+        vod_item = {}
+
     cached_drm = vod_item.get("_drm")
     if isinstance(cached_drm, dict) and cached_drm.get("has_drm"):
         lic_key = clean_text(cached_drm.get("licenseKey"))
@@ -232,7 +283,7 @@ def load_json_if_exists(path: str) -> dict | None:
 
 
 def resolve_vod_item(
-    vod_id: str,
+    lookup_id: str,
     cache_dir: str,
     allow_api_fallback: bool,
     platform: str,
@@ -240,29 +291,29 @@ def resolve_vod_item(
     retries: int,
     backoff_sec: float,
 ) -> tuple[str, dict | None]:
-    vod_file = os.path.join(cache_dir, f"vod_{vod_id}.json") if cache_dir else ""
+    vod_file = os.path.join(cache_dir, f"vod_{lookup_id}.json") if cache_dir else ""
     cached = load_json_if_exists(vod_file)
     if cached and extract_vod_stream_url(cached):
-        return vod_id, cached
+        return lookup_id, cached
 
     if not allow_api_fallback:
-        return vod_id, None
+        return lookup_id, None
 
     try:
         fetched = fetch_vod_by_id(
-            vod_id=vod_id,
+            vod_id=lookup_id,
             platform=platform,
             timeout=timeout,
             retries=retries,
             backoff_sec=backoff_sec,
         )
-        if fetched and vod_file:
+        if fetched and extract_vod_stream_url(fetched) and vod_file:
             os.makedirs(cache_dir, exist_ok=True)
             with open(vod_file, "w", encoding="utf-8") as f:
                 json.dump(fetched, f, ensure_ascii=False, indent=2)
-        return vod_id, fetched
+        return lookup_id, fetched
     except Exception:
-        return vod_id, None
+        return lookup_id, None
 
 
 def build_vod_m3u(
@@ -322,11 +373,11 @@ def build_vod_m3u(
                     meta["order"] = ch_order
 
             for prog in ch.get("programs") or []:
-                if not isinstance(prog, dict) or not is_vod_enabled(prog):
+                if not is_vod_enabled(prog):
                     continue
 
                 p_ch_id = clean_text(prog.get("channelId")) or ch_id
-                prog_id = clean_text(prog.get("id"))
+                lookup_id = get_vod_lookup_id(prog)
                 start_raw = clean_text(prog.get("start"))
                 end_raw = clean_text(prog.get("end"))
                 if not p_ch_id or not start_raw or not end_raw:
@@ -356,15 +407,15 @@ def build_vod_m3u(
                 candidate_programs.append(
                     {
                         "p_ch_id": p_ch_id,
-                        "prog_id": prog_id,
+                        "lookup_id": lookup_id,
                         "prog": prog,
                         "ch_logo": ch_logo,
                         "dt_start": dt_start_jst,
                         "dt_end": dt_end_jst,
                     }
                 )
-                if prog_id and not extract_vod_stream_url(prog):
-                    vod_ids_to_resolve.add(prog_id)
+                if lookup_id and not extract_vod_stream_url(prog):
+                    vod_ids_to_resolve.add(lookup_id)
 
     resolved_vods: dict[str, dict] = {}
     if vod_ids_to_resolve:
@@ -392,13 +443,13 @@ def build_vod_m3u(
 
     for cand in candidate_programs:
         p_ch_id = cand["p_ch_id"]
-        prog_id = cand["prog_id"]
+        lookup_id = cand["lookup_id"]
         prog = cand["prog"]
         ch_logo = cand["ch_logo"]
         dt_start_jst = cand["dt_start"]
         dt_end_jst = cand["dt_end"]
 
-        vod_item = resolved_vods.get(prog_id) if prog_id else None
+        vod_item = resolved_vods.get(lookup_id) if lookup_id else None
         source_obj = vod_item if vod_item else prog
 
         vod_url = extract_vod_stream_url(source_obj)
@@ -408,7 +459,7 @@ def build_vod_m3u(
 
         drm_info = extract_vod_drm(source_obj, vod_url)
         playable_url = clean_text(source_obj.get("_playableUrl")) or build_stream_url(vod_url)
-        prog_title = clean_text(prog.get("title")) or clean_text(source_obj.get("title")) or f"VOD {prog_id}"
+        prog_title = clean_text(prog.get("title")) or clean_text(source_obj.get("title")) or f"VOD {lookup_id}"
         prog_logo = pick_url(
             source_obj,
             ["thumbnailUrl", "posterUrl"],
@@ -418,7 +469,7 @@ def build_vod_m3u(
         slot_key = (p_ch_id, dt_start_jst.isoformat())
         vod_entries_by_key[slot_key] = {
             "ch_id": p_ch_id,
-            "prog_id": prog_id,
+            "lookup_id": lookup_id,
             "title": prog_title,
             "logo": prog_logo,
             "dt_start": dt_start_jst,
