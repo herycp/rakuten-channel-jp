@@ -70,7 +70,7 @@ def fetch_programs_by_date(
 
 
 def clean_text(val: object) -> str:
-    if not val:
+    if val is None:
         return ""
     text = html.unescape(str(val))
     text = re.sub(r"<[^>]+>", " ", text)
@@ -106,7 +106,7 @@ def build_stream_with_headers(
 
 
 def extract_drm_details(container_data: dict, vod_item: dict, vod_url: str) -> dict:
-    drm_obj = {}
+    drm_obj: dict = {}
     if isinstance(container_data, dict) and isinstance(container_data.get("drm"), dict):
         drm_obj.update(container_data["drm"])
     if isinstance(vod_item, dict) and isinstance(vod_item.get("drm"), dict):
@@ -147,6 +147,14 @@ def extract_drm_details(container_data: dict, vod_item: dict, vod_url: str) -> d
     }
 
 
+def extract_vod_stream_url(item: dict) -> str:
+    for key in ("vodUrl", "streamUrl", "hlsUrl", "playUrl", "url"):
+        val = clean_text(item.get(key))
+        if val.startswith(("http://", "https://")):
+            return val
+    return ""
+
+
 def fetch_vod_by_id(
     vod_id: str,
     platform: str = "WEB",
@@ -171,13 +179,13 @@ def fetch_vod_by_id(
             selected = dict(container["vods"][0])
     elif isinstance(data, list) and data and isinstance(data[0], dict):
         selected = dict(data[0])
-    elif isinstance(container, dict) and container.get("vodUrl"):
+    elif isinstance(container, dict) and extract_vod_stream_url(container):
         selected = dict(container)
 
     if not selected:
         return None
 
-    vod_url = clean_text(selected.get("vodUrl") or selected.get("streamUrl") or selected.get("url"))
+    vod_url = extract_vod_stream_url(selected)
     drm_info = extract_drm_details(container, selected, vod_url)
     playable_url = build_stream_with_headers(vod_url)
 
@@ -292,6 +300,18 @@ def load_or_fetch_day(
         return idx, None
 
 
+def is_drm_expired(drm_info: dict) -> bool:
+    expiry_str = clean_text((drm_info or {}).get("expiry"))
+    if not expiry_str:
+        return False
+    dt_exp = parse_iso_dt(expiry_str)
+    if not dt_exp:
+        return False
+    if dt_exp.tzinfo is None:
+        dt_exp = dt_exp.replace(tzinfo=JST)
+    return datetime.now(JST) >= dt_exp
+
+
 def load_or_fetch_vod(
     vod_id: str,
     platform: str,
@@ -299,20 +319,22 @@ def load_or_fetch_vod(
     timeout: float,
     retries: int,
     backoff_sec: float,
+    no_cache: bool = False,
 ) -> tuple[str, dict | None]:
     cache_file = os.path.join(cache_dir, f"vod_{vod_id}.json") if cache_dir else ""
-    if cache_file and os.path.isfile(cache_file):
+    if not no_cache and cache_file and os.path.isfile(cache_file):
         try:
             with open(cache_file, "r", encoding="utf-8") as f:
                 cached = json.load(f)
-            if isinstance(cached, dict) and cached.get("_vodUrl"):
-                vod_url = clean_text(cached.get("_vodUrl") or cached.get("vodUrl"))
+            if isinstance(cached, dict):
+                vod_url = clean_text(cached.get("_vodUrl")) or extract_vod_stream_url(cached)
                 drm_info = cached.get("_drm") or extract_drm_details({}, cached, vod_url)
-                playable_url = clean_text(cached.get("_playableUrl")) or build_stream_with_headers(vod_url)
-                cached["_vodUrl"] = vod_url
-                cached["_playableUrl"] = playable_url
-                cached["_drm"] = drm_info
-                return vod_id, cached
+                if vod_url and not is_drm_expired(drm_info):
+                    playable_url = clean_text(cached.get("_playableUrl")) or build_stream_with_headers(vod_url)
+                    cached["_vodUrl"] = vod_url
+                    cached["_playableUrl"] = playable_url
+                    cached["_drm"] = drm_info
+                    return vod_id, cached
         except Exception:
             pass
 
@@ -330,6 +352,20 @@ def load_or_fetch_vod(
                 json.dump(vod_item, f, ensure_ascii=False, indent=2)
         return vod_id, vod_item
     except Exception:
+        if cache_file and os.path.isfile(cache_file):
+            try:
+                with open(cache_file, "r", encoding="utf-8") as f:
+                    cached = json.load(f)
+                if isinstance(cached, dict):
+                    vod_url = clean_text(cached.get("_vodUrl")) or extract_vod_stream_url(cached)
+                    drm_info = cached.get("_drm") or extract_drm_details({}, cached, vod_url)
+                    playable_url = clean_text(cached.get("_playableUrl")) or build_stream_with_headers(vod_url)
+                    cached["_vodUrl"] = vod_url
+                    cached["_playableUrl"] = playable_url
+                    cached["_drm"] = drm_info
+                    return vod_id, cached
+            except Exception:
+                pass
         return vod_id, None
 
 
@@ -370,7 +406,7 @@ def enrich_with_vod(prog: dict, vod_by_id: dict[str, dict]) -> dict:
     if not vod_item:
         return enriched
 
-    vod_url = clean_text(vod_item.get("_vodUrl") or vod_item.get("vodUrl"))
+    vod_url = clean_text(vod_item.get("_vodUrl")) or extract_vod_stream_url(vod_item)
     drm_info = vod_item.get("_drm") or extract_drm_details({}, vod_item, vod_url)
     playable_url = clean_text(vod_item.get("_playableUrl")) or build_stream_with_headers(vod_url)
 
@@ -503,8 +539,9 @@ def build_xmltv(
             t_el.text = prog_title
 
             info_badges = []
-            if rating and f"[{rating}]" not in prog_desc:
-                info_badges.append(f"[{rating}]")
+            rating_tag = f"[{rating}]" if rating else ""
+            if rating_tag and rating_tag not in prog_title and rating_tag not in prog_desc:
+                info_badges.append(rating_tag)
             if prog.get("_vod_matched"):
                 v_start = clean_text(prog.get("vodStart"))[:10]
                 v_end = clean_text(prog.get("vodEnd"))[:10]
@@ -561,103 +598,4 @@ def write_gzip_xml(xml_bytes: bytes, out_gz_path: str) -> None:
 def main():
     t0 = time.perf_counter()
     parser = argparse.ArgumentParser(description="Parallel H-7..H+1 XMLTV & Gzip generator")
-    parser.add_argument("--anchor-date", default="", help="Tanggal acuan YYYY-MM-DD (default: hari ini JST)")
-    parser.add_argument("--past-days", type=int, default=7, help="Hari ke belakang (default: 7 -> H-7)")
-    parser.add_argument("--future-days", type=int, default=1, help="Hari ke depan (default: 1 -> H+1)")
-    parser.add_argument("--platform", default="WEB", help="Platform API (default: WEB)")
-    parser.add_argument("--lang", default="ja", help="Kode bahasa XMLTV (default: ja)")
-    parser.add_argument("--schedule-workers", type=int, default=6, help="Worker paralel fetch jadwal harian (default: 6)")
-    parser.add_argument("--workers", type=int, default=16, help="Worker paralel fetch detail VOD (default: 16)")
-    parser.add_argument("--timeout", type=float, default=15.0, help="Timeout HTTP per request detik (default: 15.0)")
-    parser.add_argument("--retries", type=int, default=2, help="Jumlah percobaan ulang saat gagal (default: 2)")
-    parser.add_argument("--backoff", type=float, default=0.5, help="Jeda dasar backoff retry detik (default: 0.5)")
-    parser.add_argument("--pretty", action="store_true", help="Format XML dengan indentasi")
-    parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori cache harian & VOD")
-    parser.add_argument("--out-xml", default="epg.xml", help="Path output XMLTV")
-    parser.add_argument("--out-gz", default="epg.xml.gz", help="Path output XMLTV Gzip")
-    args = parser.parse_args()
-
-    anchor_date, window_dates = get_window_dates(args.anchor_date, args.past_days, args.future_days)
-    active_date_strs = {d.isoformat() for d in window_dates}
-    window_start_jst = datetime.combine(window_dates[0], datetime.min.time(), tzinfo=JST)
-    window_end_jst = datetime.combine(window_dates[-1] + timedelta(days=1), datetime.min.time(), tzinfo=JST)
-
-    # 1. Fetch jadwal H-7..H+1 secara paralel
-    ordered_payloads: list[dict | None] = [None] * len(window_dates)
-    with ThreadPoolExecutor(max_workers=max(1, args.schedule_workers)) as sched_pool:
-        sched_futures = [
-            sched_pool.submit(
-                load_or_fetch_day,
-                idx,
-                day,
-                anchor_date,
-                args.platform,
-                args.cache_dir,
-                args.timeout,
-                args.retries,
-                args.backoff,
-            )
-            for idx, day in enumerate(window_dates)
-        ]
-        for fut in as_completed(sched_futures):
-            idx, data = fut.result()
-            ordered_payloads[idx] = data
-
-    payloads = [p for p in ordered_payloads if p is not None]
-    if not payloads:
-        raise RuntimeError("Tidak ada data EPG yang berhasil dimuat.")
-
-    needed_vod_ids = collect_needed_vod_ids(payloads, window_start_jst, window_end_jst)
-    prune_old_cache(args.cache_dir, active_date_strs, set(needed_vod_ids))
-
-    # 2. Fetch detail VOD secara paralel
-    vod_by_id: dict[str, dict] = {}
-    if needed_vod_ids:
-        with ThreadPoolExecutor(max_workers=max(1, args.workers)) as vod_pool:
-            vod_futures = [
-                vod_pool.submit(
-                    load_or_fetch_vod,
-                    vid,
-                    args.platform,
-                    args.cache_dir,
-                    args.timeout,
-                    args.retries,
-                    args.backoff,
-                )
-                for vid in needed_vod_ids
-            ]
-            for fut in as_completed(vod_futures):
-                vid, item = fut.result()
-                if item:
-                    vod_by_id[vid] = item
-
-    # 3. Bangun XMLTV & tulis file + kompresi Gzip
-    xml_content = build_xmltv(
-        payloads=payloads,
-        window_dates=window_dates,
-        vod_by_id=vod_by_id,
-        lang=args.lang,
-        pretty=args.pretty,
-    )
-    xml_bytes = xml_content.encode("utf-8")
-
-    out_dir = os.path.dirname(args.out_xml)
-    if out_dir:
-        os.makedirs(out_dir, exist_ok=True)
-    with open(args.out_xml, "wb") as f:
-        f.write(xml_bytes)
-
-    if args.out_gz:
-        write_gzip_xml(xml_bytes, args.out_gz)
-
-    elapsed = time.perf_counter() - t0
-    raw_kb = len(xml_bytes) / 1024
-    gz_kb = (os.path.getsize(args.out_gz) / 1024) if args.out_gz and os.path.isfile(args.out_gz) else 0
-    print(
-        f"[DONE in {elapsed:.2f}s] {args.out_xml} ({raw_kb:.1f} KB) | "
-        f"{args.out_gz} ({gz_kb:.1f} KB) | VOD: {len(vod_by_id)}/{len(needed_vod_ids)}"
-    )
-
-
-if __name__ == "__main__":
-    main()
+    parser.add
