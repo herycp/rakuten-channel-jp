@@ -1,4 +1,4 @@
-name: Daily Rakuten M3U Playlist (04:00 WIB)
+name: Daily Rakuten Live & VOD M3U Playlists (04:00 WIB)
 
 on:
   schedule:
@@ -7,9 +7,13 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: "Tanggal YYYY-MM-DD (kosongkan untuk hari ini JST)"
+        description: "Tanggal acuan YYYY-MM-DD (kosongkan untuk hari ini JST)"
         required: false
         default: ""
+      group_mode:
+        description: "Mode grup VOD M3U: 'channel' (VOD - Nama Channel) atau 'vod' (satu grup)"
+        required: false
+        default: "channel"
 
 permissions:
   contents: write
@@ -27,37 +31,50 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate M3U playlist from cached JSON
+      - name: Generate Live & VOD M3U playlists from cached JSON
         run: |
           TARGET_DATE="${{ inputs.date || '' }}"
+          GROUP_MODE="${{ inputs.group_mode || 'channel' }}"
           EPG_RAW_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/epg.xml.gz"
 
-          M3U_ARGS=(
+          LIVE_ARGS=(
             --cache-dir data/epg_cache
             --epg-url "$EPG_RAW_URL"
             --out-m3u rakuten.m3u
           )
 
+          VOD_ARGS=(
+            --past-days 7
+            --future-days 1
+            --cache-dir data/epg_cache
+            --epg-url "$EPG_RAW_URL"
+            --group-mode "$GROUP_MODE"
+            --out-m3u rakuten_vod.m3u
+          )
+
           if [ -n "$TARGET_DATE" ]; then
-            M3U_ARGS+=(--date "$TARGET_DATE")
+            LIVE_ARGS+=(--date "$TARGET_DATE")
+            VOD_ARGS+=(--anchor-date "$TARGET_DATE")
           fi
 
-          python scripts/generate_m3u.py "${M3U_ARGS[@]}"
+          python scripts/generate_m3u.py "${LIVE_ARGS[@]}"
+          python scripts/generate_vod_m3u.py "${VOD_ARGS[@]}"
 
           test -s rakuten.m3u
-          ls -lh rakuten.m3u
+          test -s rakuten_vod.m3u
+          ls -lh rakuten.m3u rakuten_vod.m3u
 
-      - name: Commit and push M3U playlist
+      - name: Commit and push M3U playlists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -A rakuten.m3u
+          git add -A rakuten.m3u rakuten_vod.m3u
 
           if git diff --staged --quiet; then
-            echo "Tidak ada perubahan pada rakuten.m3u."
+            echo "Tidak ada perubahan pada rakuten.m3u maupun rakuten_vod.m3u."
           else
-            git commit -m "chore: daily update Rakuten M3U playlist at 04:00 WIB ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "chore: daily update Rakuten Live & VOD M3U playlists at 04:00 WIB ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi
