@@ -131,14 +131,14 @@ def extract_drm_from_obj(vod_item: dict, container_data: dict, vod_url: str) -> 
 
 
 def fetch_vod_api(
-    prog_id: str,
+    episode_id: str,
     platform: str = "WEB",
     timeout: float = 15.0,
     retries: int = 2,
     backoff_sec: float = 0.5,
 ) -> tuple[str, dict | None, str]:
     query = urllib.parse.urlencode({"platform": platform})
-    url = f"{VOD_DETAIL_API_URL}/{urllib.parse.quote(str(prog_id))}?{query}"
+    url = f"{VOD_DETAIL_API_URL}/{urllib.parse.quote(str(episode_id))}?{query}"
 
     last_err = ""
     attempts = max(1, retries + 1)
@@ -164,7 +164,11 @@ def fetch_vod_api(
 
                 if isinstance(container.get("vods"), list) and container["vods"]:
                     for item in container["vods"]:
-                        if isinstance(item, dict) and str(item.get("id", "")).strip() == str(prog_id).strip():
+                        if not isinstance(item, dict):
+                            continue
+                        item_ep_id = clean_text(item.get("episodeId"))
+                        item_id = clean_text(item.get("id"))
+                        if str(episode_id).strip() in (item_ep_id, item_id):
                             selected = dict(item)
                             break
                     if selected is None and isinstance(container["vods"][0], dict):
@@ -175,17 +179,17 @@ def fetch_vod_api(
                     selected = dict(container)
 
                 if not selected:
-                    return prog_id, None, f"data kosong/tidak ada vods: {raw_body[:220]}"
+                    return episode_id, None, f"data kosong/tidak ada vods: {raw_body[:220]}"
 
                 vod_url = extract_stream_from_obj(selected) or extract_stream_from_obj(container)
                 if not vod_url:
-                    return prog_id, None, f"tidak ada vodUrl di respons: {raw_body[:220]}"
+                    return episode_id, None, f"tidak ada vodUrl di respons: {raw_body[:220]}"
 
                 drm_info = extract_drm_from_obj(selected, container, vod_url)
                 selected["_vodUrl"] = vod_url
                 selected["_playableUrl"] = build_stream_url(vod_url)
                 selected["_drm"] = drm_info
-                return prog_id, selected, ""
+                return episode_id, selected, ""
 
         except urllib.error.HTTPError as e:
             err_body = ""
@@ -200,11 +204,11 @@ def fetch_vod_api(
         if attempt < attempts:
             time.sleep(backoff_sec * attempt)
 
-    return prog_id, None, last_err
+    return episode_id, None, last_err
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate VOD M3U dari program dengan vodStatus == 1")
+    parser = argparse.ArgumentParser(description="Generate VOD M3U dari program dengan vodStatus == 1 memakai episodeId")
     parser.add_argument("--anchor-date", default="", help="Tanggal acuan YYYY-MM-DD (default: hari ini JST)")
     parser.add_argument("--past-days", type=int, default=7, help="Hari ke belakang (default: 7 -> H-7)")
     parser.add_argument("--future-days", type=int, default=1, help="Hari ke depan (default: 1 -> H+1)")
@@ -223,10 +227,9 @@ def main():
 
     channels_meta: dict[str, dict] = {}
     vod_programs: list[dict] = []
-    seen_prog_ids: set[str] = set()
+    seen_episode_ids: set[str] = set()
     files_read = 0
 
-    # Langkah 1 & 2: Baca file JSON jadwal, cari section programs, cek vodStatus == 1
     for day in window_dates:
         day_file = os.path.join(args.cache_dir, f"programs_{day.isoformat()}.json")
         if not os.path.isfile(day_file):
@@ -258,14 +261,13 @@ def main():
                 if not isinstance(prog, dict):
                     continue
 
-                # Hanya proses jika vodStatus == 1, selain itu lewati
                 if prog.get("vodStatus") not in (1, "1", True):
                     continue
 
-                prog_id = clean_text(prog.get("id"))
-                if not prog_id or prog_id in seen_prog_ids:
+                episode_id = clean_text(prog.get("episodeId"))
+                if not episode_id or episode_id in seen_episode_ids:
                     continue
-                seen_prog_ids.add(prog_id)
+                seen_episode_ids.add(episode_id)
 
                 p_ch_id = clean_text(prog.get("channelId")) or ch_id
                 dt_start = parse_iso_dt(clean_text(prog.get("start")))
@@ -278,19 +280,18 @@ def main():
 
                 vod_programs.append(
                     {
-                        "prog_id": prog_id,
+                        "episode_id": episode_id,
                         "ch_id": p_ch_id,
-                        "title": clean_text(prog.get("title")) or f"VOD {prog_id}",
+                        "title": clean_text(prog.get("title")) or f"VOD {episode_id}",
                         "logo": pick_url(prog, ["thumbnailUrl", "posterUrl"], fallback=ch_logo),
                         "dt_start": dt_start_jst,
                     }
                 )
 
     print(
-        f"[SCAN] File JSON dibaca: {files_read} | Program dengan vodStatus == 1 ditemukan: {len(vod_programs)}"
+        f"[SCAN] File JSON dibaca: {files_read} | Program vodStatus == 1 dengan episodeId: {len(vod_programs)}"
     )
 
-    # Langkah 3: Panggil API VOD untuk semua program yang lolos vodStatus == 1
     vod_results: dict[str, dict] = {}
     sample_error = ""
 
@@ -299,7 +300,7 @@ def main():
             futures = [
                 pool.submit(
                     fetch_vod_api,
-                    item["prog_id"],
+                    item["episode_id"],
                     args.platform,
                     args.timeout,
                     args.retries,
@@ -308,16 +309,15 @@ def main():
                 for item in vod_programs
             ]
             for fut in as_completed(futures):
-                pid, vod_data, err_msg = fut.result()
+                ep_id, vod_data, err_msg = fut.result()
                 if vod_data:
-                    vod_results[pid] = vod_data
+                    vod_results[ep_id] = vod_data
                 elif not sample_error and err_msg:
-                    sample_error = f"ID {pid} -> {err_msg}"
+                    sample_error = f"episodeId {ep_id} -> {err_msg}"
 
     if sample_error and not vod_results:
         print(f"[WARN] Semua panggilan API VOD gagal. Contoh error pertama: {sample_error}")
 
-    # Langkah 4: Catat hasil ke format M3U
     def sort_key(item: dict) -> tuple[int, int, str, datetime]:
         meta = channels_meta.get(item["ch_id"], {})
         ch_order = meta.get("order", 999999)
@@ -337,7 +337,7 @@ def main():
     drm_count = 0
 
     for item in sorted_programs:
-        vod_data = vod_results.get(item["prog_id"])
+        vod_data = vod_results.get(item["episode_id"])
         if not vod_data:
             continue
 
