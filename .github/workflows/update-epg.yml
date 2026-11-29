@@ -1,8 +1,7 @@
-name: Rotate Rakuten 3-Day XMLTV EPG
+name: Rotate Rakuten H-7 to H+1 XMLTV EPG
 
 on:
   schedule:
-    # Berjalan tiap 6 jam untuk merotasi jendela H-1, H-0, H+1 dan menyegarkan jadwal
     - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
@@ -10,6 +9,10 @@ on:
         description: "Tanggal acuan YYYY-MM-DD (kosongkan untuk hari ini JST)"
         required: false
         default: ""
+      workers:
+        description: "Jumlah worker paralel VOD (default: 16)"
+        required: false
+        default: "16"
 
 permissions:
   contents: write
@@ -17,6 +20,7 @@ permissions:
 jobs:
   rotate-epg:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,24 +30,35 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate rotating 3-day XMLTV
+      - name: Generate H-7 to H+1 XMLTV & Gzip in parallel
         run: |
           ANCHOR="${{ inputs.anchor_date || '' }}"
+          WORKERS="${{ inputs.workers || '16' }}"
+          ARGS=(
+            --past-days 7
+            --future-days 1
+            --schedule-workers 6
+            --workers "$WORKERS"
+            --timeout 15
+            --retries 2
+            --backoff 0.5
+            --cache-dir data/epg_cache
+            --out-xml epg.xml
+            --out-gz epg.xml.gz
+          )
           if [ -n "$ANCHOR" ]; then
-            python scripts/generate_xmltv.py --anchor-date "$ANCHOR" --cache-dir data/epg_cache --out-xml epg.xml
-          else
-            python scripts/generate_xmltv.py --cache-dir data/epg_cache --out-xml epg.xml
+            ARGS+=(--anchor-date "$ANCHOR")
           fi
+          python scripts/generate_xmltv.py "${ARGS[@]}"
 
       - name: Commit and push rotated EPG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add epg.xml data/epg_cache
+          git add epg.xml epg.xml.gz data/epg_cache
           if git diff --staged --quiet; then
             echo "Tidak ada perubahan pada EPG."
           else
-            git commit -m "chore: rotate 3-day Rakuten XMLTV EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "chore: rotate H-7..H+1 Rakuten XMLTV EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git push
-      
           fi
