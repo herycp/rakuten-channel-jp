@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate Live & VOD M3U playlists from cached JSON
+      - name: Generate Live & VOD M3U playlists
         run: |
           TARGET_DATE="${{ inputs.date || '' }}"
           GROUP_MODE="${{ inputs.group_mode || 'channel' }}"
@@ -47,7 +47,6 @@ jobs:
             --past-days 7
             --future-days 1
             --cache-dir data/epg_cache
-            --epg-url "$EPG_RAW_URL"
             --group-mode "$GROUP_MODE"
             --out-m3u rakuten_vod.m3u
           )
