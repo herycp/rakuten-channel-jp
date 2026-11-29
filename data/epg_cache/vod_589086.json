@@ -1,0 +1,32 @@
+{
+  "id": 589086,
+  "title": "男女決勝ステップラダー",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/1b2bfc2e-be25-41f2-9a12-3da35cdc4407.jpg",
+  "description": "鈴木勇太vs川西広次、佐藤まさみvs夏賀淳子、佐藤まさみvs姫路麗、ジョン・テハvs川西広次",
+  "channelId": 129,
+  "duration": 5481.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "（ｃ）スカイA",
+  "seriesId": 9377,
+  "seriesTitle": "パーフェクトボウリング",
+  "seasonId": 11141,
+  "seasonTitle": "第4回ＭＫチャリティカップ",
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_208639/as_208639.m3u8",
+  "vodStart": "2023-05-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_208639/as_208639.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_208639/as_208639.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 592347,
+  "title": "#8 セッター編1",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/6275e7e7-2660-4f27-871a-aea9ab9f5be1.jpg",
+  "description": "今回は元女子バレーボール日本代表の迫田さおりを特別ゲストにセッターの練習（前編）！",
+  "channelId": 132,
+  "duration": 750.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 5941,
+  "seriesTitle": "狩野舞子の女バレ部！",
+  "seasonId": 5701,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140359/as_140359.m3u8",
+  "vodStart": "2022-06-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140359/as_140359.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140359/as_140359.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

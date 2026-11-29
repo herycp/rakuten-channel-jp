@@ -1,0 +1,32 @@
+{
+  "id": 592498,
+  "title": "#65",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/1a7f1313-63d7-4b77-9188-e15fda174139.jpg",
+  "description": "2020.4.4神戸サンボーホール大会から8人タッグマッチ「吉野正人／ドン・フジイ／斎藤了／Gamma vs 土井成樹／ドラゴン・キッド／堀口元気／神田裕之」をお届けします。",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 4541,
+  "seriesTitle": "最先端バトル ドラゴンゲート!!",
+  "seasonId": 4457,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140512/as_140512.m3u8",
+  "vodStart": "2023-01-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140512/as_140512.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140512/as_140512.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

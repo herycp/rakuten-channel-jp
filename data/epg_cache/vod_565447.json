@@ -1,0 +1,32 @@
+{
+  "id": 565447,
+  "title": "よみがえりの島[R15+]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/081ad4a0-b0a3-4003-949b-3ca9831f3f51.jpg",
+  "description": "売れない作家と結婚したミチルは、保険外交員として夫・吉岡を支える。しかし、作家として中々芽の出ない夫は公然と女性と同棲を始めるが、そんな生活も長くは続かずミチルの元へ。自分の元へ戻ってきた吉岡を優しく迎えるミチル。ミチルの愛を痛感した吉岡は改心し執筆に没頭。新婚時代のムードが戻り、生活は一変するかに思われたその矢先ある事件が起こり…。",
+  "channelId": 122,
+  "duration": 4231.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_143106/as_143106.m3u8",
+  "vodStart": "2026-11-29T20:50:02.000+09:00",
+  "vodEnd": "2026-12-06T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_143106/as_143106.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_143106/as_143106.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -11933,7 +11933,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-29T23:30:28.000+09:00",
           "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
@@ -11955,7 +11955,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-30T00:00:29.000+09:00",
           "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
@@ -11999,9 +11999,9 @@
           "seriesTitle": "てつりょー！meet with 鉄道むすめ",
           "seasonId": 30348,
           "seasonTitle": "てつりょー！meet with 鉄道むすめ",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 2,
+          "vodStart": "2026-11-30T01:00:30.000+09:00",
+          "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12505,7 +12505,7 @@
           "seriesTitle": "魔術師クノンは見えている",
           "seasonId": 29556,
           "seasonTitle": "魔術師クノンは見えている",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-29T21:00:06.000+09:00",
           "vodEnd": "2026-12-06T23:59:59.000+09:00",
           "schedules": null
@@ -12527,7 +12527,7 @@
           "seriesTitle": "魔術師クノンは見えている",
           "seasonId": 29556,
           "seasonTitle": "魔術師クノンは見えている",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-29T21:30:07.000+09:00",
           "vodEnd": "2026-12-06T23:59:59.000+09:00",
           "schedules": null
@@ -12549,9 +12549,9 @@
           "seriesTitle": "てつりょー！meet with 鉄道むすめ",
           "seasonId": 30348,
           "seasonTitle": "てつりょー！meet with 鉄道むすめ",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 2,
+          "vodStart": "2026-11-30T01:00:30.000+09:00",
+          "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12857,9 +12857,9 @@
           "seriesTitle": "てつりょー！meet with 鉄道むすめ",
           "seasonId": 30348,
           "seasonTitle": "てつりょー！meet with 鉄道むすめ",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 2,
+          "vodStart": "2026-11-30T01:00:30.000+09:00",
+          "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21924,7 +21924,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-29T22:57:37.000+09:00",
           "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
@@ -22211,8 +22211,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-11-22T16:33:00.000+09:00",
-          "vodEnd": "2026-11-29T23:59:59.000+09:00",
+          "vodStart": "2026-11-25T20:18:26.000+09:00",
+          "vodEnd": "2026-12-02T23:59:59.000+09:00",
           "schedules": null
         }
       ]
@@ -35239,7 +35239,7 @@
           "seriesTitle": "旧車探して、地元めし",
           "seasonId": 11148,
           "seasonTitle": "旧車探して、地元めし",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-29T23:41:11.000+09:00",
           "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
@@ -35261,7 +35261,7 @@
           "seriesTitle": "おじさんぽ",
           "seasonId": 11069,
           "seasonTitle": "おじさんぽ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-30T00:13:24.000+09:00",
           "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
@@ -36031,9 +36031,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-11-22T23:46:41.000+09:00",
-          "vodEnd": "2026-11-30T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-11-30T18:58:40.000+09:00",
+          "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -37408,7 +37408,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-11-29T23:35:06.000+09:00",
           "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null

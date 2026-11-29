@@ -1,0 +1,32 @@
+{
+  "id": 565486,
+  "title": "つないだ手をはなして[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/e207fdda-1d54-4432-bbb6-562d6e984dfb.jpg",
+  "description": "大学生の大智は彼女の麻利絵（竹内真琴）が浮気していることを知り、別れた。傷心の大智は、叔母・小夜子（美泉 咲）の運営する民宿へ逃げるように身を隠した。そんなある日、居場所を知る筈もないサークルの後輩・千夏（川上奈々美）が突然 大智を訪問する。千夏を帰そうとする大智だったが、千夏は先輩の世話をすると強引に居座り…。",
+  "channelId": 122,
+  "duration": 5530.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248245/as_248245.m3u8",
+  "vodStart": "2026-11-29T23:35:06.000+09:00",
+  "vodEnd": "2026-12-07T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248245/as_248245.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248245/as_248245.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

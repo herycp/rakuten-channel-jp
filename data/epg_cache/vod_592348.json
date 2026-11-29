@@ -1,0 +1,32 @@
+{
+  "id": 592348,
+  "title": "前編",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/7bf91ed3-b717-4bf9-8879-58082728e729.jpg",
+  "description": "じゅんいちダビッドソンのキャンプ友達・とろサーモン村田を迎えて特番がスタート。相変わらずのスタッフ滅茶ぶりキャンプ飯は、オリジナルラーメン！お昼ご飯を食べたあとは、野天風呂ををつくる!?さて、どうなるのか。",
+  "channelId": 132,
+  "duration": 2700.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)下手キャン製作委員会",
+  "seriesId": 6532,
+  "seriesTitle": "じゅんいちダビッドソンの下手なキャンプでごめんなさい〜帰ってきた下手キャンパーSP〜",
+  "seasonId": 6548,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140360/as_140360.m3u8",
+  "vodStart": "2022-06-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140360/as_140360.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140360/as_140360.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

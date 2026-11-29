@@ -1,0 +1,32 @@
+{
+  "id": 499473,
+  "title": "エッシャー通りの赤いポスト",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436523/images/as_436523_resized_escherstreet_akaipost.jpg",
+  "description": "鬼才のカリスマ映画監督・小林正（山岡）は新作映画『仮面』に、演技経験の有無を問わず広く出演者を募集する。浴衣姿の劇団員、小林監督の親衛隊である“小林監督心中クラブ”、俳優志望の夫を亡くした若き未亡人・切子（黒河内）、殺気立った訳ありの女・安子（藤丸）、プロデューサーにまとわりつく有名女優など様々な経歴の持ち主たちが、オーディション会場に押し寄せて来る。それぞれの事情を持った参加者たちは、小林監督の前で語り、演じて見せる。一方、助監督のジョー（小西）たちに心配されながら、脚本作りに難航する小林の前に、元恋人の方子（モーガン）が現れる。彼女は脚本の続きを書いてくれるという。１年前のある出来事を忘れることが出来ない小林は、方子に励まされながら『仮面』に打ち込み、刺激的な新人俳優たちを見つけ出すことで希望を見出すが、エグゼクティブプロデューサー（渡辺哲）からの無理な要望を飲まなければならなくなる。自暴自棄に陥った小林は、姿が見えなくなった方子を探すが……。",
+  "channelId": 60,
+  "duration": 8809.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2021「エッシャー通りの赤いポスト」製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436523/as_436523.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436523/as_436523.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436523/as_436523.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2027-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
