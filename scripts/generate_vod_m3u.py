@@ -1,11 +1,15 @@
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 import html
 import json
 import os
 import re
+import time
 import urllib.parse
+import urllib.request
 
+VOD_DETAIL_API_URL = "https://backendapi.channel.rakuten.co.jp/platform/content/vod"
 JST = timezone(timedelta(hours=9))
 
 DEFAULT_USER_AGENT = (
@@ -46,7 +50,11 @@ def parse_iso_dt(iso_str: str) -> datetime | None:
 
 
 def is_vod_enabled(prog: dict) -> bool:
-    return prog.get("vodStatus") in (1, "1", True)
+    if prog.get("vodStatus") in (1, "1", True):
+        return True
+    if extract_vod_stream_url(prog):
+        return True
+    return False
 
 
 def get_window_dates(anchor_str: str = "", past_days: int = 7, future_days: int = 1) -> list[date]:
@@ -84,7 +92,7 @@ def extract_vod_stream_url(item: dict) -> str:
     return ""
 
 
-def extract_vod_drm(vod_item: dict, vod_url: str) -> dict:
+def extract_vod_drm(vod_item: dict, vod_url: str, container_data: dict | None = None) -> dict:
     cached_drm = vod_item.get("_drm")
     if isinstance(cached_drm, dict) and cached_drm.get("has_drm"):
         lic_key = clean_text(cached_drm.get("licenseKey"))
@@ -96,8 +104,12 @@ def extract_vod_drm(vod_item: dict, vod_url: str) -> dict:
             "manifest_type": "mpd" if ".mpd" in vod_url.lower() else "hls",
         }
 
+    drm_dict: dict = {}
+    if isinstance(container_data, dict) and isinstance(container_data.get("drm"), dict):
+        drm_dict.update(container_data["drm"])
     drm_raw = vod_item.get("drm")
-    drm_dict: dict = drm_raw if isinstance(drm_raw, dict) else {}
+    if isinstance(drm_raw, dict):
+        drm_dict.update(drm_raw)
 
     px = clean_text(drm_dict.get("px") or drm_dict.get("pX")) or EZDRM_PX
     widevine_token = ""
@@ -141,6 +153,73 @@ def extract_vod_drm(vod_item: dict, vod_url: str) -> dict:
     }
 
 
+def http_get_json(url: str, timeout: float = 15.0, retries: int = 2, backoff_sec: float = 0.5) -> dict:
+    last_exc: Exception | None = None
+    attempts = max(1, retries + 1)
+    for attempt in range(1, attempts + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": DEFAULT_USER_AGENT,
+                    "Accept": "application/json, text/plain, */*",
+                    "Referer": DEFAULT_REFERER,
+                    "Connection": "close",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:
+            last_exc = exc
+            if attempt < attempts:
+                time.sleep(backoff_sec * attempt)
+    assert last_exc is not None
+    raise last_exc
+
+
+def fetch_vod_by_id(
+    vod_id: str,
+    platform: str = "WEB",
+    timeout: float = 15.0,
+    retries: int = 2,
+    backoff_sec: float = 0.5,
+) -> dict | None:
+    query = urllib.parse.urlencode({"platform": platform})
+    url = f"{VOD_DETAIL_API_URL}/{urllib.parse.quote(str(vod_id))}?{query}"
+    payload = http_get_json(url, timeout=timeout, retries=retries, backoff_sec=backoff_sec)
+    data = payload.get("data")
+
+    container = data if isinstance(data, dict) else {}
+    selected: dict | None = None
+
+    if isinstance(container.get("vods"), list) and container["vods"]:
+        for item in container["vods"]:
+            if isinstance(item, dict) and str(item.get("id", "")).strip() == str(vod_id).strip():
+                selected = dict(item)
+                break
+        if selected is None and isinstance(container["vods"][0], dict):
+            selected = dict(container["vods"][0])
+    elif isinstance(data, list) and data and isinstance(data[0], dict):
+        selected = dict(data[0])
+    elif isinstance(container, dict) and extract_vod_stream_url(container):
+        selected = dict(container)
+
+    if not selected:
+        return None
+
+    vod_url = extract_vod_stream_url(selected)
+    drm_info = extract_vod_drm(selected, vod_url, container)
+    playable_url = build_stream_url(vod_url)
+
+    selected["_vodUrl"] = vod_url
+    selected["_playableUrl"] = playable_url
+    selected["_drm"] = {
+        "has_drm": drm_info["has_drm"],
+        "licenseKey": drm_info["license_key"],
+    }
+    return selected
+
+
 def load_json_if_exists(path: str) -> dict | None:
     if not path or not os.path.isfile(path):
         return None
@@ -152,18 +231,58 @@ def load_json_if_exists(path: str) -> dict | None:
         return None
 
 
+def resolve_vod_item(
+    vod_id: str,
+    cache_dir: str,
+    allow_api_fallback: bool,
+    platform: str,
+    timeout: float,
+    retries: int,
+    backoff_sec: float,
+) -> tuple[str, dict | None]:
+    vod_file = os.path.join(cache_dir, f"vod_{vod_id}.json") if cache_dir else ""
+    cached = load_json_if_exists(vod_file)
+    if cached and extract_vod_stream_url(cached):
+        return vod_id, cached
+
+    if not allow_api_fallback:
+        return vod_id, None
+
+    try:
+        fetched = fetch_vod_by_id(
+            vod_id=vod_id,
+            platform=platform,
+            timeout=timeout,
+            retries=retries,
+            backoff_sec=backoff_sec,
+        )
+        if fetched and vod_file:
+            os.makedirs(cache_dir, exist_ok=True)
+            with open(vod_file, "w", encoding="utf-8") as f:
+                json.dump(fetched, f, ensure_ascii=False, indent=2)
+        return vod_id, fetched
+    except Exception:
+        return vod_id, None
+
+
 def build_vod_m3u(
     cache_dir: str,
     window_dates: list[date],
     epg_url: str = "",
     group_mode: str = "channel",
+    allow_api_fallback: bool = True,
+    platform: str = "WEB",
+    workers: int = 16,
+    timeout: float = 15.0,
+    retries: int = 2,
+    backoff_sec: float = 0.5,
 ) -> tuple[str, int, int, int]:
     window_start_jst = datetime.combine(window_dates[0], datetime.min.time(), tzinfo=JST)
     window_end_jst = datetime.combine(window_dates[-1] + timedelta(days=1), datetime.min.time(), tzinfo=JST)
 
     channels_meta: dict[str, dict] = {}
-    vod_entries_by_key: dict[tuple[str, str], dict] = {}
-    missing_vod_cache = 0
+    candidate_programs: list[dict] = []
+    vod_ids_to_resolve: set[str] = set()
 
     for day in window_dates:
         day_file = os.path.join(cache_dir, f"programs_{day.isoformat()}.json")
@@ -210,7 +329,7 @@ def build_vod_m3u(
                 prog_id = clean_text(prog.get("id"))
                 start_raw = clean_text(prog.get("start"))
                 end_raw = clean_text(prog.get("end"))
-                if not p_ch_id or not prog_id or not start_raw or not end_raw:
+                if not p_ch_id or not start_raw or not end_raw:
                     continue
 
                 dt_start = parse_iso_dt(start_raw)
@@ -223,25 +342,6 @@ def build_vod_m3u(
                 if dt_end_jst <= window_start_jst or dt_start_jst >= window_end_jst:
                     continue
 
-                vod_file = os.path.join(cache_dir, f"vod_{prog_id}.json")
-                vod_item = load_json_if_exists(vod_file)
-                if not vod_item:
-                    missing_vod_cache += 1
-                    continue
-
-                vod_url = extract_vod_stream_url(vod_item)
-                if not vod_url:
-                    continue
-
-                drm_info = extract_vod_drm(vod_item, vod_url)
-                playable_url = clean_text(vod_item.get("_playableUrl")) or build_stream_url(vod_url)
-                prog_title = clean_text(prog.get("title")) or clean_text(vod_item.get("title")) or f"VOD {prog_id}"
-                prog_logo = pick_url(
-                    vod_item,
-                    ["thumbnailUrl", "posterUrl"],
-                    fallback=pick_url(prog, ["thumbnailUrl", "posterUrl"], fallback=ch_logo),
-                )
-
                 channels_meta.setdefault(
                     p_ch_id,
                     {
@@ -253,17 +353,79 @@ def build_vod_m3u(
                     },
                 )
 
-                slot_key = (p_ch_id, dt_start_jst.isoformat())
-                vod_entries_by_key[slot_key] = {
-                    "ch_id": p_ch_id,
-                    "prog_id": prog_id,
-                    "title": prog_title,
-                    "logo": prog_logo,
-                    "dt_start": dt_start_jst,
-                    "dt_end": dt_end_jst,
-                    "playable_url": playable_url,
-                    "drm": drm_info,
-                }
+                candidate_programs.append(
+                    {
+                        "p_ch_id": p_ch_id,
+                        "prog_id": prog_id,
+                        "prog": prog,
+                        "ch_logo": ch_logo,
+                        "dt_start": dt_start_jst,
+                        "dt_end": dt_end_jst,
+                    }
+                )
+                if prog_id and not extract_vod_stream_url(prog):
+                    vod_ids_to_resolve.add(prog_id)
+
+    resolved_vods: dict[str, dict] = {}
+    if vod_ids_to_resolve:
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+            futures = [
+                pool.submit(
+                    resolve_vod_item,
+                    vid,
+                    cache_dir,
+                    allow_api_fallback,
+                    platform,
+                    timeout,
+                    retries,
+                    backoff_sec,
+                )
+                for vid in sorted(vod_ids_to_resolve)
+            ]
+            for fut in as_completed(futures):
+                vid, item = fut.result()
+                if item:
+                    resolved_vods[vid] = item
+
+    vod_entries_by_key: dict[tuple[str, str], dict] = {}
+    unresolved_count = 0
+
+    for cand in candidate_programs:
+        p_ch_id = cand["p_ch_id"]
+        prog_id = cand["prog_id"]
+        prog = cand["prog"]
+        ch_logo = cand["ch_logo"]
+        dt_start_jst = cand["dt_start"]
+        dt_end_jst = cand["dt_end"]
+
+        vod_item = resolved_vods.get(prog_id) if prog_id else None
+        source_obj = vod_item if vod_item else prog
+
+        vod_url = extract_vod_stream_url(source_obj)
+        if not vod_url:
+            unresolved_count += 1
+            continue
+
+        drm_info = extract_vod_drm(source_obj, vod_url)
+        playable_url = clean_text(source_obj.get("_playableUrl")) or build_stream_url(vod_url)
+        prog_title = clean_text(prog.get("title")) or clean_text(source_obj.get("title")) or f"VOD {prog_id}"
+        prog_logo = pick_url(
+            source_obj,
+            ["thumbnailUrl", "posterUrl"],
+            fallback=pick_url(prog, ["thumbnailUrl", "posterUrl"], fallback=ch_logo),
+        )
+
+        slot_key = (p_ch_id, dt_start_jst.isoformat())
+        vod_entries_by_key[slot_key] = {
+            "ch_id": p_ch_id,
+            "prog_id": prog_id,
+            "title": prog_title,
+            "logo": prog_logo,
+            "dt_start": dt_start_jst,
+            "dt_end": dt_end_jst,
+            "playable_url": playable_url,
+            "drm": drm_info,
+        }
 
     def entry_sort_key(item: dict) -> tuple[int, int, str, datetime]:
         meta = channels_meta.get(item["ch_id"], {})
@@ -315,7 +477,7 @@ def build_vod_m3u(
         lines.append(item["playable_url"])
         lines.append("")
 
-    return "\n".join(lines).strip() + "\n", len(sorted_entries), drm_count, missing_vod_cache
+    return "\n".join(lines).strip() + "\n", len(sorted_entries), drm_count, unresolved_count
 
 
 def main():
@@ -325,6 +487,12 @@ def main():
     parser.add_argument("--future-days", type=int, default=1, help="Hari ke depan (default: 1 -> H+1)")
     parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori cache jadwal & VOD")
     parser.add_argument("--epg-url", default="", help="URL EPG XML/GZ opsional untuk x-tvg-url")
+    parser.add_argument("--platform", default="WEB", help="Platform API (default: WEB)")
+    parser.add_argument("--workers", type=int, default=16, help="Worker paralel saat fallback API VOD (default: 16)")
+    parser.add_argument("--timeout", type=float, default=15.0, help="Timeout HTTP detik (default: 15.0)")
+    parser.add_argument("--retries", type=int, default=2, help="Jumlah retry HTTP (default: 2)")
+    parser.add_argument("--backoff", type=float, default=0.5, help="Jeda backoff detik (default: 0.5)")
+    parser.add_argument("--no-api", action="store_true", help="Hanya pakai cache lokal tanpa fallback API VOD")
     parser.add_argument(
         "--group-mode",
         choices=["channel", "vod"],
@@ -335,11 +503,17 @@ def main():
     args = parser.parse_args()
 
     window_dates = get_window_dates(args.anchor_date, args.past_days, args.future_days)
-    m3u_content, total_items, drm_items, missing_cache = build_vod_m3u(
+    m3u_content, total_items, drm_items, unresolved_count = build_vod_m3u(
         cache_dir=args.cache_dir,
         window_dates=window_dates,
         epg_url=args.epg_url.strip(),
         group_mode=args.group_mode,
+        allow_api_fallback=not args.no_api,
+        platform=args.platform,
+        workers=args.workers,
+        timeout=args.timeout,
+        retries=args.retries,
+        backoff_sec=args.backoff,
     )
 
     out_dir = os.path.dirname(args.out_m3u)
@@ -351,10 +525,9 @@ def main():
 
     print(
         f"[DONE] {args.out_m3u} ({total_items} acara VOD, DRM: {drm_items}"
-        f"{f', belum ter-cache: {missing_cache}' if missing_cache else ''})"
+        f"{f', tanpa stream VOD: {unresolved_count}' if unresolved_count else ''})"
     )
 
 
 if __name__ == "__main__":
     main()
-  
