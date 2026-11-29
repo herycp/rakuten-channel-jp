@@ -40,6 +40,7 @@ def http_get_json(
                     "User-Agent": DEFAULT_USER_AGENT,
                     "Accept": "application/json, text/plain, */*",
                     "Referer": DEFAULT_REFERER,
+                    "Origin": "https://channel.rakuten.co.jp",
                     "Connection": "close",
                 },
             )
@@ -148,31 +149,38 @@ def extract_drm_details(container_data: dict, vod_item: dict, vod_url: str) -> d
 
 
 def extract_vod_stream_url(item: dict) -> str:
-    for key in ("vodUrl", "streamUrl", "hlsUrl", "playUrl", "url"):
+    if not isinstance(item, dict):
+        return ""
+    for key in ("vodUrl", "manifestUrl", "streamUrl", "hlsUrl", "playUrl", "url"):
         val = clean_text(item.get(key))
         if val.startswith(("http://", "https://")):
             return val
     return ""
 
 
-def fetch_vod_by_id(
-    vod_id: str,
+def fetch_vod_by_episode_id(
+    episode_id: str,
     platform: str = "WEB",
     timeout: float = 15.0,
     retries: int = 2,
     backoff_sec: float = 0.5,
 ) -> dict | None:
     query = urllib.parse.urlencode({"platform": platform})
-    url = f"{VOD_DETAIL_API_URL}/{urllib.parse.quote(str(vod_id))}?{query}"
+    url = f"{VOD_DETAIL_API_URL}/{urllib.parse.quote(str(episode_id))}?{query}"
     payload = http_get_json(url, timeout=timeout, retries=retries, backoff_sec=backoff_sec)
     data = payload.get("data")
 
     container = data if isinstance(data, dict) else {}
     selected: dict | None = None
+    target_id = str(episode_id).strip()
 
     if isinstance(container.get("vods"), list) and container["vods"]:
         for item in container["vods"]:
-            if isinstance(item, dict) and str(item.get("id", "")).strip() == str(vod_id).strip():
+            if not isinstance(item, dict):
+                continue
+            item_ep_id = clean_text(item.get("episodeId"))
+            item_id = clean_text(item.get("id"))
+            if target_id in (item_ep_id, item_id):
                 selected = dict(item)
                 break
         if selected is None and isinstance(container["vods"][0], dict):
@@ -185,7 +193,7 @@ def fetch_vod_by_id(
     if not selected:
         return None
 
-    vod_url = extract_vod_stream_url(selected)
+    vod_url = extract_vod_stream_url(selected) or extract_vod_stream_url(container)
     drm_info = extract_drm_details(container, selected, vod_url)
     playable_url = build_stream_with_headers(vod_url)
 
@@ -218,6 +226,10 @@ def is_vod_enabled(prog: dict) -> bool:
     return prog.get("vodStatus") in (1, "1", True)
 
 
+def get_prog_episode_id(prog: dict) -> str:
+    return clean_text(prog.get("episodeId"))
+
+
 def extract_rating(title: str, explicit_rating: str = "") -> str:
     if explicit_rating:
         return clean_text(explicit_rating)
@@ -231,7 +243,7 @@ def get_window_dates(anchor_str: str = "", past_days: int = 7, future_days: int 
     return anchor, dates
 
 
-def prune_old_cache(cache_dir: str, active_dates: set[str], active_vod_ids: set[str]) -> None:
+def prune_old_cache(cache_dir: str, active_dates: set[str], active_episode_ids: set[str]) -> None:
     if not cache_dir or not os.path.isdir(cache_dir):
         return
     for fname in os.listdir(cache_dir):
@@ -248,8 +260,8 @@ def prune_old_cache(cache_dir: str, active_dates: set[str], active_vod_ids: set[
                     pass
 
         elif fname.startswith("vod_") and fname.endswith(".json"):
-            vod_key = fname[len("vod_") : -len(".json")]
-            if vod_key not in active_vod_ids:
+            ep_key = fname[len("vod_") : -len(".json")]
+            if ep_key not in active_episode_ids:
                 try:
                     os.remove(fpath)
                 except OSError:
@@ -310,7 +322,7 @@ def is_drm_expired(drm_info: dict) -> bool:
 
 
 def load_or_fetch_vod(
-    vod_id: str,
+    episode_id: str,
     platform: str,
     cache_dir: str,
     timeout: float,
@@ -318,7 +330,7 @@ def load_or_fetch_vod(
     backoff_sec: float,
     no_cache: bool = False,
 ) -> tuple[str, dict | None]:
-    cache_file = os.path.join(cache_dir, f"vod_{vod_id}.json") if cache_dir else ""
+    cache_file = os.path.join(cache_dir, f"vod_{episode_id}.json") if cache_dir else ""
     if not no_cache and cache_file and os.path.isfile(cache_file):
         try:
             with open(cache_file, "r", encoding="utf-8") as f:
@@ -331,13 +343,13 @@ def load_or_fetch_vod(
                     cached["_vodUrl"] = vod_url
                     cached["_playableUrl"] = playable_url
                     cached["_drm"] = drm_info
-                    return vod_id, cached
+                    return episode_id, cached
         except Exception:
             pass
 
     try:
-        vod_item = fetch_vod_by_id(
-            vod_id,
+        vod_item = fetch_vod_by_episode_id(
+            episode_id,
             platform=platform,
             timeout=timeout,
             retries=retries,
@@ -347,7 +359,7 @@ def load_or_fetch_vod(
             os.makedirs(cache_dir, exist_ok=True)
             with open(cache_file, "w", encoding="utf-8") as f:
                 json.dump(vod_item, f, ensure_ascii=False, indent=2)
-        return vod_id, vod_item
+        return episode_id, vod_item
     except Exception:
         if cache_file and os.path.isfile(cache_file):
             try:
@@ -360,13 +372,13 @@ def load_or_fetch_vod(
                     cached["_vodUrl"] = vod_url
                     cached["_playableUrl"] = playable_url
                     cached["_drm"] = drm_info
-                    return vod_id, cached
+                    return episode_id, cached
             except Exception:
                 pass
-        return vod_id, None
+        return episode_id, None
 
 
-def collect_needed_vod_ids(
+def collect_needed_episode_ids(
     payloads: list[dict],
     window_start_jst: datetime,
     window_end_jst: datetime,
@@ -386,20 +398,20 @@ def collect_needed_vod_ids(
                 if dt_end <= window_start_jst or dt_start >= window_end_jst:
                     continue
 
-                prog_id = clean_text(prog.get("id"))
-                if prog_id:
-                    needed.add(prog_id)
+                ep_id = get_prog_episode_id(prog)
+                if ep_id:
+                    needed.add(ep_id)
 
     return sorted(needed, key=lambda x: (0, int(x)) if x.isdigit() else (1, x))
 
 
-def enrich_with_vod(prog: dict, vod_by_id: dict[str, dict]) -> dict:
+def enrich_with_vod(prog: dict, vod_by_ep_id: dict[str, dict]) -> dict:
     enriched = dict(prog)
-    prog_id = clean_text(prog.get("id"))
-    if not is_vod_enabled(prog) or not prog_id:
+    ep_id = get_prog_episode_id(prog)
+    if not is_vod_enabled(prog) or not ep_id:
         return enriched
 
-    vod_item = vod_by_id.get(prog_id)
+    vod_item = vod_by_ep_id.get(ep_id)
     if not vod_item:
         return enriched
 
@@ -431,7 +443,7 @@ def enrich_with_vod(prog: dict, vod_by_id: dict[str, dict]) -> dict:
 def build_xmltv(
     payloads: list[dict],
     window_dates: list[date],
-    vod_by_id: dict[str, dict],
+    vod_by_ep_id: dict[str, dict],
     lang: str = "ja",
     pretty: bool = False,
 ) -> str:
@@ -485,7 +497,7 @@ def build_xmltv(
 
                 merged_prog = dict(prog)
                 merged_prog["channelId"] = p_ch_id
-                merged_prog = enrich_with_vod(merged_prog, vod_by_id)
+                merged_prog = enrich_with_vod(merged_prog, vod_by_ep_id)
 
                 channels_meta.setdefault(p_ch_id, {"title": p_ch_id, "poster": ""})
                 ch_progs = programs_by_channel.setdefault(p_ch_id, {})
@@ -654,17 +666,17 @@ def main():
     if not payloads:
         raise RuntimeError("Tidak ada data EPG yang berhasil dimuat.")
 
-    needed_vod_ids = collect_needed_vod_ids(payloads, window_start_jst, window_end_jst)
-    prune_old_cache(args.cache_dir, active_date_strs, set(needed_vod_ids))
+    needed_episode_ids = collect_needed_episode_ids(payloads, window_start_jst, window_end_jst)
+    prune_old_cache(args.cache_dir, active_date_strs, set(needed_episode_ids))
 
-    vod_by_id: dict[str, dict] = {}
-    failed_vod_ids: list[str] = []
-    if needed_vod_ids:
+    vod_by_ep_id: dict[str, dict] = {}
+    failed_episode_ids: list[str] = []
+    if needed_episode_ids:
         with ThreadPoolExecutor(max_workers=max(1, args.workers)) as vod_pool:
             vod_futures = [
                 vod_pool.submit(
                     load_or_fetch_vod,
-                    vid,
+                    ep_id,
                     args.platform,
                     args.cache_dir,
                     args.timeout,
@@ -672,19 +684,19 @@ def main():
                     args.backoff,
                     args.no_vod_cache,
                 )
-                for vid in needed_vod_ids
+                for ep_id in needed_episode_ids
             ]
             for fut in as_completed(vod_futures):
-                vid, item = fut.result()
+                ep_id, item = fut.result()
                 if item:
-                    vod_by_id[vid] = item
+                    vod_by_ep_id[ep_id] = item
                 else:
-                    failed_vod_ids.append(vid)
+                    failed_episode_ids.append(ep_id)
 
     xml_content = build_xmltv(
         payloads=payloads,
         window_dates=window_dates,
-        vod_by_id=vod_by_id,
+        vod_by_ep_id=vod_by_ep_id,
         lang=args.lang,
         pretty=args.pretty,
     )
@@ -704,8 +716,8 @@ def main():
     gz_kb = (os.path.getsize(args.out_gz) / 1024) if args.out_gz and os.path.isfile(args.out_gz) else 0
     print(
         f"[DONE in {elapsed:.2f}s] {args.out_xml} ({raw_kb:.1f} KB) | "
-        f"{args.out_gz} ({gz_kb:.1f} KB) | VOD: {len(vod_by_id)}/{len(needed_vod_ids)}"
-        f"{f' (gagal: {len(failed_vod_ids)})' if failed_vod_ids else ''}"
+        f"{args.out_gz} ({gz_kb:.1f} KB) | VOD: {len(vod_by_ep_id)}/{len(needed_episode_ids)}"
+        f"{f' (gagal: {len(failed_episode_ids)})' if failed_episode_ids else ''}"
     )
 
 
