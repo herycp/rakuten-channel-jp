@@ -19592,8 +19592,8 @@
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
           "vodStatus": 1,
-          "vodStart": "2026-11-23T13:32:47.000+09:00",
-          "vodEnd": "2026-11-30T23:59:59.000+09:00",
+          "vodStart": "2026-11-29T01:11:12.000+09:00",
+          "vodEnd": "2026-12-06T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35880,9 +35880,9 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 1,
-          "vodStart": "2026-11-29T12:36:17.000+09:00",
-          "vodEnd": "2026-12-06T23:59:59.000+09:00",
+          "vodStatus": 0,
+          "vodStart": null,
+          "vodEnd": null,
           "schedules": null
         },
         {
