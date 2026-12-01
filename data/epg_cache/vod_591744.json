@@ -1,0 +1,32 @@
+{
+  "id": 591744,
+  "title": "バイオグラフィー：JFKジュニア 〜知られざる人生",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/906ff714-0d1a-4388-9814-cc48c06f66b1.jpg",
+  "description": "1999年、飛行機事故で命を落としたJFKジュニア。大統領の息子として、政界入りを嘱望された彼の、最後の数ヵ月を追う。",
+  "channelId": 131,
+  "duration": 5144.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2024 A&E Television Networks. All Rights Reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_361713/as_361713.m3u8",
+  "vodStart": "2024-10-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_361713/as_361713.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_361713/as_361713.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

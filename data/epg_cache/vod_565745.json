@@ -1,0 +1,32 @@
+{
+  "id": 565745,
+  "title": "別所温泉 前編[PG12]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/0a903b49-e0fc-4270-b0e2-9c65420927af.jpg",
+  "description": "あおいれなとあべみかこが上田電鉄に揺られて別所温泉へ。ゆっくり温泉につかった後は旅館の料理に舌鼓。前後編に渡りご紹介します。",
+  "channelId": 123,
+  "duration": 1621.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "PG12",
+  "copyright": "(C)刺激ストロング",
+  "seriesId": 7272,
+  "seriesTitle": "湯らり鉄道 女子ふたり旅",
+  "seasonId": 7389,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_120560/as_120560.m3u8",
+  "vodStart": "2022-11-01T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_120560/as_120560.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_120560/as_120560.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 588026,
+  "title": "Home Flying Home",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/1250eef9-7dc8-42a3-b163-75efc3881fe7.jpg",
+  "description": "Mina losses her house because of Rita, so the little one invites her friend to her house to live with her. This new experience, that seemed so fun at the beginning, will end up being a real challenge.",
+  "channelId": 128,
+  "duration": 689.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11774,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237000/as_237000.m3u8",
+  "vodStart": "2026-11-30T21:28:36.000+09:00",
+  "vodEnd": "2026-12-07T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237000/as_237000.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237000/as_237000.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

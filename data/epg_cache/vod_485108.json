@@ -1,0 +1,32 @@
+{
+  "id": 485108,
+  "title": "第5話 浮ぶ要塞島",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c1/hls/as_429390/images/as_429390_resized_W3_05.jpg",
+  "description": "光一がある朝目覚めると、そこは自分のアパートではなく真一や両親の暮らす実家だった。どういうことか、と首を傾げる光一に両親は、東京に水爆が落ちて全滅したと告げる。",
+  "channelId": 73,
+  "duration": 1566.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション",
+  "seriesId": 25433,
+  "seriesTitle": "W3（ワンダースリー）",
+  "seasonId": 27148,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429390/as_429390.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-02-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429390/as_429390.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429390/as_429390.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
