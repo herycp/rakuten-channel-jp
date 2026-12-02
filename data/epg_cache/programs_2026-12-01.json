@@ -7753,7 +7753,7 @@
           "channelId": 89,
           "start": "2026-12-01T00:15:56.000+09:00",
           "end": "2026-12-01T01:07:12.000+09:00",
-          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/VO260709A73468_thumbnail_CAT.jpg",
+          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/VO260709A73468_landscape_poster_SPA.jpg",
           "description": "Enjoy all the goals by Leo Messi as FC Barcelona player",
           "episodeId": 582790,
           "genreId": 2,
@@ -7775,7 +7775,7 @@
           "channelId": 89,
           "start": "2026-12-01T01:07:12.000+09:00",
           "end": "2026-12-01T01:31:17.000+09:00",
-          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/VO261127A81746_portrait_poster_ENG.png",
+          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/VO261127A81746_thumbnail_ENG.png",
           "description": "Enjoy the best moments of 2008-09 La Liga match between Barça and Atlético",
           "episodeId": 617050,
           "genreId": 2,
@@ -7797,7 +7797,7 @@
           "channelId": 89,
           "start": "2026-12-01T01:31:17.000+09:00",
           "end": "2026-12-01T02:57:20.000+09:00",
-          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/AN112T20060630RS1_portrait_poster_ENG.png",
+          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/AN112T20060630RS1_thumbnail_ENG.png",
           "description": "All the goals of FC Barcelona of the season 200506",
           "episodeId": 611941,
           "genreId": 2,
@@ -7885,7 +7885,7 @@
           "channelId": 89,
           "start": "2026-12-01T06:51:03.000+09:00",
           "end": "2026-12-01T08:17:06.000+09:00",
-          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/AN112T20060630RS1_portrait_poster_ENG.png",
+          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/AN112T20060630RS1_thumbnail_ENG.png",
           "description": "All the goals of FC Barcelona of the season 200506",
           "episodeId": 611941,
           "genreId": 2,
@@ -7951,7 +7951,7 @@
           "channelId": 89,
           "start": "2026-12-01T14:09:44.000+09:00",
           "end": "2026-12-01T14:54:58.000+09:00",
-          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/ATG20260701R02_landscape_poster_SPA.png",
+          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/ATG20260701R02_thumbnail_ENG.png",
           "description": "All the goals by Lamine Yamal as FC Barcelona player",
           "episodeId": 567727,
           "genreId": 2,
@@ -8039,7 +8039,7 @@
           "channelId": 89,
           "start": "2026-12-01T21:00:45.000+09:00",
           "end": "2026-12-01T21:54:19.000+09:00",
-          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/ATG20260701R04_landscape_poster_ENG.png",
+          "thumbnailUrl": "https://preview-amagistv-amg17560-anvir1.now.amagi.tv/Images/S3/ATG20260701R04_thumbnail_ENG.png",
           "description": "All the goals by Fermín López as Barça player",
           "episodeId": 615956,
           "genreId": 2,
@@ -12263,7 +12263,7 @@
           "seriesTitle": "ちょうみりょうぱーてぃー",
           "seasonId": 29630,
           "seasonTitle": "ちょうみりょうぱーてぃー しーずん13",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T14:10:08.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -12461,7 +12461,7 @@
           "seriesTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
           "seasonId": 30129,
           "seasonTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T17:40:10.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -12505,7 +12505,7 @@
           "seriesTitle": "不死身な僕の日常",
           "seasonId": 29115,
           "seasonTitle": "不死身な僕の日常 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T18:35:11.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -12527,7 +12527,7 @@
           "seriesTitle": "不死身な僕の日常",
           "seasonId": 29115,
           "seasonTitle": "不死身な僕の日常 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T19:00:12.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -12747,7 +12747,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T23:30:32.000+09:00",
           "vodEnd": "2026-12-09T23:59:59.000+09:00",
           "schedules": null
@@ -19217,7 +19217,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T12:24:54.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19327,7 +19327,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T13:23:47.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19349,7 +19349,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T13:34:40.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19371,7 +19371,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T13:47:46.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19415,7 +19415,7 @@
           "seriesTitle": "Panda's Cave of Dreams",
           "seasonId": 11779,
           "seasonTitle": "Panda's Cave of Dreams",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T14:12:59.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19570,8 +19570,8 @@
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
           "vodStatus": 1,
-          "vodStart": "2026-11-24T12:24:53.000+09:00",
-          "vodEnd": "2026-12-01T23:59:59.000+09:00",
+          "vodStart": "2026-12-01T16:21:02.000+09:00",
+          "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19635,7 +19635,7 @@
           "seriesTitle": "Bath Time",
           "seasonId": 11776,
           "seasonTitle": "Bath Time S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T17:47:38.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19679,7 +19679,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T18:12:18.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19790,8 +19790,8 @@
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
           "vodStatus": 1,
-          "vodStart": "2026-11-25T00:24:30.000+09:00",
-          "vodEnd": "2026-12-02T23:59:59.000+09:00",
+          "vodStart": "2026-12-01T19:01:42.000+09:00",
+          "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19899,7 +19899,7 @@
           "seriesTitle": "Let's Dance",
           "seasonId": 11777,
           "seasonTitle": "Let's Dance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T20:21:50.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -19943,7 +19943,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T20:58:09.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -20119,7 +20119,7 @@
           "seriesTitle": "Panda's Cave of Dreams",
           "seasonId": 11779,
           "seasonTitle": "Panda's Cave of Dreams",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T23:13:02.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -20163,7 +20163,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T23:37:10.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -21419,8 +21419,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-11-24T22:59:20.000+09:00",
-          "vodEnd": "2026-12-02T23:59:59.000+09:00",
+          "vodStart": "2026-12-01T00:01:13.000+09:00",
+          "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21463,8 +21463,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-11-25T09:18:44.000+09:00",
-          "vodEnd": "2026-12-02T23:59:59.000+09:00",
+          "vodStart": "2026-12-01T03:28:46.000+09:00",
+          "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21682,7 +21682,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T21:32:47.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -21704,7 +21704,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T23:25:39.000+09:00",
           "vodEnd": "2026-12-09T23:59:59.000+09:00",
           "schedules": null
@@ -34799,7 +34799,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T10:38:40.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -34822,8 +34822,8 @@
           "seasonId": 11149,
           "seasonTitle": "ホリのぶらり名作モノマネの旅",
           "vodStatus": 1,
-          "vodStart": "2026-11-24T16:01:38.000+09:00",
-          "vodEnd": "2026-12-01T23:59:59.000+09:00",
+          "vodStart": "2026-12-01T10:50:07.000+09:00",
+          "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -34887,7 +34887,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T12:13:58.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -34931,7 +34931,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T13:53:06.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -34975,7 +34975,7 @@
           "seriesTitle": "セックス体位を完全再現！48手を学ぼう",
           "seasonId": 11073,
           "seasonTitle": "セックス体位を完全再現！48手を学ぼう",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T14:57:18.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -35019,7 +35019,7 @@
           "seriesTitle": "嬢熱大国　セクシーコンテンツの裏側",
           "seasonId": 11071,
           "seasonTitle": "嬢熱大国　セクシーコンテンツの裏側",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T15:58:55.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -35195,7 +35195,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T20:30:28.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -35261,7 +35261,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T21:03:03.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null
@@ -36726,7 +36726,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-01T13:14:28.000+09:00",
           "vodEnd": "2026-12-08T23:59:59.000+09:00",
           "schedules": null

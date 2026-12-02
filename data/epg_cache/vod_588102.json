@@ -1,0 +1,32 @@
+{
+  "id": 588102,
+  "title": "Down On The Farm / Shell Castle Chiclids",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/9213bcf7-b81b-412e-8478-32effc9d3127.jpg",
+  "description": "Junior and his Magic Mask see sealife named after farm animals! / Junior and his Magic Mask see a cichlid building a shell castle.",
+  "channelId": 128,
+  "duration": 636.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11048,
+  "seriesTitle": "Bath Time",
+  "seasonId": 11776,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237076/as_237076.m3u8",
+  "vodStart": "2026-12-01T17:47:38.000+09:00",
+  "vodEnd": "2026-12-08T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237076/as_237076.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237076/as_237076.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

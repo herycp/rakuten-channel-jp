@@ -1,0 +1,32 @@
+{
+  "id": 592390,
+  "title": "#1",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/53a1cdca-9a90-4057-a18d-b2997e74f2f6.jpg",
+  "description": "サポーターとして川崎志穂&高木萌衣の美女プロゴルファーが参戦！まずはチーム分けのためのOP戦と題してプロの前で実力を披露！その戦いぶりをみて女子プロはどちらかとのチームを選ぶことになったのだが…。",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 27873,
+  "seriesTitle": "片岡篤史と岩本勉のMIND GOLF",
+  "seasonId": 30389,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140402/as_140402.m3u8",
+  "vodStart": "2022-07-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140402/as_140402.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140402/as_140402.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 566121,
+  "title": "#5",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/ce345c52-ef1e-4807-bcf0-bac318bcd773.jpg",
+  "description": "セクシーコンテンツの撮影現場ってこんな感じなんだ！裏側に密着！",
+  "channelId": 124,
+  "duration": 1272.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(C)ホットエンターテイメント",
+  "seriesId": 10418,
+  "seriesTitle": "嬢熱大国　セクシーコンテンツの裏側",
+  "seasonId": 11071,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_266147/as_266147.m3u8",
+  "vodStart": "2026-12-01T15:58:55.000+09:00",
+  "vodEnd": "2026-12-08T23:59:59.000+09:00",
+  "_vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_266147/as_266147.m3u8",
+  "_playableUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_266147/as_266147.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

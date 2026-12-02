@@ -1,0 +1,32 @@
+{
+  "id": 565445,
+  "title": "眠れる森のミチコ［R15+］",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/4c448182-c3f9-42ee-b619-28d8fdffaba7.jpg",
+  "description": "就職に失敗し、死に場所を探す浜崎智樹が辿りついた森。しかし、誰もいないと思っていた山奥で偶然出会った作業服姿の道子(あべみかこ)と林業に勤しむ男たちがいた。そして人手不足だという彼らの仕事を成り行きで手伝わされることになった智樹は、共に働くうちに道子に惹かれていくが、彼女は取り付く島もない。そんなある日、道子のことを探して東京から一人の若い女性が現れる。彼女は道子の過去を知っており…。",
+  "channelId": 122,
+  "duration": 4670.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_129323/as_129323.m3u8",
+  "vodStart": "2026-12-02T01:11:42.000+09:00",
+  "vodEnd": "2026-12-09T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_129323/as_129323.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_129323/as_129323.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

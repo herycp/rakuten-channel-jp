@@ -1,0 +1,32 @@
+{
+  "id": 588161,
+  "title": "The Brave and the Bold",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8bd53b0c-0fed-402d-b314-fd8233e2d71e.jpg",
+  "description": "When Panda stumbles upon a magic necklace he discovers it opens a window into the Land of Dreams _ a cartoon world following the funny adventures of a band of animal friends.",
+  "channelId": 128,
+  "duration": 524.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11051,
+  "seriesTitle": "Panda's Cave of Dreams",
+  "seasonId": 11779,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237135/as_237135.m3u8",
+  "vodStart": "2026-12-02T02:03:50.000+09:00",
+  "vodEnd": "2026-12-09T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237135/as_237135.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237135/as_237135.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

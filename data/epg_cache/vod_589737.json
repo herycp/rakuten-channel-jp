@@ -1,0 +1,32 @@
+{
+  "id": 589737,
+  "title": "日本全国撮りパチの旅1（後半）",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/5127870e-7402-454c-b864-07d7b523bc02.jpg",
+  "description": "朝から天井到達するも、待望の「聖闘士RUSH」に突入したウシオ。初期ゲーム数は少なめだが、ここから大連チャンすることはできるのか？",
+  "channelId": 130,
+  "duration": 3300.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "（ｃ）エンタメ〜テレ",
+  "seriesId": 6696,
+  "seriesTitle": "パチスロ〜ライフ",
+  "seasonId": 6738,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207430/as_207430.m3u8",
+  "vodStart": "2026-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207430/as_207430.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-RNTVN-rakutenJP/as_207430/as_207430.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 565330,
+  "title": "美脚迷路[R15+]",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/28ecb2b3-9838-4715-9e3e-f20940964c05.jpg",
+  "description": "高校の同窓会に出席した刑事の加藤は、17年ぶりに幼なじみの竹内、七緒子と出会う。久々の再会を喜ぶ3人だったが、竹内はその翌日に謎の焼身自殺を遂げる。加藤は竹内から“MAZE”という秘密クラブの存在を聞かされており、それが竹内の死と関係しているのではないかと怪しむ。事実、MAZEには売春、麻薬、殺人などいかがわしい噂が絶えなかったのだが…。",
+  "channelId": 122,
+  "duration": 6031.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） バサラ・ピクチャーズ",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100522/as_100522.m3u8",
+  "vodStart": "2022-12-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100522/as_100522.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100522/as_100522.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

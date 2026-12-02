@@ -1,0 +1,32 @@
+{
+  "id": 592213,
+  "title": "#10 静岡編（伊豆＆伊東）",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/2993f261-62ca-4467-a76a-b983f8aad228.jpg",
+  "description": "今回の旅人は、中島史恵。静岡を代表する温泉観光地伊豆＆伊東エリアの珍湯を巡る。あまりにもダイナミックな海沿いの珍湯や、○○の先にある珍湯。更には○○をしないと入れない珍湯など今回も様々な温泉を巡ります！",
+  "channelId": 132,
+  "duration": 1305.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 5626,
+  "seriesTitle": "ぶらり探訪 珍湯たび",
+  "seasonId": 5386,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140225/as_140225.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140225/as_140225.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_140225/as_140225.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
