@@ -1,0 +1,32 @@
+{
+  "id": 593012,
+  "title": "#1",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8285ab3b-ac6d-4f58-8364-60e685d030d7.jpg",
+  "description": "7人組アイドルグループ「Appare!」がパーソナリティを務め、トークで関西のリスナーとの距離を縮めていくラジオ番組「まいどおおきに!!Appare!でーす！」。ラジオブースにカメラを持ち込み、収録の模様や空気感など、ラジオ番組の裏側をお届けする。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_438863/as_438863.m3u8",
+  "vodStart": "2026-01-01T00:00:00.000+09:00",
+  "vodEnd": "2029-01-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_438863/as_438863.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c44-amgplt0018-hls-amg01287-avod-Gaora-avod/as_438863/as_438863.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

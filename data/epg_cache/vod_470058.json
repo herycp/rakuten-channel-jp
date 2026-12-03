@@ -1,0 +1,32 @@
+{
+  "id": 470058,
+  "title": "#4 気分はサバイバル・ソング",
+  "thumbnailUrl": "https://d2ekyqw28j59oe.cloudfront.net/ANIM1-ANIM2-ANIM3/as_410850_resized_Mospeada_04.jpg",
+  "description": "突然のインビットの攻撃に森に逃げ込むレイたち。インビットが高出力エネルギーに反応すると気付き、マシンを置いて森を進むが。",
+  "channelId": 58,
+  "duration": 1376.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(Ｃ)タツノコプロ",
+  "seriesId": 13373,
+  "seriesTitle": "機甲創世記モスピーダ",
+  "seasonId": 14207,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_256386/as_256386.m3u8",
+  "vodStart": "2025-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_256386/as_256386.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_256386/as_256386.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

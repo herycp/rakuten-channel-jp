@@ -1,0 +1,32 @@
+{
+  "id": 554246,
+  "title": "第7食目 お受験回",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_443072/images/resized_chomipa_season13_07.jpg",
+  "description": "あけましておめでとうございます！ 新年1回目の収録となるちょみぱ！昨年1111のクリスマスイベントの感想などありがたいお便りも頂きつつ 心機一転挑戦するのは…  【受験シーズン到来!?調味料テスト】 テスト・受験シーズン真っ盛りのこの季節、3人も頑張りたい！という事で、 段々難易度が上がる「小学校問題」「中学校問題」「高校問題」「調味料検定問題」「調理師問題」の5問に挑戦！  【調味料テスト　後半戦。試験に出ないちょみぱ！】 後半は教養と全く関係ない、番組の中から5問出題！ 「しーずん2での初の罰ゲームは誰？」など難問続出！  珍回答も飛び出す中、久々の罰ゲームとなるのは誰！？   ※次回更新は2/6（金）バレンタイン回をお送りします。お楽しみに！   ------------------ お便りは公式XまでDMにてどしどしお送り下さい！ https://twitter.com/ChoMiPa  映像で「本編」+映像おまけ「デザートタイム」が視聴可能なRakuten TV 音声で「本編」+音声限定「おまけ」コーナーが視聴可能なstand.fm （スタンドエフエム）様 映像で「本編」アーカイブ追加中のdアニメ様 毎日12：00頃更新で無料で放送中！Rチャンネル と「ちょみぱ」展開サイト拡大中！ ------------------ 合計1,500話以上の声優コンテンツが見放題となる 「Rakuten TV 声優チャンネル」（月額550円）加入で全話見放題！ ---------------",
+  "channelId": 52,
+  "duration": 2251.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 21904,
+  "seriesTitle": "ちょうみりょうぱーてぃー",
+  "seasonId": 29630,
+  "seasonTitle": "しーずん13",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_443072/as_443072.m3u8",
+  "vodStart": "2026-12-02T13:40:10.000+09:00",
+  "vodEnd": "2026-12-09T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_443072/as_443072.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_443072/as_443072.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

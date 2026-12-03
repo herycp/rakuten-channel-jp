@@ -1,0 +1,32 @@
+{
+  "id": 565553,
+  "title": "海辺の街の約束[R15+]",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/f37a97f1-a7fd-41d9-8021-5489a4a89832.jpg",
+  "description": "地元に暮らす恋人・未帆(美谷朱里)と離れ、会社の研修のため東京で一年間だけ働くこととなった櫂人。しかし、ある出来事をきっかけに会社を追われてしまい、路頭に迷うが通りすがりの笑子(竹内有紀)に助けられ、関係をもってしまう。一方、櫂人からの連絡が途絶え落ち込む未帆だったが、父親の病気が進行し介護に追われる日々を送る。そんな未帆を暖かく見守る担当医師の原田は未帆に恋心を抱いており…。",
+  "channelId": 122,
+  "duration": 5276.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_361775/as_361775.m3u8",
+  "vodStart": "2026-12-02T19:21:55.000+09:00",
+  "vodEnd": "2026-12-09T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_361775/as_361775.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_361775/as_361775.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

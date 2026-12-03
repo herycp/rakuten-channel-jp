@@ -1,0 +1,32 @@
+{
+  "id": 589036,
+  "title": "決勝ステップラダー",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/f50b688e-f7dc-4862-b3cc-bfc96f4472ae.jpg",
+  "description": "時本美津子vs中島政江、斎藤志乃ぶvs時本美津子、斎藤志乃ぶvs吉田真由美",
+  "channelId": 129,
+  "duration": 4061.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "（ｃ）スカイA",
+  "seriesId": 9377,
+  "seriesTitle": "パーフェクトボウリング",
+  "seasonId": 10077,
+  "seasonTitle": "第17回六甲クイーンズオープントーナメント",
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_152371/as_152371.m3u8",
+  "vodStart": "2023-02-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_152371/as_152371.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-SKYAA-rakutenJP-all-avod/as_152371/as_152371.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

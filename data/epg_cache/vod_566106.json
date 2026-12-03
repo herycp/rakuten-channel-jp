@@ -1,0 +1,32 @@
+{
+  "id": 566106,
+  "title": "#2【竹ノ塚・ニューハングリー編】",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/a9469016-0b98-4eec-b11b-c48abe3d71f7.jpg",
+  "description": "登坂淳一ドラマ初主演！警視庁公安部・外事課に勤める木島が日本各地に存在する外国人街を訪れ、その土地に根付いた異国情緒あふれる料理をスパイする異国グルメドラマ。共演に和田正人。今回は東京都竹ノ塚のフィリピン料理店・ニューハングリー。",
+  "channelId": 124,
+  "duration": 1660.0,
+  "genreId": 4,
+  "genreName": "ドラマ",
+  "rating": "G",
+  "copyright": "(C)日活・チャンネルNECO　",
+  "seriesId": 13844,
+  "seriesTitle": "スパイめし〜異国グルメ潜入記〜",
+  "seasonId": 14678,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262676/as_262676.m3u8",
+  "vodStart": "2026-12-03T02:47:24.000+09:00",
+  "vodEnd": "2026-12-10T23:59:59.000+09:00",
+  "_vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262676/as_262676.m3u8",
+  "_playableUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262676/as_262676.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
