@@ -12351,7 +12351,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T23:30:04.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -12373,7 +12373,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-05T00:00:05.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -12395,7 +12395,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-05T00:30:05.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -12417,7 +12417,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-05T01:00:05.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -19459,7 +19459,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-05T02:39:24.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -20494,8 +20494,8 @@
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
           "vodStatus": 1,
-          "vodStart": "2026-11-27T17:42:26.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStart": "2026-12-03T13:57:12.000+09:00",
+          "vodEnd": "2026-12-10T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22320,7 +22320,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-05T00:32:28.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -22342,7 +22342,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-05T02:14:42.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -22740,9 +22740,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-11-27T18:27:20.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-05T07:01:02.000+09:00",
+          "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35657,7 +35657,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T23:48:23.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -36054,8 +36054,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-11-27T19:12:28.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStart": "2026-12-04T15:49:05.000+09:00",
+          "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -36296,8 +36296,8 @@
           "seasonId": 11074,
           "seasonTitle": "ちょっとだけでいいので、ボクのオ●ニー手伝ってくれませんか？",
           "vodStatus": 1,
-          "vodStart": "2026-11-28T01:13:41.000+09:00",
-          "vodEnd": "2026-12-05T23:59:59.000+09:00",
+          "vodStart": "2026-11-30T17:40:08.000+09:00",
+          "vodEnd": "2026-12-07T23:59:59.000+09:00",
           "schedules": null
         },
         {

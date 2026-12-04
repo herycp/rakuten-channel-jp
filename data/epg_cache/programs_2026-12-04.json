@@ -12747,7 +12747,7 @@
           "seriesTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
           "seasonId": 30129,
           "seasonTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T17:00:30.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -12769,7 +12769,7 @@
           "seriesTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
           "seasonId": 30129,
           "seasonTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T17:30:31.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -12791,7 +12791,7 @@
           "seriesTitle": "不死身な僕の日常",
           "seasonId": 29115,
           "seasonTitle": "不死身な僕の日常 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T18:00:31.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -12813,7 +12813,7 @@
           "seriesTitle": "不死身な僕の日常",
           "seasonId": 29115,
           "seasonTitle": "不死身な僕の日常 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T18:25:32.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -12835,7 +12835,7 @@
           "seriesTitle": "不死身な僕の日常",
           "seasonId": 29115,
           "seasonTitle": "不死身な僕の日常 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T18:50:32.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -13055,7 +13055,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T23:30:04.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -18844,8 +18844,8 @@
           "seasonId": 29052,
           "seasonTitle": "にこにこ・ぷん NEO",
           "vodStatus": 1,
-          "vodStart": "2026-11-28T02:52:22.000+09:00",
-          "vodEnd": "2026-12-05T23:59:59.000+09:00",
+          "vodStart": "2026-11-29T16:40:53.000+09:00",
+          "vodEnd": "2026-12-06T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19944,8 +19944,8 @@
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
           "vodStatus": 1,
-          "vodStart": "2026-11-27T21:45:04.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStart": "2026-12-04T13:58:53.000+09:00",
+          "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20251,7 +20251,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T17:23:51.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -20559,7 +20559,7 @@
           "seriesTitle": "Let's Dance",
           "seasonId": 11777,
           "seasonTitle": "Let's Dance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T21:21:41.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -20647,7 +20647,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T22:23:01.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -22166,7 +22166,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T16:40:39.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -22210,7 +22210,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T20:38:50.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -22542,7 +22542,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T20:25:54.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -35350,8 +35350,8 @@
           "seasonId": 11069,
           "seasonTitle": "おじさんぽ",
           "vodStatus": 1,
-          "vodStart": "2026-11-27T17:44:55.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStart": "2026-12-04T13:51:54.000+09:00",
+          "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35416,8 +35416,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-11-27T19:12:28.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStart": "2026-12-04T15:49:05.000+09:00",
+          "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35635,7 +35635,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T23:48:23.000+09:00",
           "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
@@ -37078,7 +37078,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T16:39:34.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null

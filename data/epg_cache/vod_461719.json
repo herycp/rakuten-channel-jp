@@ -1,0 +1,32 @@
+{
+  "id": 461719,
+  "title": "第17話 討伐令",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/5d224a56a3f000cb/as_405316_resized_tenkijunikyu_17.jpg",
+  "description": "傀儡（かいらい）事件の犯人の目的は、自害した北定(ほくてい)将軍夫人の敵(かたき)を討つことだったと判明する。傀儡事件の黒幕が十二宮の者だと知った杜瀾初(と･らんしょ)は、沈爻(しん･こう)たちの討伐を玉長風(ぎょく･ちょうふう)に命ずる。その頃、沈爻は仲間の説得を受け、十二宮を守るため都を出て総堂に行くことに。一方、父の手紙を見た玉長風は邱怡(きゅう･い)と共に、暗示されていた場所へと向かうが…。",
+  "channelId": 57,
+  "duration": 2685.0,
+  "genreId": 4,
+  "genreName": "ドラマ",
+  "rating": "G",
+  "copyright": "(C)JETSEN HUASHI WANGJU (CHANGZHOU) CULTURE MEDIA CO., LTD",
+  "seriesId": 22172,
+  "seriesTitle": "天機十二宮〜陰謀と2つの愛〜",
+  "seasonId": 23618,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_405316/as_405316.m3u8",
+  "vodStart": "2025-02-01T00:00:00.000+09:00",
+  "vodEnd": "2029-12-04T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_405316/as_405316.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_405316/as_405316.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

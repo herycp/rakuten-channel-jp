@@ -1,0 +1,32 @@
+{
+  "id": 591087,
+  "title": "#6 食うか食われるか",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/db97243c-a659-4342-b27f-67f6b1e6eed6.jpg",
+  "description": "アロサウルスとケラトサウルスとの対決、それはどのようなものだったのか？科学者の手により、この2つの捕食動物の戦いが再現される。",
+  "channelId": 131,
+  "duration": 2668.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 5688,
+  "seriesTitle": "ジュラシック・ファイト・クラブ",
+  "seasonId": 5448,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_67686/as_67686.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_67686/as_67686.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_67686/as_67686.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 591462,
+  "title": "#42 極限の極寒",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/657e1f0f-55d9-4520-b2fc-973a736e2ddc.jpg",
+  "description": "極寒の中、挑戦者たちは食糧の確保に苦労する。あるペアは自作のカニ籠に望みを託す。一方、深刻な体調不良や仲たがいに苦しむペアが現れる。",
+  "channelId": 131,
+  "duration": 2549.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 3355,
+  "seriesTitle": "ALONE 〜孤独のサバイバー〜",
+  "seasonId": 11180,
+  "seasonTitle": "S4",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_214058/as_214058.m3u8",
+  "vodStart": "2023-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_214058/as_214058.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c6-amgplt0018-default-amg01287-avod-History-avod-hls-avod/as_214058/as_214058.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
