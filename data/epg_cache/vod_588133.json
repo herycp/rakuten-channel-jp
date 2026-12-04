@@ -1,0 +1,32 @@
+{
+  "id": 588133,
+  "title": "Gazelle / Iguana / Beaver / Grey Crowned Crane",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/04b520ec-45b8-4b56-8fd5-188d53b069fd.jpg",
+  "description": "Join Afrina Hanna and friends as they unleash their artistic ability and draw us some very cool animals.",
+  "channelId": 128,
+  "duration": 604.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": 11050,
+  "seriesTitle": "My Drawing",
+  "seasonId": 11778,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237107/as_237107.m3u8",
+  "vodStart": "2026-12-04T14:38:27.000+09:00",
+  "vodEnd": "2026-12-11T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237107/as_237107.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_237107/as_237107.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

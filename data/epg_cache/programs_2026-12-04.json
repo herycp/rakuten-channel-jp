@@ -12571,7 +12571,7 @@
           "seriesTitle": "ちょうみりょうぱーてぃー",
           "seasonId": 23316,
           "seasonTitle": "ちょうみりょうぱーてぃー しーずん1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T14:05:17.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -14880,7 +14880,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T13:35:25.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -14902,7 +14902,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T14:05:25.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -14924,7 +14924,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T14:35:25.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -14946,7 +14946,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T15:05:25.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -19042,8 +19042,8 @@
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
           "vodStatus": 1,
-          "vodStart": "2026-11-27T14:04:04.000+09:00",
-          "vodEnd": "2026-12-04T23:59:59.000+09:00",
+          "vodStart": "2026-12-02T23:41:02.000+09:00",
+          "vodEnd": "2026-12-09T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19899,7 +19899,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T13:32:56.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -19987,7 +19987,7 @@
           "seriesTitle": "Flash",
           "seasonId": 12113,
           "seasonTitle": "Flash",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T14:24:32.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -20009,7 +20009,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T14:38:27.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -20119,7 +20119,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T15:58:12.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -20185,7 +20185,7 @@
           "seriesTitle": "にこにこ・ぷん NEO",
           "seasonId": 29052,
           "seasonTitle": "にこにこ・ぷん NEO",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T16:35:27.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -22122,7 +22122,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T13:20:37.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -22144,7 +22144,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T14:53:23.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
@@ -35393,7 +35393,7 @@
           "seriesTitle": "ホリのぶらり名作モノマネの旅",
           "seasonId": 11149,
           "seasonTitle": "ホリのぶらり名作モノマネの旅",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-04T15:36:53.000+09:00",
           "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
