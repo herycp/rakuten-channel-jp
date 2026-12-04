@@ -1,0 +1,32 @@
+{
+  "id": 500472,
+  "title": "ベネデッタ[R15+]",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436635/images/as_436635_resized_benedetta.jpg",
+  "description": "17世紀イタリア。幼い頃から聖母マリアと対話し奇蹟を起こす少女とされていたベネデッタは6歳で修道院に入る。純粋無垢なまま成人したベネデッタは、ある日修道院に逃げ込んできた若い女性を助ける。様々な心情が絡み合い2人は秘密の関係を深めるが、同時期にベネデッタが聖痕を受け、イエスに娶られたとみなされ新しい修道院長に就任したことで周囲に波紋が広がる。民衆には聖女と崇められ権力を手にした彼女だったが…。",
+  "channelId": 60,
+  "duration": 7872.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "(c) 2020 SBS PRODUCTIONS - PATH_ FILMS - FRANCE 2 CIN_MA - FRANCE 3 CIN_MA",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436635/as_436635.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2028-11-16T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436635/as_436635.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436635/as_436635.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
