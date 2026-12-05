@@ -1,0 +1,32 @@
+{
+  "id": 565982,
+  "title": "#2【甲府編】",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/a37afb40-6f84-489c-afd8-ded8587aea2e.jpg",
+  "description": "旧知のカーディーラーから「とある女性が旧車を手放したがっている」という情報を仕入れた鈴木宗一郎は甲府へ向かう。そこには謎の未亡人がいて…。",
+  "channelId": 124,
+  "duration": 1620.0,
+  "genreId": 4,
+  "genreName": "ドラマ",
+  "rating": "G",
+  "copyright": "(C)日活・チャンネルNECO　",
+  "seriesId": 10471,
+  "seriesTitle": "旧車探して、地元めし",
+  "seasonId": 11148,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_220703/as_220703.m3u8",
+  "vodStart": "2026-12-05T09:55:27.000+09:00",
+  "vodEnd": "2026-12-12T23:59:59.000+09:00",
+  "_vodUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_220703/as_220703.m3u8",
+  "_playableUrl": "https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_220703/as_220703.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 588878,
+  "title": "第5話 ピクニック・マーチ①",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/418835c3-39cb-40b1-bf89-31f91968cf90.jpg",
+  "description": "お弁当を持ってピックニックに出発！ところが、お腹を空かしたじゃじゃ丸の目的はお弁当を食べること。わがままを言うじゃじゃ丸はひとり置いていかれるが、どうにかしてお弁当を手に入れるためにとった作戦とは！？",
+  "channelId": 128,
+  "duration": 389.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "(C)「にこにこ・ぷん NEO」製作委員会／スタジオじゃぴぽ",
+  "seriesId": 27014,
+  "seriesTitle": "にこにこ・ぷん NEO",
+  "seasonId": 29052,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440654/as_440654.m3u8",
+  "vodStart": "2026-12-05T11:25:02.000+09:00",
+  "vodEnd": "2026-12-12T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440654/as_440654.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c70-amgplt0018-hls-amg01287-avod-KidsEnglish-avod/as_440654/as_440654.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
