@@ -21110,9 +21110,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-11-29T03:27:27.000+09:00",
-          "vodEnd": "2026-12-06T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-07T21:30:30.000+09:00",
+          "vodEnd": "2026-12-14T23:59:59.000+09:00",
           "schedules": null
         },
         {

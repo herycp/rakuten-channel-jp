@@ -22474,7 +22474,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-06T03:20:13.000+09:00",
           "vodEnd": "2026-12-13T23:59:59.000+09:00",
           "schedules": null
@@ -37430,7 +37430,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-06T03:26:44.000+09:00",
           "vodEnd": "2026-12-13T23:59:59.000+09:00",
           "schedules": null
@@ -37452,7 +37452,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-06T04:56:07.000+09:00",
           "vodEnd": "2026-12-13T23:59:59.000+09:00",
           "schedules": null
