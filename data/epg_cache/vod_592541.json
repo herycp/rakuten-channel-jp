@@ -1,0 +1,32 @@
+{
+  "id": 592541,
+  "title": "#77",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/12ddfcc3-c5a5-4cfa-afaf-53d50817e253.jpg",
+  "description": "今回は、百戦錬磨の闘龍門世代が王座奪還に動く！『2020.6.28　【オープン・ザ・トライアングルゲート選手権試合】《王者組》Ben-K/ストロングマシーン・Ｊ/ドラゴン・ダイヤ vs 《挑戦者組》吉野正人/ドン・フジイ/神田裕之』の熱戦の模様をお届け！",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 4541,
+  "seriesTitle": "最先端バトル ドラゴンゲート!!",
+  "seasonId": 4457,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_152390/as_152390.m3u8",
+  "vodStart": "2023-03-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_152390/as_152390.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_152390/as_152390.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

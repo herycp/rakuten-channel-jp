@@ -1,0 +1,32 @@
+{
+  "id": 423010,
+  "title": "第1話",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/RCADR/images/as_316976_resized_goumantohenken_01.jpg",
+  "description": "検事見習いのヨルムは、研修に訪れた仁川地方検察庁でかつて恋仲だった首席検事のドンチと再会する。喜ぶドンチに対しヨルムは苦々しい表情を見せるが、“民生安定チーム”に配属されたヨルムの指導をドンチが担当することになる。配属早々、露出魔の迷惑行為事件を任されたヨルムは、事件の裏に児童虐待の闇が潜んでいることに気づき…。",
+  "channelId": 57,
+  "duration": 3553.0,
+  "genreId": 4,
+  "genreName": "ドラマ",
+  "rating": "G",
+  "copyright": "（C）2014-5MBC&iMBC",
+  "seriesId": 18789,
+  "seriesTitle": "傲慢と偏見",
+  "seasonId": 20014,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_316976/as_316976.m3u8",
+  "vodStart": "2024-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_316976/as_316976.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_316976/as_316976.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

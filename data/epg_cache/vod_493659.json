@@ -1,0 +1,32 @@
+{
+  "id": 493659,
+  "title": "呪怨ノ動画 カルマ",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_434777/images/as_434777_resized_juonno_douga_karma.jpg",
+  "description": "廃墟を探索中に不気味な女が立っていたという場所を撮影した映像を検証する「終の棲家」、不良グループが仲間を売った男を私刑にする「囚われの身」ほか全10話を収録。",
+  "channelId": 60,
+  "duration": 3294.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_434777/as_434777.m3u8",
+  "vodStart": "2025-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_434777/as_434777.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_434777/as_434777.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

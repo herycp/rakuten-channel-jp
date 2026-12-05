@@ -1,0 +1,32 @@
+{
+  "id": 565688,
+  "title": "【輝き料理対決】後編[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/b55b15a9-ada5-4541-bd0e-fd8d7d06ccf8.jpg",
+  "description": "輝き女性の手料理を食べて一番美味しい料理をジャッジ！後編",
+  "channelId": 123,
+  "duration": 1620.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "R15+",
+  "copyright": "(C)DUALIS",
+  "seriesId": 7278,
+  "seriesTitle": "輝きちゃんねる",
+  "seasonId": 7395,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103660/as_103660.m3u8",
+  "vodStart": "2022-08-30T00:00:00.000+09:00",
+  "vodEnd": "2027-08-21T23:59:59.000+09:00",
+  "_vodUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103660/as_103660.m3u8",
+  "_playableUrl": "https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_103660/as_103660.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

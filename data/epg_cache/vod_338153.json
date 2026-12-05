@@ -1,0 +1,32 @@
+{
+  "id": 338153,
+  "title": "大いなる遺産　Great Expectations",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/RCMIE/images/as_262718_resized__E5_A4_A7_E3_81_84_E3_81_AA_E3_82_8B_E9_81_BA_E7_94_A3_KV.jpg",
+  "description": "１９世紀英国。家族を失った少年ピップは姉とその夫ジョーの家に引き取られる。ある裕福な女性の屋敷に招かれ、エステラという美しい少女と出会う。鍛冶職人になった彼は謎の人物の莫大な遺産を譲り受ける条件に従い、ロンドンに向かうが…。",
+  "channelId": 60,
+  "duration": 7702.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": null,
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_262718/as_262718.m3u8",
+  "vodStart": "2024-01-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_262718/as_262718.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_262718/as_262718.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

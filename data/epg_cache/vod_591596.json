@@ -1,0 +1,32 @@
+{
+  "id": 591596,
+  "title": "#1 Part 1",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/3e074548-5055-496b-8023-940706bd4c0c.jpg",
+  "description": "世界的人気を誇るロックバンド「KISS」。創設メンバーのジーンとポールを中心に、彼らの生い立ちから成功までをたどっていく。",
+  "channelId": 131,
+  "duration": 5240.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2024 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 13912,
+  "seriesTitle": "バイオグラフィー：KISSTORY 地獄の軍団",
+  "seasonId": 14751,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_257884/as_257884.m3u8",
+  "vodStart": "2024-01-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-10T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_257884/as_257884.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_257884/as_257884.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
