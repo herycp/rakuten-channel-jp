@@ -1,0 +1,32 @@
+{
+  "id": 587981,
+  "title": "Bello Sound Detective",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/57825067-e585-4b44-8f5e-229f4f988c38.jpg",
+  "description": "The Queen’s Song Fruit are being stolen from the royal garden.It’s up to the detective duo of Jammboman and Sidekickman to solve this crime. Everyone is a suspect. Their listening skills and teamwork help them catch the fruit filcher. It’s quite a surprise---even to the thief.",
+  "channelId": 128,
+  "duration": 671.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236955/as_236955.m3u8",
+  "vodStart": "2026-12-06T18:42:42.000+09:00",
+  "vodEnd": "2026-12-13T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236955/as_236955.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236955/as_236955.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

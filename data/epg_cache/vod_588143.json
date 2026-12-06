@@ -1,0 +1,32 @@
+{
+  "id": 588143,
+  "title": "A Trouble Shared",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/18791088-67a4-40c4-b3f7-746780bd8902.jpg",
+  "description": "There’s big trouble when two friends have only one skateboard, until they discover the secret of happiness in the Land of Dreams.",
+  "channelId": 128,
+  "duration": 551.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11051,
+  "seriesTitle": "Panda's Cave of Dreams",
+  "seasonId": 11779,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237117/as_237117.m3u8",
+  "vodStart": "2026-12-07T00:33:27.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237117/as_237117.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237117/as_237117.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

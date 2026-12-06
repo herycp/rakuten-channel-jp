@@ -1,0 +1,32 @@
+{
+  "id": 592438,
+  "title": "#5",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/fa3dfcf3-5aaa-402c-8740-73d13d5d6236.jpg",
+  "description": "いよいよ最終イニング！奇跡の追い上げをみせる岩本さんが片岡さんの闘志に火をつける！そして第一回MIND GOLF王者が決定！しかし衝撃の結末が⁉",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 27873,
+  "seriesTitle": "片岡篤史と岩本勉のMIND GOLF",
+  "seasonId": 30389,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140452/as_140452.m3u8",
+  "vodStart": "2022-09-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140452/as_140452.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140452/as_140452.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

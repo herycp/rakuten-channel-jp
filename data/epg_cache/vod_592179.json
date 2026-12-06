@@ -1,0 +1,32 @@
+{
+  "id": 592179,
+  "title": "#13",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8dfe6060-e13f-4a1b-bba8-0740cee6f4b8.jpg",
+  "description": "2019.3.2エディオンアリーナ大阪大会から最強タッグチーム決定戦オープン・ザ・ツインゲート統一タッグ選手権試合「(王者組)ビッグR清水／Ben-K vs (挑戦者組)KAI／U-T」をお届けします。",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 4541,
+  "seriesTitle": "最先端バトル ドラゴンゲート!!",
+  "seasonId": 4457,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140191/as_140191.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140191/as_140191.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140191/as_140191.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

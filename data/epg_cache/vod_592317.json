@@ -1,0 +1,32 @@
+{
+  "id": 592317,
+  "title": "#11",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/f507dcb9-19c3-4b5a-9415-de4f1a742c5c.jpg",
+  "description": "日も暮れてきたので晩ご飯の準備。関西遠征ということでジャンボたこ焼きに挑戦！そして、苦戦続きだったスウェーデントーチにいよいよ点火！大きなアマゴに、神戸牛！今回は映えまくりキャンプです。夜の仕上げは、お馴染みのあれが登場します。",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)下手キャン製作委員会",
+  "seriesId": 5624,
+  "seriesTitle": "じゅんいちダビッドソンの下手なキャンプでごめんなさい",
+  "seasonId": 5384,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140329/as_140329.m3u8",
+  "vodStart": "2022-05-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140329/as_140329.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140329/as_140329.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

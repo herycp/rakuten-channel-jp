@@ -1,0 +1,32 @@
+{
+  "id": 434201,
+  "title": "Summer of 85[PG12]",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/c569c61864d59161/as_361325_resized_summer_of_85.jpg",
+  "description": "セーリングを楽しもうとヨットで一人沖に出た16歳のアレックス。突然の嵐に見舞われ転覆した彼を救助したのは、18歳のダヴィド。二人は急速に惹かれ合い、友情を超えやがて恋愛感情で結ばれる。アレックスにとってはこれが初めての恋だった。互いに深く想い合う中、ダヴィドの提案で「どちらかが先に死んだら、残された方はその墓の上で踊る」という誓いを立てる二人。しかし、ダヴィドの不慮の事故によって恋焦がれた日々は突如終わりを迎える。悲しみと絶望に暮れ、生きる希望を失ったアレックスを突き動かしたのは、ダヴィドとあの夜に交わした誓いだった─。",
+  "channelId": 60,
+  "duration": 6062.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "PG12",
+  "copyright": "（C）2020-MANDARIN PRODUCTION-FOZ-France 2 CIN_MA_PLAYTIME PRODUCTION-SCOPE PICTURES",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361325/as_361325.m3u8",
+  "vodStart": "2024-09-01T00:00:00.000+09:00",
+  "vodEnd": "2030-04-12T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361325/as_361325.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361325/as_361325.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

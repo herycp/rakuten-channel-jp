@@ -1,0 +1,32 @@
+{
+  "id": 493637,
+  "title": "帰ってきた！監死カメラ",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_434755/images/as_434755_resized_kaettekita_kanshicamera.jpg",
+  "description": "●「K-File」フライングヒューマノイド・・・・・・廃墟ハンター菅野が独自に入手した１枚の写真。それは、山の上空にいるUFOとフライングヒューマノイドを見上げた写真だった！早速、その正体を映像に納めるべく、動き出した巻のだったが・・・・●「カトールの怖い話」深夜の残業・・・・派遣OLの深夜の残業の時に遭遇した恐怖体験を、心霊女優キンタが再現するドラマ「深夜の残業」を、オカルト専門家カトールが解説する。●他、監視カメラに映った恐怖怪奇映像数点を紹介。",
+  "channelId": 60,
+  "duration": 3586.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2019アメイジングD.C.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_434755/as_434755.m3u8",
+  "vodStart": "2025-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_434755/as_434755.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_434755/as_434755.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

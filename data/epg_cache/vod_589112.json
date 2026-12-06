@@ -1,0 +1,32 @@
+{
+  "id": 589112,
+  "title": "#1 ホノルルハーフマラソン Hapalua 2023",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/88af82b8-471c-4394-9298-e10d1c8d48b7.jpg",
+  "description": "この番組は、ハワイで開催される、とっておきのメジャーなスポーツイベントを臨場感あふれる映像でお届けするとともに、世界各国のスポーツイベント情報や、日本で役立つイベント情報など、スポーツファン向けのプレミアム番組です。",
+  "channelId": 129,
+  "duration": 1500.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(ｃ)スカイA",
+  "seriesId": 10928,
+  "seriesTitle": "グローバル　スポーツ　プレミアム",
+  "seasonId": 11655,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_231838/as_231838.m3u8",
+  "vodStart": "2023-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_231838/as_231838.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_231838/as_231838.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

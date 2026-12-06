@@ -1,0 +1,32 @@
+{
+  "id": 591200,
+  "title": "#60 クリスタル・スカル",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/5a8f7cdc-44b8-425e-93e9-2dc08b400788.jpg",
+  "description": "水晶から作られたドクロ、クリスタル・スカル。世界中にある13個をすべて集めると重大な情報がもたらされるというが？",
+  "channelId": 131,
+  "duration": 2658.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 2594,
+  "seriesTitle": "古代の宇宙人",
+  "seasonId": 6552,
+  "seasonTitle": "S5",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_100670/as_100670.m3u8",
+  "vodStart": "2022-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_100670/as_100670.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_100670/as_100670.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

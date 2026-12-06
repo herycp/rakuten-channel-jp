@@ -1,0 +1,32 @@
+{
+  "id": 591741,
+  "title": "#2 逆風",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b394f8e9-8b94-4f18-bfe1-83df1e6aa775.jpg",
+  "description": "20世紀に入ると、禁酒運動の白熱化に拍車がかかる。ビール醸造所やウイスキー蒸留所は、どのように対抗するのだろうか？",
+  "channelId": 131,
+  "duration": 5169.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2024 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 20766,
+  "seriesTitle": "セックス・酒・ギャンブル　裏社会と巨大産業",
+  "seasonId": 22024,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_361710/as_361710.m3u8",
+  "vodStart": "2024-10-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_361710/as_361710.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_361710/as_361710.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

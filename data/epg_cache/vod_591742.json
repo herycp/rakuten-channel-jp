@@ -1,0 +1,32 @@
+{
+  "id": 591742,
+  "title": "#3 罪の都市",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/10cd520c-2b6c-4045-b00a-2aa29f1d7355.jpg",
+  "description": "政府の規制の中、罪の都市・ラスベガスが生まれ、賭博事業を巡るギャングの抗争が激化。プレイボーイ誌の創刊や、歴史的たばこブランドが誕生する。",
+  "channelId": 131,
+  "duration": 5143.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2024 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 20766,
+  "seriesTitle": "セックス・酒・ギャンブル　裏社会と巨大産業",
+  "seasonId": 22024,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_361711/as_361711.m3u8",
+  "vodStart": "2024-10-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_361711/as_361711.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_361711/as_361711.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

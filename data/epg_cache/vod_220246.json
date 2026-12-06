@@ -1,0 +1,32 @@
+{
+  "id": 220246,
+  "title": "第1話 入れ替わった姉妹",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/RCADR/images/as_181992_resized_RTV_394926.jpg",
+  "description": "梁が衰退して盛州・西斉・雍臨の三国が北方を割拠する時代。雍臨の郡主・賀蘭綰音（がらんわんいん）が西斉の世子・司徒昆（しとこん）と政略結婚させられることになる。それを嫌がる姉と入れ替わり輿に乗ったのは妹の賀蘭茗玉（がらんめいぎょく）。彼女は途中で出会った盛州の第九王子・蕭承煦（しょうしょうく）と手を組むと、西斉の解毒薬が必要な彼に協力しつつ縁談を破談にする作戦を実行し…。",
+  "channelId": 57,
+  "duration": 2660.0,
+  "genreId": 4,
+  "genreName": "ドラマ",
+  "rating": "G",
+  "copyright": "（C） 2019 Dongyang Yueshi Media Co.,Ltd and Mediaquiz International Holdings Limited.",
+  "seriesId": 6624,
+  "seriesTitle": "長安 賢后伝",
+  "seasonId": 6661,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_181992/as_181992.m3u8",
+  "vodStart": "2022-06-01T00:00:00.000+09:00",
+  "vodEnd": "2027-04-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_181992/as_181992.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_181992/as_181992.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
