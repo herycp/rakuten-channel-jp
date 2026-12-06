@@ -7669,6 +7669,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229903/as_229903.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/06 03:20] 続 飢える魂" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_229852_resized_068zokuuerutamashii.jpeg" group-title="VOD - 映画＆ドラマ１",[12/06 03:20] 続 飢える魂
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229852/as_229852.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[11/28 22:08] うみべの女の子[R15+]" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/44b17c4a95cd6cf1/as_361319_resized_umibeno_onnanoko.jpg" group-title="VOD - 映画＆ドラマ２",[11/28 22:08] うみべの女の子[R15+]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -10122,6 +10129,12 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-a
 
 #EXTINF:-1 tvg-name="[12/06 02:05] けっこう仮面 マングリフォンの逆襲[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/1deeeeea-eb5b-4be8-8407-fd5695d777ca.jpg" group-title="VOD - 映画（年齢制限あり）",[12/06 02:05] けっこう仮面 マングリフォンの逆襲[R15+]
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_100507/as_100507.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/06 03:26] セックスの季節[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b2543c35-8d07-4d35-b314-a517116eceb2.jpg" group-title="VOD - 映画（年齢制限あり）",[12/06 03:26] セックスの季節[R15+]
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_248259/as_248259.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/06 04:56] 艶色女体巡り[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/159f05e0-7f67-416b-808b-0e6a7ea7a2be.jpg" group-title="VOD - 映画（年齢制限あり）",[12/06 04:56] 艶色女体巡り[R15+]
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_143110/as_143110.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/06 06:18] DV ドメスティック・バイオレンス[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/0da5991b-fbe5-4cd4-af94-384c61d2bb88.jpg" group-title="VOD - 映画（年齢制限あり）",[12/06 06:18] DV ドメスティック・バイオレンス[R15+]
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429632/as_429632.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
