@@ -18293,7 +18293,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-07T03:04:14.000+09:00",
           "vodEnd": "2026-12-14T23:59:59.000+09:00",
           "schedules": null
@@ -18315,7 +18315,7 @@
           "seriesTitle": "Sculpt It!",
           "seasonId": 12115,
           "seasonTitle": "Sculpt It!",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-07T03:17:20.000+09:00",
           "vodEnd": "2026-12-14T23:59:59.000+09:00",
           "schedules": null
@@ -19305,7 +19305,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-07T03:04:14.000+09:00",
           "vodEnd": "2026-12-14T23:59:59.000+09:00",
           "schedules": null
@@ -21154,7 +21154,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-07T04:54:02.000+09:00",
           "vodEnd": "2026-12-14T23:59:59.000+09:00",
           "schedules": null
@@ -33897,7 +33897,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-07T03:48:29.000+09:00",
           "vodEnd": "2026-12-14T23:59:59.000+09:00",
           "schedules": null
@@ -34228,8 +34228,8 @@
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
           "vodStatus": 1,
-          "vodStart": "2026-11-30T03:48:22.000+09:00",
-          "vodEnd": "2026-12-07T23:59:59.000+09:00",
+          "vodStart": "2026-12-02T04:16:42.000+09:00",
+          "vodEnd": "2026-12-09T23:59:59.000+09:00",
           "schedules": null
         },
         {

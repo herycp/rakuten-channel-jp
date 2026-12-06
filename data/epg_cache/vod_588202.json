@@ -1,0 +1,32 @@
+{
+  "id": 588202,
+  "title": "vol.1",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/06d6bb8a-91fa-444a-b182-63d07dd36a24.jpg",
+  "description": "Lemur gets creative with a lump of clay and sculpts a master piece.：Crocodile / T. Rex / Anteater",
+  "channelId": 128,
+  "duration": 655.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11360,
+  "seriesTitle": "Sculpt It!",
+  "seasonId": 12115,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240526/as_240526.m3u8",
+  "vodStart": "2026-12-07T03:17:20.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240526/as_240526.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240526/as_240526.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
