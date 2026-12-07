@@ -1,0 +1,32 @@
+{
+  "id": 587996,
+  "title": "Goomo's Birthday",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/2cd1ba5e-c33d-4a2e-b5d1-7f17b3d077b5.jpg",
+  "description": "It's Goomo's birthday and his hopes are high. Unfortunately, he wakes to find his precious helmet missing! On top of that his friends are acting strangely and they all appear to have forgotten all about his birthday. Goomo would be happy to have things simply return to normal. Luckily, he’s in for a surprise that could make this day a very special one indeed.",
+  "channelId": 128,
+  "duration": 690.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236970/as_236970.m3u8",
+  "vodStart": "2026-12-07T15:29:21.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236970/as_236970.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236970/as_236970.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

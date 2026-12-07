@@ -1,0 +1,32 @@
+{
+  "id": 588014,
+  "title": "Questions, questions",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/6e5667c1-e9bd-426a-8881-0ab6833ab4ad.jpg",
+  "description": "Mina is in awe after reading Yidoro The Wise's biography. For her, there is nothing more important than wisdom.That's why she will avoid asking questions that would reveal her ignorance. To her surprise there are things that everyone else knows, except her. Soon she will understand the importance of always asking questions to those who know.",
+  "channelId": 128,
+  "duration": 687.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236988/as_236988.m3u8",
+  "vodStart": "2026-12-07T11:15:28.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236988/as_236988.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236988/as_236988.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

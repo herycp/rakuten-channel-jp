@@ -1,0 +1,32 @@
+{
+  "id": 588117,
+  "title": "Giraffe / Swan / Redback Spider / Panda",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/f6e518fb-ffdb-4c1a-8ecf-5ffca36bdbf1.jpg",
+  "description": "Join Afrina Hanna and friends as they unleash their artistic ability and draw us some very cool animals.",
+  "channelId": 128,
+  "duration": 603.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11050,
+  "seriesTitle": "My Drawing",
+  "seasonId": 11778,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237091/as_237091.m3u8",
+  "vodStart": "2026-12-07T14:17:45.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237091/as_237091.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237091/as_237091.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

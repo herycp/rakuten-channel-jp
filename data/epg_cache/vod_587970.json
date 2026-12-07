@@ -1,0 +1,32 @@
+{
+  "id": 587970,
+  "title": "Promises, Promises",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8e15ecff-9c57-47e2-898f-f87cd6a9fdbf.jpg",
+  "description": "Bello and Goomo promise to watch over Rita’s favorite doll Princess while she goes off to the forest to play with Dodos, but they forget when they go off to play Jellyball. The unattended Princess is scooped up by King who wants to show his kingdom to the Royal visitor. The boys must lay siege to the castle to get Princess before Rita returns.",
+  "channelId": 128,
+  "duration": 691.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236944/as_236944.m3u8",
+  "vodStart": "2026-12-07T06:51:25.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236944/as_236944.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236944/as_236944.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
