@@ -1,0 +1,32 @@
+{
+  "id": 362508,
+  "title": "第44話 さけぶ白ワシ",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270185_resized_Princess_20Knight_44.jpg",
+  "description": "白い大鷲が現われると不幸が起きるという伝説のあるシルバーランド。ある日、サファイヤは白い大鷲を発見。それが合図かのように突如としてX連合が巨大な大砲を使って攻撃してきた。その大砲は一発で城を吹き飛ばしてしまえるほどの威力があるらしい。サファイヤはフランツ王子と協力して氷で巨大なレンズを作り、大砲の火薬を暴発させ、シルバーランドを救うのだった。",
+  "channelId": 73,
+  "duration": 1551.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション",
+  "seriesId": 15572,
+  "seriesTitle": "リボンの騎士",
+  "seasonId": 16664,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270185/as_270185.m3u8",
+  "vodStart": "2024-02-19T00:00:00.000+09:00",
+  "vodEnd": "2027-02-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270185/as_270185.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270185/as_270185.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

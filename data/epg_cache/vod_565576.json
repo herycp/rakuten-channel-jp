@@ -1,0 +1,32 @@
+{
+  "id": 565576,
+  "title": "心中エレジー[R15+]",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/ba6f2434-7a29-4f2c-9c55-b1cda27b8de0.jpg",
+  "description": "溝口京子は毎日片道2時間半電車に揺られ、有楽町の不動産屋に通勤している。仕事を終えまた電車に揺られ家に帰れば、夫とふたりのいつもの生活が待っている。そんなある日、弁護士の田中万代に西新宿のアパート物件を紹介した際、「平日の夕方から夜の2時間、ここで一緒にいないか？」と提案され…。",
+  "channelId": 122,
+  "duration": 6549.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） 2005 フルメディア/バイオタイド",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429631/as_429631.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429631/as_429631.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c60-amgplt0018-hls-amg01287-avod-Movie2-avod/as_429631/as_429631.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

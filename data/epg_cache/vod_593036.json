@@ -1,0 +1,32 @@
+{
+  "id": 593036,
+  "title": "#20",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/59d28c46-91b2-475f-ab9e-58042540c89b.jpg",
+  "description": "Appare!の藤宮めいと橋本あみ、そしてMCとしてヒャダインが出演。「Appare!リレートーク」では、他メンバーからの「一番好きな曲は？」や、「自分へのごほうび」といったお題に答える。さらに「エアーで食レポ！なんでしょう？」のコーナーでは、初回で衝撃的な食レポを見せたApapre!が成長を見せる。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_440670/as_440670.m3u8",
+  "vodStart": "2026-02-01T00:00:00.000+09:00",
+  "vodEnd": "2028-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_440670/as_440670.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_440670/as_440670.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

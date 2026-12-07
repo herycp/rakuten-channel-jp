@@ -1,0 +1,32 @@
+{
+  "id": 591182,
+  "title": "#10 クマの脅威",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/bd773a2c-b46b-4465-8cbd-c00639c874e7.jpg",
+  "description": "囮（おとり）を仕掛けた場所に到着したマーティの狩猟計画は異常気象の影響で狂ってしまう。一方モンタナ州のトムの敷地内ではクマが脅威となる。",
+  "channelId": 131,
+  "duration": 2620.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 6395,
+  "seriesTitle": "ザ・山男",
+  "seasonId": 6802,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_92562/as_92562.m3u8",
+  "vodStart": "2022-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_92562/as_92562.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_92562/as_92562.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 588216,
+  "title": "It's cold out there!",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/21188fe4-c4a2-4919-aea8-9b9de20dbb2b.jpg",
+  "description": "It's not snowing inside, it's just coconut for Kooki's edible snowman and she makes the biggest pinwheel you've ever seen",
+  "channelId": 128,
+  "duration": 660.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11361,
+  "seriesTitle": "Kooki's Crafty Show",
+  "seasonId": 12116,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240540/as_240540.m3u8",
+  "vodStart": "2026-12-07T17:01:43.000+09:00",
+  "vodEnd": "2026-12-14T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240540/as_240540.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240540/as_240540.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

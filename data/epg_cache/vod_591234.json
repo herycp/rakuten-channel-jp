@@ -1,0 +1,32 @@
+{
+  "id": 591234,
+  "title": "#18 嵐到来！屋根の大改造",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/d734ddf0-4e15-49fc-8451-2220cc6a025b.jpg",
+  "description": "ケガを負いながらもオオカミの群れを率いるトム。一方、厳しい極寒の大地で巨大な雄ジカを追うリッチは無事捕えることができるのか？",
+  "channelId": 131,
+  "duration": 2605.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 6395,
+  "seriesTitle": "ザ・山男",
+  "seasonId": 6802,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_108595/as_108595.m3u8",
+  "vodStart": "2022-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_108595/as_108595.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_108595/as_108595.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
