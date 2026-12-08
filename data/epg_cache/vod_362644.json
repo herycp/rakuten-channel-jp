@@ -1,0 +1,32 @@
+{
+  "id": 362644,
+  "title": "第2話 消えた針",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270321_resized_BJ_01.jpg",
+  "description": "山田野医師から人間の体を侮るなと忠告を受けたブラック・ジャックは、写楽という少年の一件でこの言葉の意味を思い知ることとなる。ピノコが仲良くなったいじめられっ子の中学生、写楽と組み手をしていると、突然、彼は胸を押さえて倒れ込む。写楽が難病と知ったピノコはブラック・ジャックに助けを求めた。ブラック・ジャックは無事に手術を成功させるが、その直後に事故があり、予期せぬ事態が起こってしまう。",
+  "channelId": 73,
+  "duration": 1455.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション・読売テレビ",
+  "seriesId": 15576,
+  "seriesTitle": "ブラック・ジャック",
+  "seasonId": 16668,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270321/as_270321.m3u8",
+  "vodStart": "2026-12-08T08:30:05.000+09:00",
+  "vodEnd": "2026-12-15T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270321/as_270321.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270321/as_270321.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
