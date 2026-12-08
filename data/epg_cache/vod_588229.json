@@ -1,0 +1,32 @@
+{
+  "id": 588229,
+  "title": "You're not Scary",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/2dbd135d-d236-43d6-a8c9-e51a00ac0897.jpg",
+  "description": "It's spooky time when Kooki makes a monster headband and a vampire bat puppet.",
+  "channelId": 128,
+  "duration": 660.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11361,
+  "seriesTitle": "Kooki's Crafty Show",
+  "seasonId": 12116,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240553/as_240553.m3u8",
+  "vodStart": "2026-12-09T01:45:40.000+09:00",
+  "vodEnd": "2026-12-16T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240553/as_240553.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240553/as_240553.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

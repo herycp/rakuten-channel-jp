@@ -11208,8 +11208,8 @@
           "seasonId": 30129,
           "seasonTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
           "vodStatus": 1,
-          "vodStart": "2026-12-01T17:40:10.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-09T00:25:09.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -11229,7 +11229,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T00:55:10.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -11251,7 +11251,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T01:25:10.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -13846,7 +13846,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-08T14:00:21.000+09:00",
           "vodEnd": "2026-12-15T23:59:59.000+09:00",
           "schedules": null
@@ -13868,7 +13868,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-08T14:30:21.000+09:00",
           "vodEnd": "2026-12-15T23:59:59.000+09:00",
           "schedules": null
@@ -13890,7 +13890,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-08T15:00:21.000+09:00",
           "vodEnd": "2026-12-15T23:59:59.000+09:00",
           "schedules": null
@@ -13912,7 +13912,7 @@
           "seriesTitle": "おにいさまへ",
           "seasonId": 23241,
           "seasonTitle": "おにいさまへ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-08T15:30:20.000+09:00",
           "vodEnd": "2026-12-15T23:59:59.000+09:00",
           "schedules": null
@@ -18315,7 +18315,7 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T01:45:40.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -18338,8 +18338,8 @@
           "seasonId": 11779,
           "seasonTitle": "Panda's Cave of Dreams",
           "vodStatus": 1,
-          "vodStart": "2026-12-01T21:10:37.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-04T10:50:57.000+09:00",
+          "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -18359,7 +18359,7 @@
           "seriesTitle": "Bath Time",
           "seasonId": 11776,
           "seasonTitle": "Bath Time S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T02:09:42.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -18404,8 +18404,8 @@
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
           "vodStatus": 1,
-          "vodStart": "2026-12-01T13:12:12.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-09T02:36:02.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -18425,7 +18425,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T02:47:37.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -19042,8 +19042,8 @@
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
           "vodStatus": 1,
-          "vodStart": "2026-12-01T13:12:12.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-09T02:36:02.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19305,9 +19305,9 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 1,
-          "vodStart": "2026-12-01T15:01:50.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-09T14:26:58.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20032,8 +20032,8 @@
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
           "vodStatus": 1,
-          "vodStart": "2026-12-01T13:23:47.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-05T18:02:26.000+09:00",
+          "vodEnd": "2026-12-12T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21331,8 +21331,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-01T14:17:21.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-09T02:06:25.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21484,9 +21484,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-01T23:25:39.000+09:00",
-          "vodEnd": "2026-12-09T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-09T14:13:34.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -34734,8 +34734,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-01T21:03:03.000+09:00",
-          "vodEnd": "2026-12-08T23:59:59.000+09:00",
+          "vodStart": "2026-12-04T10:16:25.000+09:00",
+          "vodEnd": "2026-12-11T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -34755,7 +34755,7 @@
           "seriesTitle": "おじさんぽ",
           "seasonId": 11069,
           "seasonTitle": "おじさんぽ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T00:39:49.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -34843,7 +34843,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T02:30:10.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
@@ -36792,7 +36792,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-09T02:35:22.000+09:00",
           "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null

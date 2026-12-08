@@ -1,0 +1,32 @@
+{
+  "id": 470257,
+  "title": "第50話 「白骨恐竜トラコドン」",
+  "thumbnailUrl": "https://d2ekyqw28j59oe.cloudfront.net/ANIM1-ANIM2-ANIM3/as_411017_resized_gatchaman_050.jpg",
+  "description": "インデリア大陸のダム建設予定地に、恐竜トラコドンの動く化石が出現し工事を妨害しているという。調査に向かった科学忍者隊であったが、正体を隠して泊まった宿に、拳銃を持った暴漢が侵入。留守番をしていた竜と甚平が撃退するが、男は何者かに殺されてしまう。それを宿の従業員に見られ、二人は殺人犯に間違われ追われる身に。逃亡の果てに辿り着いた先は、トラコドンが出現するという神殿だった。",
+  "channelId": 58,
+  "duration": 1530.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(Ｃ)タツノコプロ",
+  "seriesId": 12705,
+  "seriesTitle": "科学忍者隊ガッチャマン",
+  "seasonId": 13539,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252658/as_252658.m3u8",
+  "vodStart": "2025-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252658/as_252658.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252658/as_252658.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

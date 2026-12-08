@@ -1,0 +1,32 @@
+{
+  "id": 593016,
+  "title": "#5",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/f4516f8b-c947-41a6-90bb-5c0889f68772.jpg",
+  "description": "Appare!の七瀬れあと藤宮めい、そしてMCとしてヒャダインが出演。ヒャダインとは初共演となるAppare!のふたりが大阪ライブの印象を語るほか、リスナーから届いたメールに答える。さらに第1回放送で食レポをやってみたいと希望したAppare!のために用意された「エアーで食レポ！なんでしょう？」のコーナーをお届け。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_438867/as_438867.m3u8",
+  "vodStart": "2026-01-01T00:00:00.000+09:00",
+  "vodEnd": "2029-01-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_438867/as_438867.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_438867/as_438867.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 588034,
+  "title": "The Sticker",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/bfad5894-aa06-437d-95bf-8c07c5346a00.jpg",
+  "description": "TheKing finds some old stickers which are used to show that someone has a special talent. Bello will do his best to get a big sticker but unfortunately, things won't end up as he imagined. Or maybe they will.",
+  "channelId": 128,
+  "duration": 690.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11774,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237008/as_237008.m3u8",
+  "vodStart": "2026-12-08T16:18:33.000+09:00",
+  "vodEnd": "2026-12-15T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237008/as_237008.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237008/as_237008.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

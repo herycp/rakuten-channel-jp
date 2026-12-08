@@ -1,0 +1,32 @@
+{
+  "id": 589740,
+  "title": "日本全国撮りパチの旅3（前半）",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/4e066d4d-9c3b-41cc-9192-a227268b2b17.jpg",
+  "description": "人気インスタグラマーを目指す「日本全国撮りパチの旅」今回は 「キコーナ蒲田店」で実戦。数日前にも訪れたしんのすけは、最近設置しているホールもめっきり減ってしまった「押忍！サラリーマン番長」を選択。",
+  "channelId": 130,
+  "duration": 3300.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "（ｃ）エンタメ〜テレ",
+  "seriesId": 6696,
+  "seriesTitle": "パチスロ〜ライフ",
+  "seasonId": 6738,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c56/hls/as_207433/as_207433.m3u8",
+  "vodStart": "2026-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c56/hls/as_207433/as_207433.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c56/hls/as_207433/as_207433.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

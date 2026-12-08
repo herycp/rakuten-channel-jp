@@ -1,0 +1,32 @@
+{
+  "id": 587995,
+  "title": "My Little Queen",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/2a8395db-6467-4f4f-bfc6-9f7a3a108545.jpg",
+  "description": "Bello is fed up with the Queen, whom he thinks tries to ruin all his adventures and games. On a starry night, full of shooting stars, Bello makes a wish: may the Queen become a young girl again so she can let him do anything he wants. When Bello’s wish comes true, he will have to act like the crazy little Queen’s older brother and realizes the task can be hard, difficult and at times, even dangerous.",
+  "channelId": 128,
+  "duration": 673.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236969/as_236969.m3u8",
+  "vodStart": "2026-12-08T10:49:48.000+09:00",
+  "vodEnd": "2026-12-15T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236969/as_236969.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236969/as_236969.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

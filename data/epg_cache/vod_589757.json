@@ -1,0 +1,32 @@
+{
+  "id": 589757,
+  "title": "日本全国撮りパチの旅11（後半）",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/cb1c09ec-8a7e-45fa-b6c8-a84958ab0e6d.jpg",
+  "description": "HEY！鏡を実戦中のしんのすけ。しんのすけ曰く、宇宙一詳しいとのことですが実戦内容はいまいちの様子。投資は多くないものの設定差のないチャンス目が引けず苦戦しています。",
+  "channelId": 130,
+  "duration": 3300.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "（ｃ）エンタメ〜テレ",
+  "seriesId": 6696,
+  "seriesTitle": "パチスロ〜ライフ",
+  "seasonId": 6738,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c56/hls/as_207450/as_207450.m3u8",
+  "vodStart": "2026-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c56/hls/as_207450/as_207450.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c56/hls/as_207450/as_207450.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

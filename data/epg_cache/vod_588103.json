@@ -1,0 +1,32 @@
+{
+  "id": 588103,
+  "title": "Humpback Whale Song / Massive Milkshake",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/844ec634-9508-4cc0-99b6-4814ccde23cf.jpg",
+  "description": "Junior and his Magic Mask hear humpback whales singing to each other. / Magic Mask shows Junior the world's largest milkshake.",
+  "channelId": 128,
+  "duration": 632.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11048,
+  "seriesTitle": "Bath Time",
+  "seasonId": 11776,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237077/as_237077.m3u8",
+  "vodStart": "2026-12-09T02:09:42.000+09:00",
+  "vodEnd": "2026-12-16T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237077/as_237077.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237077/as_237077.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

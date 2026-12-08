@@ -1,0 +1,32 @@
+{
+  "id": 592420,
+  "title": "#3 南房総市 天気晴朗なれど波高し～吉野七宝実編",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/694327fb-b3a3-438c-8596-4aa1bfb49935.jpg",
+  "description": "人気釣りガールの吉野七宝実が釣り人に釣果を聞きに行く。沖に浮かぶ数人しか乗れない小島で釣りをしている人達はどういう過ごし方をしているのか？結婚しているの？奥さんは何て言っているの？釣り人の人生にまで踏み込みます！",
+  "channelId": 132,
+  "duration": 1320.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 6677,
+  "seriesTitle": "こんなところに釣り人",
+  "seasonId": 6725,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140432/as_140432.m3u8",
+  "vodStart": "2022-08-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140432/as_140432.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140432/as_140432.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
