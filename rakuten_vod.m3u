@@ -1841,6 +1841,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441973/as_441973.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/09 08:30] 8P channel 13 第2回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_441974/images/resized_8P_channel_S13_02.jpg" group-title="VOD - アニメ",[12/09 08:30] 8P channel 13 第2回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441974/as_441974.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/09 09:05] ヤンキーハムスター シーズン2 第31話〜第40話" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_250856_resized__E3_83_A4_E3_83_B3_E3_82_AD_E3_83_BC_E3_83_8F_E3_83_A0_E3_82_B9_E3_82_BF_E3_83_BC__E3_82_B7_E3_83_BC_E3_82_B9_E3_82_99_E3_83_B32_ep31_E3_80_9C40.jpg" group-title="VOD - アニメ",[12/09 09:05] ヤンキーハムスター シーズン2 第31話〜第40話
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -3833,6 +3840,18 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg0128
 
 #EXTINF:-1 tvg-name="[12/09 07:30] リボンの騎士 第44話 さけぶ白ワシ" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270185_resized_Princess_20Knight_44.jpg" group-title="VOD - 手塚プロダクションTV",[12/09 07:30] リボンの騎士 第44話 さけぶ白ワシ
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270185/as_270185.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 08:00] ブラック・ジャック 第5話 お医者さんごっこ" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270324_resized_BJ_04.jpg" group-title="VOD - 手塚プロダクションTV",[12/09 08:00] ブラック・ジャック 第5話 お医者さんごっこ
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270324/as_270324.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 08:30] ブラック・ジャック 第6話 六等星の男" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270325_resized_BJ_05.jpg" group-title="VOD - 手塚プロダクションTV",[12/09 08:30] ブラック・ジャック 第6話 六等星の男
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270325/as_270325.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 09:00] ブラック・ジャック 第7話 ある教師と生徒" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270326_resized_BJ_06.jpg" group-title="VOD - 手塚プロダクションTV",[12/09 09:00] ブラック・ジャック 第7話 ある教師と生徒
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270326/as_270326.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 09:30] ブラック・ジャック 第8話 白いライオン" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270327_resized_BJ_07.jpg" group-title="VOD - 手塚プロダクションTV",[12/09 09:30] ブラック・ジャック 第8話 白いライオン
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270327/as_270327.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/09 10:00] ジャングル大帝 進めレオ！ 第17話 あくまの滝" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270132_resized_Jungle-Go-ahead-leo-17.jpg" group-title="VOD - 手塚プロダクションTV",[12/09 10:00] ジャングル大帝 進めレオ！ 第17話 あくまの滝
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270132/as_270132.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -6164,6 +6183,18 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237102/as_237102.m3u8|R
 
 #EXTINF:-1 tvg-name="[12/09 02:47] My Drawing Wallaby / Rabbit / Stork / Cobra" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/c45bb7d5-c323-409a-bbae-d68d7f10fed2.jpg" group-title="VOD - キッズ",[12/09 02:47] My Drawing Wallaby / Rabbit / Stork / Cobra
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237100/as_237100.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 04:59] Animal All Stars S1 Extraordinary Eggs" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0e2190d8-afa9-491b-a786-1d22dec58a2f.jpg" group-title="VOD - キッズ",[12/09 04:59] Animal All Stars S1 Extraordinary Eggs
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237027/as_237027.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 05:48] Animal All Stars S1 Sun Lovers" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/00abb014-df56-4bd3-9a34-7f63c2ac07f5.jpg" group-title="VOD - キッズ",[12/09 05:48] Animal All Stars S1 Sun Lovers
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237065/as_237065.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 06:13] Kooki's Crafty Show Run Marble Run" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/0a287bfc-2af1-4fad-8e61-be3d7efe80c0.jpg" group-title="VOD - キッズ",[12/09 06:13] Kooki's Crafty Show Run Marble Run
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240555/as_240555.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 09:07] Let's Dance vol.7" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/518ad42e-006c-4cc6-8e66-d3e0f7b6438c.jpg" group-title="VOD - キッズ",[12/09 09:07] Let's Dance vol.7
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237084/as_237084.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/02 00:55] 最後まで愛 第1話 敏腕営業ウーマン" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/4af4ae37760fda90/as_405320_resized_saigomade_ai_01.jpg" group-title="VOD - アジアドラマ",[12/02 00:55] 最後まで愛 第1話 敏腕営業ウーマン
 #KODIPROP:inputstream=inputstream.adaptive
@@ -9583,6 +9614,9 @@ https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/m
 #EXTINF:-1 tvg-name="[12/09 02:30] キャットファイト #2" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/26f86694-84d2-4e63-a55d-662b034d797d.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/09 02:30] キャットファイト #2
 https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_202986/as_202986.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/09 03:44] キャットファイト #21" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/3ba0eac5-b8b6-4a66-8556-a19ec1163435.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/09 03:44] キャットファイト #21
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_262658/as_262658.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/02 16:38] 松嶋えいみ きすみぃえいみぃ[PG12]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/e3904998-f39a-4b77-a880-bc438cca9d1b.jpg" group-title="VOD - アイドル・グラビア",[12/02 16:38] 松嶋えいみ きすみぃえいみぃ[PG12]
 https://0fd5dc56af9b4604b8abcfecd8bf96ba.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/GravureVOD/amg01287c14/hls/as_405546/as_405546.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
@@ -10345,8 +10379,14 @@ https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/m
 #EXTINF:-1 tvg-name="[12/09 05:51] 愛に奉仕せよ[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/c09e312f-135b-4f93-95ee-023b64c92336.jpg" group-title="VOD - 映画（年齢制限あり）",[12/09 05:51] 愛に奉仕せよ[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_436630/as_436630.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/09 08:44] こぼれ落ちた夜[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/1293ce83-5fd9-4540-b99b-dc74bc870c6b.jpg" group-title="VOD - 映画（年齢制限あり）",[12/09 08:44] こぼれ落ちた夜[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_330486/as_330486.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/09 10:12] サバイブ 女たちの最終形態 第二幕[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e7920a97-6b14-4e6a-af25-261f78ee4c34.jpg" group-title="VOD - 映画（年齢制限あり）",[12/09 10:12] サバイブ 女たちの最終形態 第二幕[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429647/as_429647.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/09 11:36] 死にたくなるよと夜泣くタニシ[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/235e2d5d-3c97-4d53-b55c-42ecc89edfb0.jpg" group-title="VOD - 映画（年齢制限あり）",[12/09 11:36] 死にたくなるよと夜泣くタニシ[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_248257/as_248257.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/09 13:08] 完全なる飼育[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/1f1b2cc6-2f65-486f-b4f6-7463b2da28e9.jpg" group-title="VOD - 映画（年齢制限あり）",[12/09 13:08] 完全なる飼育[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100504/as_100504.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
