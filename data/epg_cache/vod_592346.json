@@ -1,0 +1,32 @@
+{
+  "id": 592346,
+  "title": "#7 スパイク編2",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/ed4e159f-98e6-4202-a9fd-d66fb67f2663.jpg",
+  "description": "今回は元女子バレーボール日本代表の迫田さおりを特別ゲストにスパイクのトレーニング実践編！",
+  "channelId": 132,
+  "duration": 750.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 5941,
+  "seriesTitle": "狩野舞子の女バレ部！",
+  "seasonId": 5701,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140358/as_140358.m3u8",
+  "vodStart": "2022-06-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140358/as_140358.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140358/as_140358.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

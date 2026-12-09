@@ -1,0 +1,32 @@
+{
+  "id": 589092,
+  "title": "男女決勝ステップラダー",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/1cfe3eb6-e925-46e3-9d6b-87c21d2e4813.jpg",
+  "description": "谷合貴志vs川添奨太、鈴木亜季vs阿部聖水、ジョン・テハvs川添奨太、阿部聖水vs姫路麗",
+  "channelId": 129,
+  "duration": 6071.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "（ｃ）スカイA",
+  "seriesId": 9377,
+  "seriesTitle": "パーフェクトボウリング",
+  "seasonId": 11147,
+  "seasonTitle": "第10回ＭＫチャリティカップ",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_208645/as_208645.m3u8",
+  "vodStart": "2023-05-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_208645/as_208645.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_208645/as_208645.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

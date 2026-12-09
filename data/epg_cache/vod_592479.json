@@ -1,0 +1,32 @@
+{
+  "id": 592479,
+  "title": "全日本プロレス 2003スーパーパワーシリーズ②",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/ec76fb71-d8b6-43df-899e-44cf1941878d.jpg",
+  "description": "2003年6月13日に愛知県体育館で行われた三冠ヘビー級選手権試合、橋本真也（王者）vs小島聡（挑戦者）を中心にお届け！（出場者：橋本真也、小島聡、天龍源一郎、武藤敬司、嵐、本間朋晃、大谷晋二郎、川田利明）",
+  "channelId": 132,
+  "duration": 6300.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 7020,
+  "seriesTitle": "GAORAプロレスミュージアム",
+  "seasonId": 7134,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140493/as_140493.m3u8",
+  "vodStart": "2022-12-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140493/as_140493.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140493/as_140493.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

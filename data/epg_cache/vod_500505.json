@@ -1,0 +1,32 @@
+{
+  "id": 500505,
+  "title": "パラダイス・ネクスト",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436668/images/as_436668_resized_Paradise_20Next_Cover_Art.jpg",
+  "description": "世間から身を隠すように台北で生きる男・島（シマ／豊川悦司）の前に、突然お調子者で馴れ馴れしい男・牧野（マキノ／妻夫木聡）が現れる。牧野は初めて会う島の名前を知っており、島が台湾にやって来るきっかけになった“ある事件”のことを知っていると言う。その牧野が何者かに命を狙われていることを知った島は、追手から逃れるため牧野を連れて台北から花蓮へ向かう。花蓮に辿り着いた二人の前に、シャオエン（ニッキー・シエ）という女性が現れる。この運命の出会いによって、牧野と島の閉ざされた過去が明らかになり、二人の逃避行は楽園を探す旅に変わっていく…",
+  "channelId": 60,
+  "duration": 6027.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C） 2019 JOINT PICTURES CO.,LTD. AND SHIMENSOKA CO.,LTD. ALL RIGHTS RESERVED",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436668/as_436668.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2029-08-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436668/as_436668.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436668/as_436668.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

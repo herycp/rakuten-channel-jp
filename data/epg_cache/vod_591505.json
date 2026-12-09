@@ -1,0 +1,32 @@
+{
+  "id": 591505,
+  "title": "#3 テスラ・タワー",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/a837f9de-7f36-4880-838d-2fb7af3d71bb.jpg",
+  "description": "チームはテスラが晩年暮らしたホテルを訪れ、彼が滞在した部屋などを調査する。また実験施設のウォーデンクリフ・タワー跡地にも足を運ぶ。",
+  "channelId": 131,
+  "duration": 2490.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10889,
+  "seriesTitle": "テスラ・ファイル -謎の極秘研究-",
+  "seasonId": 11602,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_231760/as_231760.m3u8",
+  "vodStart": "2023-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_231760/as_231760.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_231760/as_231760.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

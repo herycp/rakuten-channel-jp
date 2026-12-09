@@ -1,0 +1,32 @@
+{
+  "id": 572417,
+  "title": "第15話 ワインにミステリーを添えて",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_448613/images/resized_kamino_shizuku_15.jpg",
+  "description": "雫と一青の策略により、神咲家別荘の地下カーヴからワインを盗んだ犯人が判明。しかしそこには気の毒な事情があった。そんなとき、銘柄のわからなくなった数千本ものワインが眠っているとの情報が舞い込む。そのコレクションの鑑定を3日以内にすることができれば、犯人を救えるという。お互いの得意分野を活かすため、雫とローランは香りで鑑定を進め、みやびと一青はキャップシールやコルク、ワインの保存状態からワインを特定していくことに。作業を進める中、一青はみやびの仕事ぶりやワインへの熱心な姿勢を高く評価し、「うちのスタッフに欲しい」と誘いかける。一方雫も、ローランとワインを選り分ける中で、彼女の味覚や嗅覚、感性に感心していた。そして3日目、再び集まった雫たちは、鑑定したワインのテイスティングを始める。",
+  "channelId": 52,
+  "duration": 1422.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)亜樹直・オキモト・シュウ・講談社／TVアニメ「神の雫」製作委員会",
+  "seriesId": 27191,
+  "seriesTitle": "神の雫",
+  "seasonId": 29555,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_448613/as_448613.m3u8",
+  "vodStart": "2026-12-10T00:30:15.000+09:00",
+  "vodEnd": "2026-12-17T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_448613/as_448613.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_448613/as_448613.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

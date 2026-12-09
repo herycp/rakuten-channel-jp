@@ -1,0 +1,32 @@
+{
+  "id": 591305,
+  "title": "#1 未解決ハイジャック事件",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/693d28be-bd84-4954-a3bd-f0dc0cbf5635.jpg",
+  "description": "1971年に起きたハイジャック事件の犯人、D.B.クーパー。身代金と共に航空機から飛び降り、そのまま姿を消した彼は何者なのか？",
+  "channelId": 131,
+  "duration": 4714.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 8166,
+  "seriesTitle": "グレイテスト ミステリー with L. Fishburne",
+  "seasonId": 8317,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_120606/as_120606.m3u8",
+  "vodStart": "2022-12-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_120606/as_120606.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_120606/as_120606.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 591259,
+  "title": "#1 猿島からの脱出",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/cbd74003-0ce5-4904-bbe3-b41fdc780da7.jpg",
+  "description": "海辺で発見された謎の動物の死骸。その正体は実験島から逃げ出した突然変異の猿なのか？生物学者が多角的に検証し謎に迫る。",
+  "channelId": 131,
+  "duration": 1220.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 7604,
+  "seriesTitle": "ザ・未確認スペシャル 証拠はそこにある！",
+  "seasonId": 7720,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_110049/as_110049.m3u8",
+  "vodStart": "2022-10-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_110049/as_110049.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_110049/as_110049.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
