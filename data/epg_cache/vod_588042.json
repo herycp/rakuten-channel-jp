@@ -1,0 +1,32 @@
+{
+  "id": 588042,
+  "title": "Jammbo TV",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/77d98d1b-193a-4216-9d67-e4e46b0157a0.jpg",
+  "description": "The group is having a lot of fun in the castle watching an exciting animation series. When the program ends, Goomo decides to stay a little more in front of the TV. And he ends up staying there for days! his friends will have to find a way to bring back the active and fun Goomo they all know.",
+  "channelId": 128,
+  "duration": 604.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11774,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237016/as_237016.m3u8",
+  "vodStart": "2026-12-10T18:32:27.000+09:00",
+  "vodEnd": "2026-12-17T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237016/as_237016.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237016/as_237016.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
