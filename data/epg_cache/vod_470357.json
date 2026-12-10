@@ -1,0 +1,32 @@
+{
+  "id": 470357,
+  "title": "#45 「世界の皆さん今日わの話」「ハクション魔法パビリオンの話」",
+  "thumbnailUrl": "https://d2ekyqw28j59oe.cloudfront.net/ANIM1-ANIM2-ANIM3/as_411117_resized_hakushondaimaou_45.jpg",
+  "description": "＃45-1　「世界の皆さん今日わの話」会社の展示場で魔法の壺を展示することになったパパは、ママとカンちゃんを連れて大阪へ行く。しかし、新幹線から降りた時、外人の女の子とぶつかってしまい、壺の入ったケ-スと女の子の持っていたケ-スが入れ替わってしまう。会場を走り回って壺を探すパパとカンちゃん。同じ頃、壺を持った女の子は謎の二人組みに襲われて・・・。＃45-2　「ハクション魔法パビリオンの話」魔法の壺を偶然手に入れてしまった外人の女の子は、ロボット研究家のボット博士の娘で、二人組の悪人は、魔法の壺を博士の発明品だと勘違いしていたのだった。眠り薬を飲まされて大ピンチの女の子！その時、女の子があくびをして、アクビが飛び出した！",
+  "channelId": 58,
+  "duration": 1510.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(Ｃ)タツノコプロ",
+  "seriesId": 12310,
+  "seriesTitle": "ハクション大魔王",
+  "seasonId": 13144,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252510/as_252510.m3u8",
+  "vodStart": "2025-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252510/as_252510.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252510/as_252510.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

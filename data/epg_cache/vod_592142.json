@@ -1,0 +1,32 @@
+{
+  "id": 592142,
+  "title": "#3",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/da586766-fe2e-47f4-8440-34d46fe5029c.jpg",
+  "description": "世界的指揮者である佐渡裕と男子シニアプロがラウンド対決！水巻善典プロとの最終ラウンド！最後に笑うのは!?",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 27871,
+  "seriesTitle": "佐渡裕となみきのゴルフ虎の穴",
+  "seasonId": 30387,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140154/as_140154.m3u8",
+  "vodStart": "2021-12-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140154/as_140154.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140154/as_140154.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

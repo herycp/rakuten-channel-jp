@@ -1,0 +1,32 @@
+{
+  "id": 603190,
+  "title": "予選2",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/c1f385a4-c745-47d1-a4dc-dbb5986c4967.jpg",
+  "description": "琵琶湖艇王が今年もやって来た！初代王者・冨本タケルを倒し、琵琶湖艇王の座を虎視眈々と狙う腕利き琵琶湖ガイドが再び集結。第2回となる今大会はなんと「ハードベイト縛り」。猛者達はハードベイトのみで5月の琵琶湖をどう攻略するのか!?予選2をお届けします。",
+  "channelId": 136,
+  "duration": 3872.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "(c)内外出版社",
+  "seriesId": 9789,
+  "seriesTitle": "琵琶湖艇王",
+  "seasonId": 10178,
+  "seasonTitle": "第2回",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c62/hls/as_138501/as_138501.m3u8",
+  "vodStart": "2022-11-28T00:00:00.000+09:00",
+  "vodEnd": "2027-11-27T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c62/hls/as_138501/as_138501.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c62/hls/as_138501/as_138501.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

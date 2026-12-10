@@ -1,0 +1,32 @@
+{
+  "id": 591168,
+  "title": "#12 ファティマ 第三の秘密",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/cb0d05ff-e261-4a3e-9346-a1e3bdd70f82.jpg",
+  "description": "1917年、小さな村の幼い兄弟が聖母マリアから託された人類の未来を警告する3つの秘密。第一次大戦と共産主義の誕生を言い当てた予言の、3つ目の内容とは？",
+  "channelId": 131,
+  "duration": 2719.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 6536,
+  "seriesTitle": "ノストラダムス・エフェクト 〜予言と黙示録〜",
+  "seasonId": 6555,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_86083/as_86083.m3u8",
+  "vodStart": "2022-06-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_86083/as_86083.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_86083/as_86083.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

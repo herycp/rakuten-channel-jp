@@ -11933,7 +11933,7 @@
           "seriesTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
           "seasonId": 30129,
           "seasonTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-10T23:30:27.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -11955,7 +11955,7 @@
           "seriesTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
           "seasonId": 30129,
           "seasonTitle": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-11T00:00:27.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -11977,7 +11977,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-11T00:30:28.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -11999,7 +11999,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-11T01:00:06.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -21990,7 +21990,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-10T23:12:51.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -22012,7 +22012,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-11T00:53:33.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -22100,9 +22100,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-04T00:15:25.000+09:00",
-          "vodEnd": "2026-12-11T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-11T08:10:38.000+09:00",
+          "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22344,7 +22344,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-11T00:50:05.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -37452,7 +37452,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-10T23:29:48.000+09:00",
           "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
@@ -37672,9 +37672,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-03T23:17:05.000+09:00",
-          "vodEnd": "2026-12-11T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-11T15:15:14.000+09:00",
+          "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
         },
         {

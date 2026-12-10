@@ -1,0 +1,32 @@
+{
+  "id": 565573,
+  "title": "くりいむレモン 亜美の日記[R15+]",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/7e14b6e8-20b2-42ab-8e4e-e8ebc7c0d2dd.jpg",
+  "description": "18歳の誕生日、野々村亜美（亜紗美）は離れて暮らす父と兄に会うため、家を飛び出した。しかし、家を探している途中に暴漢に襲われてしまう！ 危機一髪で颯爽と現れた田崎広志（今田尚志）に助けられ、彼の家で介抱を受ける。初対面のはずなのに不思議と親近感が沸き、お互いに意識するふたり。自然と唇と唇が重なって…。",
+  "channelId": 122,
+  "duration": 3915.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） 2005 くりいむレモン製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429628/as_429628.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429628/as_429628.m3u8",
+  "_playableUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429628/as_429628.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

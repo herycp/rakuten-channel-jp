@@ -1,0 +1,32 @@
+{
+  "id": 592207,
+  "title": "#4 大分編",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/a6483e55-282f-43a7-9be1-30da2259b231.jpg",
+  "description": "今回の旅人は、田名部生来。数多くの温泉がある大分県で向かうのは、入った瞬間泡がまとわり付く湯や、見た目が○○にそっくり？な湯。更には地獄の中にある湯などバリエーション豊かな湯を紹介！",
+  "channelId": 132,
+  "duration": 1320.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 5626,
+  "seriesTitle": "ぶらり探訪 珍湯たび",
+  "seasonId": 5386,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140219/as_140219.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140219/as_140219.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140219/as_140219.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

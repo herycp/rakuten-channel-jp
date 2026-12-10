@@ -1,0 +1,32 @@
+{
+  "id": 591164,
+  "title": "#8 ニュートンの終末予測",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/2cf92685-e2a5-483d-8a98-68949a330e3e.jpg",
+  "description": "天才的科学者ニュートンが、極秘裏の研究を通して聖書の中から見つけ出したという、2060年に起こる「ハルマゲドン」の予言とその驚くべき内容に迫る。",
+  "channelId": 131,
+  "duration": 2721.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 6536,
+  "seriesTitle": "ノストラダムス・エフェクト 〜予言と黙示録〜",
+  "seasonId": 6555,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_86079/as_86079.m3u8",
+  "vodStart": "2022-06-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_86079/as_86079.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_86079/as_86079.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

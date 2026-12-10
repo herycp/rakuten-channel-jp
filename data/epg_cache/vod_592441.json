@@ -1,0 +1,32 @@
+{
+  "id": 592441,
+  "title": "全日本プロレス 2003チャンピオンカーニバル②",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/d45a50b3-cc91-4392-8988-fa68551e6d21.jpg",
+  "description": "2003年3月28日北海道立総合体育センターで行われたチャンピオンカーニバルの模様をお届け！（出場者：武藤敬司、カズ・ハヤシ、小島聡、ジミー・ヤン、嵐、ケンドー・カシン、荒谷信孝、奥村茂雄、本間朋晃、天龍源一郎）",
+  "channelId": 132,
+  "duration": 5700.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 7020,
+  "seriesTitle": "GAORAプロレスミュージアム",
+  "seasonId": 7134,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140455/as_140455.m3u8",
+  "vodStart": "2022-09-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140455/as_140455.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140455/as_140455.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

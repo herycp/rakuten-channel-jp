@@ -1,0 +1,32 @@
+{
+  "id": 485589,
+  "title": "闇金ドッグス5[R15+]",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_429602/images/as_429602_resized_yamikin_dogs_05.jpg",
+  "description": "女性債務者から、絶大の信頼を得ているラストファイナンスの須藤司（青木玄徳）は、かつて、街金から金を騙し取る為に、結婚離婚を繰り返し、戸籍上の名字を忘れてしまっている。そんなある日、銀行系のローン会社から、電話が入り、「あなたの奥様が借金んをして、飛んだ。夫である貴方には支払いの義務がある」と。困り果てている司には、にべもなく、社長の安藤忠臣（山田裕貴）から、新規の客をあてがわれる。その客は、大手電機メーカーの下請け会社でエアコンの設置業者の契約社員として働く、沼岸光夫（菅原大吉）。ブラック企業では人扱いをされず、冷遇のなか必死にしがみついている。それは、ひとえに認知症を患っている母の為。だが、薄給で生活費もままならず、致し方なくラストファイナンスを利用している。沼岸の状況は悪くなるばかりで、理不尽な理由で急に解雇されてしまう。困った沼岸は、生活保護の申請をするも断られ、無職になったので、司から追加融資も受けられずにいた。そんな沼岸の前に、ＮＰＯ法人で貧困ビジネスを営む五条礼（荒木宏文）が現れ、申請が通った生活保護費を不正に搾取されてしまう。母の病も進行が速くなり、生活は究極に困窮する。藁をもすがる思いで、沼岸はラストファイナンスを再び訪れた。　",
+  "channelId": 60,
+  "duration": 4816.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（C） 2016「闇金ドッグス4＆5」製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_429602/as_429602.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_429602/as_429602.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_429602/as_429602.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
