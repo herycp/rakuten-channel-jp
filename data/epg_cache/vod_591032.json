@@ -1,0 +1,32 @@
+{
+  "id": 591032,
+  "title": "#7 1978年式シボレー・エルカミーノ",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/58258b9b-a3bb-4913-858b-03d22c80ea7a.jpg",
+  "description": "ダニーは、70年代のシボレー・エルカミーノを、改造したシボレー・コルベットのようにリモデルするという難題に挑む。",
+  "channelId": 131,
+  "duration": 1287.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2021 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 3356,
+  "seriesTitle": "アメ車カスタム専門 カウンティング・カーズ",
+  "seasonId": 3273,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_26042/as_26042.m3u8",
+  "vodStart": "2022-01-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_26042/as_26042.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_26042/as_26042.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

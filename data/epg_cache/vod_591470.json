@@ -1,0 +1,32 @@
+{
+  "id": 591470,
+  "title": "#6 最高のラムチョップを！",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/c6b6bd16-6a02-45cb-911f-0abae9fe9bfd.jpg",
+  "description": "今回の食材は、アメリカではなじみの薄い子羊。参加者はコピスという耳慣れない道具を使い、ほぼ経験のない子羊の解体に体当たりで挑む。",
+  "channelId": 131,
+  "duration": 2538.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10493,
+  "seriesTitle": "ザ・ブッチャー 〜至高の肉カット決定戦〜",
+  "seasonId": 11181,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214066/as_214066.m3u8",
+  "vodStart": "2023-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214066/as_214066.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214066/as_214066.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

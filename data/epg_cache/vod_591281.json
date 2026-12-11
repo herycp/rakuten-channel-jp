@@ -1,0 +1,32 @@
+{
+  "id": 591281,
+  "title": "#35 大敵クズリの恐怖",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/2b328b41-a1b1-47a0-ae95-5ef40bd812cb.jpg",
+  "description": "アラスカでは、マーティが大敵クズリと対決。モンタナ州では、家の前をうろつく野生動物から家族を守るため、リッチが立ち上がる。",
+  "channelId": 131,
+  "duration": 2547.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 6395,
+  "seriesTitle": "ザ・山男",
+  "seasonId": 8230,
+  "seasonTitle": "S3",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_117266/as_117266.m3u8",
+  "vodStart": "2022-11-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_117266/as_117266.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_117266/as_117266.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

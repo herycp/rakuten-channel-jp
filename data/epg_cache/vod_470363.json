@@ -1,0 +1,32 @@
+{
+  "id": 470363,
+  "title": "#51 「アベコベ親子の話」「となりの人はダーレ？！の話」",
+  "thumbnailUrl": "https://d2ekyqw28j59oe.cloudfront.net/ANIM1-ANIM2-ANIM3/as_411123_resized_hakushondaimaou_51.jpg",
+  "description": "＃51-1　「アベコベ親子の話」子供を大人に。大人を子供に。季節を秋から夏に、小さい魔王と大きい魔王に分身。こんな高度な魔法を同時にこなす魔王。子供に戻ったパパとママは、山に昆虫採集に。大人になったカンちゃんとアクビは、会社の社長のお供で接待ゴルフに出かけることに・・・。＃51-2　「となりの人はダ-レ？！の話」隣に現れた謎の洋館。カンちゃん一家は、となりはどんな人が住んでいるんだろうと話題で持ちきり。結局、魔王とカンちゃんが代表して挨拶にいくことに。しかしそれはテレビ番組「幽霊アワ-」のドッキリ仕掛けだった・・・。",
+  "channelId": 58,
+  "duration": 1510.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(Ｃ)タツノコプロ",
+  "seriesId": 12310,
+  "seriesTitle": "ハクション大魔王",
+  "seasonId": 13144,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252516/as_252516.m3u8",
+  "vodStart": "2025-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252516/as_252516.m3u8",
+  "_playableUrl": "https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM4-rakutenJP-all-avod/as_252516/as_252516.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

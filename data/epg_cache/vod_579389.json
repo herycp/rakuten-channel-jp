@@ -1,0 +1,32 @@
+{
+  "id": 579389,
+  "title": "第20話 新しき手はベールに包まれて",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_449294/images/as_449294_resized_kamino_shizuku_20_1788171217471.jpg",
+  "description": "美島壮一郎とアンヌ・ギルマールの結婚披露宴パーティーに参加した雫とみやび。新郎新婦が料理に合わせて選んだワインには思わぬ仕掛けが。6本のワインを通して、雫は“十二使徒”に秘められたもう一つの意味を悟る。時を同じくして、一青も“神の雫”とは何かを掴みかけていた。そんな中、神咲邸で“第七の使徒”の記述が紐解かれる。『サグラダ・ファミリア』という言葉から、雫は豊多香が「人の力」を表現しようとしているのではないかと考える。そこでみやびは、フランスを中心とする昔からの恵まれた大地で造られたワインではなく、人が持ち込みその努力が実らせた『新世界のワイン』に着目するのはどうかと提案。様々な地域のワインを試す中で、雫はオーストラリアに狙いを定める。一方で一青は、ローランを連れてアメリカのナパ・ヴァレーを訪れていた。",
+  "channelId": 52,
+  "duration": 1422.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)亜樹直・オキモト・シュウ・講談社／TVアニメ「神の雫」製作委員会",
+  "seriesId": 27191,
+  "seriesTitle": "神の雫",
+  "seasonId": 29555,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_449294/as_449294.m3u8",
+  "vodStart": "2026-12-12T01:00:10.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_449294/as_449294.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_449294/as_449294.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

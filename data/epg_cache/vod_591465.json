@@ -1,0 +1,32 @@
+{
+  "id": 591465,
+  "title": "#1 モンスター・ミート！？",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/f34f7b9c-abf7-452c-97fb-5dbb0d32c797.jpg",
+  "description": "食肉加工のプロ4人が「究極」の称号と賞金を懸け3つのチャレンジに挑む。豚、牛、そしてサプライズ食材を前に華麗な技を披露できるのは誰だ？",
+  "channelId": 131,
+  "duration": 2548.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10493,
+  "seriesTitle": "ザ・ブッチャー 〜至高の肉カット決定戦〜",
+  "seasonId": 11181,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214061/as_214061.m3u8",
+  "vodStart": "2023-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214061/as_214061.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214061/as_214061.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

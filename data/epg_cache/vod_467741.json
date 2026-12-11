@@ -1,0 +1,32 @@
+{
+  "id": 467741,
+  "title": "手塚治虫物語　ぼくは孫悟空",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/8306578fb8a5fd83/as_408250_resized_Bokuha_Songokuu.jpg",
+  "description": "時は昭和17年。関西の実家に、「ガチャボイ」とあだ名される、虫が大好きな少年がいた。その少年・手塚治は、親に連れていってもらった中国の漫画映画『西遊記・鉄扇公主の巻』の面白さに胸をときめかす。漫画に、そして漫画映画に憧れる彼の胸中には、自分だけのイメージを託したオリジナルの孫悟空が誕生した。治は空想の中で、彼が創り出した悟空との友情を深めて行く。",
+  "channelId": 73,
+  "duration": 4191.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_408250/as_408250.m3u8",
+  "vodStart": "2025-03-01T00:00:00.000+09:00",
+  "vodEnd": "2027-02-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_408250/as_408250.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_408250/as_408250.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

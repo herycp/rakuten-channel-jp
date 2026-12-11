@@ -1,0 +1,32 @@
+{
+  "id": 591468,
+  "title": "#4 フォアグラ！？",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/b1cc4941-caff-430b-b51a-44ae4473b90c.jpg",
+  "description": "挑戦者たちはターキーの中に4種類の鳥を詰める「鳥肉版マトリョーシカ」に挑むも部位の取り扱いに大苦戦！他、アカマンボウの解体対決を行う。",
+  "channelId": 131,
+  "duration": 2519.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10493,
+  "seriesTitle": "ザ・ブッチャー 〜至高の肉カット決定戦〜",
+  "seasonId": 11181,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214064/as_214064.m3u8",
+  "vodStart": "2023-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214064/as_214064.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_214064/as_214064.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

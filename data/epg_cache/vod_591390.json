@@ -1,0 +1,32 @@
+{
+  "id": 591390,
+  "title": "#1 ストーンヘンジ",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/125c562b-6fbf-456c-b776-9318f94277a0.jpg",
+  "description": "イギリス南部に鎮座するストーンヘンジは、神殿のみならず天文台として使われていたという説がある。果たして宇宙との関わりはあるのか？",
+  "channelId": 131,
+  "duration": 2663.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 9849,
+  "seriesTitle": "ザ・ユニバース 〜宇宙の歴史〜 古代の謎を解明せよ！",
+  "seasonId": 10239,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168893/as_168893.m3u8",
+  "vodStart": "2023-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168893/as_168893.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168893/as_168893.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

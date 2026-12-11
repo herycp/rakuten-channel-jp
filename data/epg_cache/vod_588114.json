@@ -1,0 +1,32 @@
+{
+  "id": 588114,
+  "title": "vol.11",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/85a70a44-2705-4f3c-b7cf-bd84e2677d99.jpg",
+  "description": "Ninja Gorilla is in his bright green tutu! He’s got his leg warmers on and he’s ready to go. Are you ready to dance along with Ninja?：Palau Jellyfish / Pueple Crow Butterfly Ballet / Sharky Wiggle / Flamingo Flapping / Bonapartes Gull Ballet Feet / Waddell Seal Back Scratch",
+  "channelId": 128,
+  "duration": 411.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11049,
+  "seriesTitle": "Let's Dance",
+  "seasonId": 11777,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237088/as_237088.m3u8",
+  "vodStart": "2026-12-12T02:10:06.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237088/as_237088.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237088/as_237088.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

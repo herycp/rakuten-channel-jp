@@ -1,0 +1,32 @@
+{
+  "id": 591008,
+  "title": "#5 59年式サンダーバード",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/9fe44b80-c840-4eff-a0ca-513ceba44dcf.jpg",
+  "description": "ダニーの元に映画『エルヴァイラ』のスター、カサンドラ・ピーターソンが訪れ、映画にも登場した愛車サンダーバードの修理を依頼する。",
+  "channelId": 131,
+  "duration": 1297.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C) 2021 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 3356,
+  "seriesTitle": "アメ車カスタム専門 カウンティング・カーズ",
+  "seasonId": 3273,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17710/as_17710.m3u8",
+  "vodStart": "2021-11-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17710/as_17710.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17710/as_17710.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

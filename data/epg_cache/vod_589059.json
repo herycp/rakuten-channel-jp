@@ -1,0 +1,32 @@
+{
+  "id": 589059,
+  "title": "マレーシア編 ＃６",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/5b2030c0-5a05-4ccc-bccd-bedc1763d931.jpg",
+  "description": "本格的フリーダイビングを取り込んだ旅番組。 ダイバーならずとも憧れる青く透明感溢れる海そのものが持つ絵力＝SWEET BLUEのキャンバスに、女性ならではのしなやかなシルエットを織り込む映像美で迫る。",
+  "channelId": 129,
+  "duration": 1484.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "(ｃ)スカイA",
+  "seriesId": 9374,
+  "seriesTitle": "SWEET BLUE",
+  "seasonId": 9643,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_154976/as_154976.m3u8",
+  "vodStart": "2023-03-01T00:00:00.000+09:00",
+  "vodEnd": "2027-11-30T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_154976/as_154976.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c64/hls/as_154976/as_154976.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
