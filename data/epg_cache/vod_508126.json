@@ -1,0 +1,32 @@
+{
+  "id": 508126,
+  "title": "ダークレイン【吹替版】",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_437504/images/as_437504_resized_dark_rain_JPN.jpg",
+  "description": "その夜、世界中が、未曽有の激しい豪雨に見舞われた。嵐に怯える人間たち。だが、その雨に紛れてやってきた“何か”こそが、真の恐怖だったのだ…。時を同じく、人里離れたバス・ステーションに居合わせた8人の男女が、奇妙な現象に巻き込まれる。1人の女性ローザがウィルスに感染したような症状を見せ、狂っていく。ラジオによると、雨による原因不明の伝染病で外でも混乱が起きているらしい。はたしてこれは単なる伝染病なのか—？世界は終わってしまうのか—？",
+  "channelId": 60,
+  "duration": 5407.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2015 FIDECINE, Red Elephant Films, Yellow Films, Zenski Cine. All Right Reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_437504/as_437504.m3u8",
+  "vodStart": "2026-12-11T16:05:44.000+09:00",
+  "vodEnd": "2026-12-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_437504/as_437504.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_437504/as_437504.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
