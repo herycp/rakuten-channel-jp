@@ -1,0 +1,32 @@
+{
+  "id": 471749,
+  "title": "第1話",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/500fcafe8dfb28cd/as_412091_resized_NGkishiramune_40EX_01.jpg",
+  "description": "ドキドキスペースの大冒険から三年後、人間界に戻ったラムネは中学生になっていた。その頃、ハラハラワールドのアララ城は正体不明のメカ群に襲われ、城の者たちは氷漬けにされてしまう。かろうじて脱出したミルク、ココア、レスカの三姉妹はラムネ（勇者ラムネス）に助けを求めて人間界へとやってきた。しかし、人間界にすっかり馴染んでしまったラムネはミルクのことを忘れていた。そこへ、突然、現れた謎の鉄仮面。はたして、ラムネはアララ城を救えるのか？",
+  "channelId": 52,
+  "duration": 1746.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)ASHI PRODUCTIONS 1991",
+  "seriesId": 23274,
+  "seriesTitle": "NG騎士ラムネ&40EX ビクビクトライアングル愛の嵐大作戦",
+  "seasonId": 24774,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412091/as_412091.m3u8",
+  "vodStart": "2026-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-03-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412091/as_412091.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412091/as_412091.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

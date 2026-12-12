@@ -1,0 +1,32 @@
+{
+  "id": 591338,
+  "title": "#91 先史時代の宇宙人",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/16f08f21-873a-4557-9b88-d6e2b7c4dbc3.jpg",
+  "description": "ミシガン湖で見つかった絶滅動物の彫刻から、先史時代に文明が存在していた証拠を追い、文明滅亡の理由に迫る。",
+  "channelId": 131,
+  "duration": 2535.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 2594,
+  "seriesTitle": "古代の宇宙人",
+  "seasonId": 9742,
+  "seasonTitle": "S8",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_146138/as_146138.m3u8",
+  "vodStart": "2023-02-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_146138/as_146138.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_146138/as_146138.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 591387,
+  "title": "#6 ナチスの極秘Uボート",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/83a823e9-7986-4f5b-a961-be36d9442448.jpg",
+  "description": "1981年、財宝を積んだナチスドイツのUボートを、トレジャーハンターがカリブ海で発見したと主張。彼の遺したメモを頼りに海底を捜索する。",
+  "channelId": 131,
+  "duration": 4993.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 8166,
+  "seriesTitle": "グレイテスト ミステリー with L. Fishburne",
+  "seasonId": 10238,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168890/as_168890.m3u8",
+  "vodStart": "2023-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168890/as_168890.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168890/as_168890.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 591136,
+  "title": "#10 元祖パチパチキャンディー",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/d8b1baaa-3120-4d41-b910-29698c5339ac.jpg",
+  "description": "口の中でパチパチはじける粒状のキャンディー「スペースダスト」。1970年代後半に登場して数々の伝説を残したお菓子を実食する。",
+  "channelId": 131,
+  "duration": 1250.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 6393,
+  "seriesTitle": "ザ・歴史食堂",
+  "seasonId": 6161,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_79487/as_79487.m3u8",
+  "vodStart": "2022-05-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_79487/as_79487.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_79487/as_79487.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 578743,
+  "title": "第8話 六十門の防衛戦",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_449292/images/resized_fujimina_bokuno_nichijou_S4_KV_1787297857898.jpg",
+  "description": "四象衆（ししょうしゅう）の脅威が迫る中、六十門には各門派から支援が集まっていた。卓異（ジュオ・イー）の報告により、四象衆が女_秘境の鍵を手に入れた可能性が浮上し、警戒は一層強まる。そして雄武（オウム）は戦闘土偶を利用し、六十門への攻撃を企てる。",
+  "channelId": 52,
+  "duration": 1094.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "改編自閲文集団旗下起点読書作家枯玄同名小説「仙王的日常生活」(C)bilibili",
+  "seriesId": 25911,
+  "seriesTitle": "不死身な僕の日常",
+  "seasonId": 30130,
+  "seasonTitle": "シーズン4",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_449292/as_449292.m3u8",
+  "vodStart": "2026-12-12T18:25:11.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_449292/as_449292.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_449292/as_449292.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

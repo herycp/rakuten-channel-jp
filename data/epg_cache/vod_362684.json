@@ -1,0 +1,32 @@
+{
+  "id": 362684,
+  "title": "第42話 オペと映画の奇跡",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270361_resized_BJ_41.jpg",
+  "description": "映画祭の授賞式で、人の命を救う映画を作ると発表した映画監督のテンマはブラック・ジャックに映画出演を依頼する。テンマは演技ではなく、手術をしてほしいと説明。その様子を記録したいという。この後、テンマは映写機を取り出し、膠原病を患う少年の映像を流し始める。テンマは4年前に膠原病の少女を救ったブラック・ジャックにこの少年の手術を依頼。ブラック・ジャックは手術に時間をかけなければ助かる可能性はあると判断し、手術と撮影の準備が進められるが…。",
+  "channelId": 73,
+  "duration": 1454.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション・読売テレビ",
+  "seriesId": 15576,
+  "seriesTitle": "ブラック・ジャック",
+  "seasonId": 16668,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270361/as_270361.m3u8",
+  "vodStart": "2026-12-12T15:35:27.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270361/as_270361.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270361/as_270361.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

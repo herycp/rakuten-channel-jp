@@ -1,0 +1,32 @@
+{
+  "id": 591501,
+  "title": "#1 前編",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/c0414fb3-851a-4ab3-8d74-d5aad3c6b05c.jpg",
+  "description": "1941年から1943年にスポットを当て、ジョンソンやケネディらの決死の危険任務の様子や、アイゼンハワーがノルマンディー上陸作戦を指揮するまでに迫る。",
+  "channelId": 131,
+  "duration": 5054.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10888,
+  "seriesTitle": "歴代大統領が見た第二次世界大戦",
+  "seasonId": 11601,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_231756/as_231756.m3u8",
+  "vodStart": "2023-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_231756/as_231756.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_231756/as_231756.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

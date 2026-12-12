@@ -1,0 +1,32 @@
+{
+  "id": 535939,
+  "title": "第一局  其の三",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_440935/images/as_440935_kv_black.jpg",
+  "description": "【ユニバーサル杯 第52期 女流名人戦】主催：報知新聞社／特別協賛：株式会社ユニバーサルエンターテインメント／第1局 1月18日(日)\t出雲文化伝承館／第2局 1月30日(金)\t関西将棋会館／第3局\t2月8日(日) 関根名人記念館／第4局 2月20日(金) 将棋会館／第5局 3月9日(月) 関西将棋会館",
+  "channelId": 36,
+  "duration": 7571.0,
+  "genreId": 11,
+  "genreName": "趣味／教育",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 27065,
+  "seriesTitle": "ユニバーサル杯 第52期 女流名人戦",
+  "seasonId": 29123,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_440935/as_440935.m3u8",
+  "vodStart": "2026-01-18T00:00:00.000+09:00",
+  "vodEnd": "2027-01-17T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_440935/as_440935.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_440935/as_440935.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 592508,
+  "title": "全日本プロレス 2003サマーアクションシリーズ②",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/8ea9e4b0-6c3b-4488-afa1-27a3b33c55a0.jpg",
+  "description": "2003年7月19日に日本武道館で行われた世界ジュニアヘビー級選手権試合や、メインイベント「川田利明＆小島聡vs小川直也＆藤井克久」などをお届け！（出場者：グレート・ムタ、ギガンテス、カズ・ハヤシ、土方隆司、ケンドー・カシン、嵐）",
+  "channelId": 132,
+  "duration": 6300.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 7020,
+  "seriesTitle": "GAORAプロレスミュージアム",
+  "seasonId": 7134,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140522/as_140522.m3u8",
+  "vodStart": "2023-01-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140522/as_140522.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140522/as_140522.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

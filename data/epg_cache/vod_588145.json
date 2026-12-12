@@ -1,0 +1,32 @@
+{
+  "id": 588145,
+  "title": "Different Diets",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/693efb73-4301-4c9d-b65c-5018830134ad.jpg",
+  "description": "It’s lunch time, and who would believe that finding yummy food could be so difficult?",
+  "channelId": 128,
+  "duration": 563.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11051,
+  "seriesTitle": "Panda's Cave of Dreams",
+  "seasonId": 11779,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237119/as_237119.m3u8",
+  "vodStart": "2026-12-12T23:51:14.000+09:00",
+  "vodEnd": "2026-12-20T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237119/as_237119.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237119/as_237119.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

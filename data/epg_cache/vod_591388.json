@@ -1,0 +1,32 @@
+{
+  "id": 591388,
+  "title": "#7 ブルース･リーの死の真相",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/530eee93-2dbc-4c90-9fdc-aaf95ba69624.jpg",
+  "description": "ブルース･リーの弟ロバート･リーは、兄の死因に疑問を持っている。彼は香港警察の元刑事の協力を得て、兄の死の真相に迫る。",
+  "channelId": 131,
+  "duration": 5092.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 8166,
+  "seriesTitle": "グレイテスト ミステリー with L. Fishburne",
+  "seasonId": 10238,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168891/as_168891.m3u8",
+  "vodStart": "2023-04-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168891/as_168891.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_168891/as_168891.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

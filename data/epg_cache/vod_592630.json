@@ -1,0 +1,32 @@
+{
+  "id": 592630,
+  "title": "#1",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/eaf1a170-c26c-4c42-81d1-7ed911fc8f38.jpg",
+  "description": "スピード・テクニック・華やかさと独自のスタイルで人気プロレス団体となった「DRAGONGATE」。団体を支え続けてきたレスラーたちと、彼らを脅かす若手たち。それぞれが胸に秘める葛藤と苦悩とは!?",
+  "channelId": 132,
+  "duration": 2760.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 10412,
+  "seriesTitle": "THIS IS DRAGONGATE 〜夢の扉 その先へ〜",
+  "seasonId": 11065,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_200381/as_200381.m3u8",
+  "vodStart": "2023-06-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_200381/as_200381.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_200381/as_200381.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

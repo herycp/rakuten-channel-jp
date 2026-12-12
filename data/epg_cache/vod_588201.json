@@ -1,0 +1,32 @@
+{
+  "id": 588201,
+  "title": "vol.2",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e6cb6158-683a-4b97-9929-5071963d41b7.jpg",
+  "description": "Playing In The Sand / Water to Swim and Water to Drink / It Is Not To Eat / The Plants Should Be Treated Well /  Making Friends",
+  "channelId": 128,
+  "duration": 673.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11359,
+  "seriesTitle": "Lubinho",
+  "seasonId": 12114,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240525/as_240525.m3u8",
+  "vodStart": "2026-12-13T01:22:19.000+09:00",
+  "vodEnd": "2026-12-20T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240525/as_240525.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240525/as_240525.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
