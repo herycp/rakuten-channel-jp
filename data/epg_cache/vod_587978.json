@@ -1,0 +1,32 @@
+{
+  "id": 587978,
+  "title": "Royal Roommate",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/c1b94154-6f59-47f9-b607-c678dfb9978d.jpg",
+  "description": "Due to King’s weird sleep habits, Queen kicks him out of the castle. Surrounded by dark shadows and unusual sounds, King quickly seeks refuge at Bello’s house, but they are a long way from a good night’s sleep.After a series of strange bedtime rituals, Bello’s finally understands the problem and helps King conquer his fear of the night.",
+  "channelId": 128,
+  "duration": 697.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11046,
+  "seriesTitle": "Jelly Jamm",
+  "seasonId": 11773,
+  "seasonTitle": "S1",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236952/as_236952.m3u8",
+  "vodStart": "2026-12-12T13:43:13.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236952/as_236952.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236952/as_236952.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

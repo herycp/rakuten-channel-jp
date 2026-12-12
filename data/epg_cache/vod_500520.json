@@ -1,0 +1,32 @@
+{
+  "id": 500520,
+  "title": "野良猫ロック セックス・ハンター",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c17/hls-drm/as_436703/images/as_436703_resized_354_noranekorock3.jpg",
+  "description": "米軍基地の町を舞台に、不良少女や非行少年、混血児たちが抗争を繰り広げる『野良猫ロック』シリーズ第3弾。",
+  "channelId": 62,
+  "duration": 5110.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "(c)1970 日活株式会社",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436703/as_436703.m3u8",
+  "vodStart": "2026-12-12T03:22:43.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436703/as_436703.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436703/as_436703.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 362734,
+  "title": "第12話 未来編 その一",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270411_resized_hinotori_12.jpg",
+  "description": "地下都市ヤマトから脱出したマサトとタマミは、地上の猿田博士のもとにたどりつく。しかし、地下都市間の全面戦争により、マサトら以外の人類が滅亡してしまう。",
+  "channelId": 73,
+  "duration": 1536.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)TEZUKA PRODUCTIONS・NHK・NEP",
+  "seriesId": 15578,
+  "seriesTitle": "火の鳥",
+  "seasonId": 16670,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270411/as_270411.m3u8",
+  "vodStart": "2026-12-12T06:30:29.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270411/as_270411.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270411/as_270411.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

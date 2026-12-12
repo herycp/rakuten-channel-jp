@@ -1,0 +1,32 @@
+{
+  "id": 588232,
+  "title": "Roll it",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/1519e7d6-7338-4a7c-b3d6-ccad0a9f81c0.jpg",
+  "description": "No need to be scared of the dark, as Kooki show us how to make a fox jar lantern and then creates a giant dice. Will she roll a six?",
+  "channelId": 128,
+  "duration": 660.0,
+  "genreId": 13,
+  "genreName": "キッズ",
+  "rating": "G",
+  "copyright": "",
+  "seriesId": 11361,
+  "seriesTitle": "Kooki's Crafty Show",
+  "seasonId": 12116,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240556/as_240556.m3u8",
+  "vodStart": "2026-12-12T10:51:13.000+09:00",
+  "vodEnd": "2026-12-19T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240556/as_240556.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240556/as_240556.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
