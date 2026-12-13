@@ -1,0 +1,32 @@
+{
+  "id": 591478,
+  "title": "#2 ビジョンを描く",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/95207fe9-5c0f-46bf-b4b0-91ba259e0b72.jpg",
+  "description": "歴代大統領は国の現状だけでなく、未来を見据えていた。指導力や演説を通じて確固たるビジョンを示すことで、国民を鼓舞し、導き、団結させた。彼らの掲げたビジョンはアメリカにどのような影響を与えたのか。宇宙開発、南北戦争、自然保護、大恐慌など過去の事例から読み解いていく。",
+  "channelId": 131,
+  "duration": 2549.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10729,
+  "seriesTitle": "ビル・クリントンが語るアメリカ大統領史",
+  "seasonId": 11442,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_222641/as_222641.m3u8",
+  "vodStart": "2023-08-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_222641/as_222641.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_222641/as_222641.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

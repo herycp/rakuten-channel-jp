@@ -1,0 +1,32 @@
+{
+  "id": 591242,
+  "title": "#2 司令官の苦悩",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/b98e8628-5977-41a8-ac20-9bff9b13a847.jpg",
+  "description": "イギリス相手に苦戦するワシントンは、クリスマスの夜に大胆な作戦を決行。同盟によりフランス軍も参戦し、事態は更なる展開を迎える。",
+  "channelId": 131,
+  "duration": 5085.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 7600,
+  "seriesTitle": "ワシントン アメリカ初代大統領",
+  "seasonId": 7716,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_108603/as_108603.m3u8",
+  "vodStart": "2022-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_108603/as_108603.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_108603/as_108603.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

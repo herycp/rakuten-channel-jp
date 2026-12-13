@@ -1,0 +1,32 @@
+{
+  "id": 591906,
+  "title": "#6 知られざる地下遺跡",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/14b600e0-7acd-464d-a5d6-7fba1cc22376.jpg",
+  "description": "イエス・キリストの墓、イスラエルの巨大地下トンネル、そしてマルタ島の地下神殿。地中に隠されていた聖なる遺跡の謎に迫る。",
+  "channelId": 131,
+  "duration": 2475.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2026 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 26430,
+  "seriesTitle": "聖なる遺産 〜神秘の創造",
+  "seasonId": 28415,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_439737/as_439737.m3u8",
+  "vodStart": "2026-01-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_439737/as_439737.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_439737/as_439737.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
