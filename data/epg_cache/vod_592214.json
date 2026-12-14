@@ -1,0 +1,32 @@
+{
+  "id": 592214,
+  "title": "#11 長野編（栄村秋山郷）",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/d3e81761-d704-4b71-95d5-e0a93b8dba3b.jpg",
+  "description": "今回の旅人は、さとう珠緒。長野県の最北部にある栄村の珍湯を巡る。今回はその栄村の観光協会のおすすめの珍湯。朝に一番風呂でしか体験できない珍湯や、川を掘る珍湯など、さとう珠緒がプンプンしながら巡ります。",
+  "channelId": 132,
+  "duration": 1320.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 5626,
+  "seriesTitle": "ぶらり探訪 珍湯たび",
+  "seasonId": 5386,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140226/as_140226.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140226/as_140226.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140226/as_140226.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

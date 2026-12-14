@@ -1,0 +1,32 @@
+{
+  "id": 590990,
+  "title": "#6 支配者は誰か",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/cd394cc0-86f4-4af7-afe0-ee86b1be754f.jpg",
+  "description": "無意識に何者かによって操作される日常とは？チームはインターネットや洗脳を調査し、世界を支配しうる強大な力の正体に迫る！",
+  "channelId": 131,
+  "duration": 2505.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C) 2021 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 3353,
+  "seriesTitle": "真相！世界の都市伝説を暴け",
+  "seasonId": 3270,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17692/as_17692.m3u8",
+  "vodStart": "2021-11-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17692/as_17692.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17692/as_17692.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

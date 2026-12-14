@@ -1,0 +1,32 @@
+{
+  "id": 591408,
+  "title": "#11 スコットランドの剣「クレイモア」",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/92e27cac-0213-41ca-8aaf-2d2a9819fe54.jpg",
+  "description": "シリーズ史上もっとも厳しい、炎と素手だけという究極のチャレンジに悩む挑戦者。勝者はスコットランドの伝説の両刃剣の鍛造に挑む。",
+  "channelId": 131,
+  "duration": 2518.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 8749,
+  "seriesTitle": "刀剣の鉄人",
+  "seasonId": 10868,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_194944/as_194944.m3u8",
+  "vodStart": "2023-05-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_194944/as_194944.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_194944/as_194944.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

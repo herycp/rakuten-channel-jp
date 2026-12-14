@@ -1,0 +1,32 @@
+{
+  "id": 590989,
+  "title": "#5 伝説",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/9c29329b-b3fa-44b7-9d1d-0ef6c9300261.jpg",
+  "description": "都市伝説は、小さな出来事が発端となり生まれたものが多い。それぞれの伝説の元となった意外な真実を解き明かすべく調査に挑む！",
+  "channelId": 131,
+  "duration": 2502.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C) 2021 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 3353,
+  "seriesTitle": "真相！世界の都市伝説を暴け",
+  "seasonId": 3270,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17691/as_17691.m3u8",
+  "vodStart": "2021-11-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17691/as_17691.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_17691/as_17691.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

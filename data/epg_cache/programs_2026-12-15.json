@@ -11802,8 +11802,8 @@
           "seasonId": 30381,
           "seasonTitle": "役者放談",
           "vodStatus": 1,
-          "vodStart": "2026-12-07T17:00:11.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStart": "2026-12-14T23:30:18.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -11824,8 +11824,8 @@
           "seasonId": 30381,
           "seasonTitle": "役者放談",
           "vodStatus": 1,
-          "vodStart": "2026-12-07T17:30:11.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStart": "2026-12-15T00:00:19.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -11845,7 +11845,7 @@
           "seriesTitle": "神の雫",
           "seasonId": 29555,
           "seasonTitle": "神の雫",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T00:30:19.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -13167,7 +13167,7 @@
           "seriesTitle": "地底人",
           "seasonId": 23078,
           "seasonTitle": "地底人",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T00:30:18.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -13189,7 +13189,7 @@
           "seriesTitle": "地底人",
           "seasonId": 23078,
           "seasonTitle": "地底人",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T01:10:18.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -18843,7 +18843,7 @@
           "seriesTitle": "ZooMoo Specials",
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T00:34:58.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -18909,7 +18909,7 @@
           "seriesTitle": "ZooMoo Specials",
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T01:33:19.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -19107,9 +19107,9 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 1,
-          "vodStart": "2026-12-07T19:59:06.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-15T03:52:26.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19569,9 +19569,9 @@
           "seriesTitle": "Panda's Cave of Dreams",
           "seasonId": 11779,
           "seasonTitle": "Panda's Cave of Dreams",
-          "vodStatus": 1,
-          "vodStart": "2026-12-08T01:33:59.000+09:00",
-          "vodEnd": "2026-12-15T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-15T09:26:22.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20185,7 +20185,7 @@
           "seriesTitle": "ZooMoo Specials",
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T01:33:19.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -21792,7 +21792,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T23:38:16.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -21814,7 +21814,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T01:30:38.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -21858,9 +21858,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-07T16:39:08.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-15T05:06:58.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22034,9 +22034,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-08T02:15:53.000+09:00",
-          "vodEnd": "2026-12-15T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-15T19:56:35.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22057,8 +22057,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-07T18:36:15.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStart": "2026-12-09T00:48:45.000+09:00",
+          "vodEnd": "2026-12-16T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -34865,7 +34865,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T01:01:40.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -35305,7 +35305,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T20:30:22.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -36814,7 +36814,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T23:19:29.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -37166,9 +37166,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-08T03:00:13.000+09:00",
-          "vodEnd": "2026-12-15T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-15T23:54:21.000+09:00",
+          "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
         }
       ]

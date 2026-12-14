@@ -1,0 +1,32 @@
+{
+  "id": 565575,
+  "title": "楽園 流されて[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/2fb96506-a655-4f11-ac3c-d12da1fd3580.jpg",
+  "description": "九州地方のとある小さな漁港。参議員候補・多々野恵利香の一行を乗せた選挙カーがゆっくりと進んでいく。恵利香は元県知事の娘にして知名度抜群の美人局アナ。当選確実の彼女に誰もが従うしかなかった。恵利香は、父親の同級生である青梅忠とその息子・洋平たちの船に乗って、島を巡り、遊説することになる。しかし恵利香の傲慢さに腹を立てた初老の男がいきなりホースの水を放ち、一行を水浸しにする。激怒した恵利香はどうしても本土に戻ると主張。スタッフはスケジュールをこなすため仕方なく再び船で先に出かけてしまう。洋平とともに取り残された恵利香は、待たされていることへのイライラが募り、勝手に港に繋いであるボートに乗り込んでしまい…。",
+  "channelId": 122,
+  "duration": 6405.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） 2005「楽園」製作委員会",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429630/as_429630.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-06-30T23:59:59.000+09:00",
+  "_vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429630/as_429630.m3u8",
+  "_playableUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429630/as_429630.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -12615,7 +12615,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T17:00:13.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -12637,7 +12637,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T17:30:13.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -12703,7 +12703,7 @@
           "seriesTitle": "多聞くん今どっち！？",
           "seasonId": 28960,
           "seasonTitle": "多聞くん今どっち！？",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T19:00:15.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -12902,8 +12902,8 @@
           "seasonId": 30381,
           "seasonTitle": "役者放談",
           "vodStatus": 1,
-          "vodStart": "2026-12-07T17:00:11.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStart": "2026-12-14T23:30:18.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         }
       ]
@@ -20097,7 +20097,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T20:36:29.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -20119,7 +20119,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T20:48:05.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -20207,7 +20207,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T21:58:07.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -20339,7 +20339,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T23:31:16.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -20361,7 +20361,7 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T23:43:08.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -21595,8 +21595,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-07T19:53:55.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStart": "2026-12-14T08:00:28.000+09:00",
+          "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21726,7 +21726,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T18:18:25.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -21748,7 +21748,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T20:05:40.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -21770,7 +21770,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T21:55:01.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -21792,7 +21792,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T23:38:16.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -35085,7 +35085,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T20:30:22.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -35108,8 +35108,8 @@
           "seasonId": 11148,
           "seasonTitle": "旧車探して、地元めし",
           "vodStatus": 1,
-          "vodStart": "2026-12-07T16:38:29.000+09:00",
-          "vodEnd": "2026-12-14T23:59:59.000+09:00",
+          "vodStart": "2026-12-14T20:40:03.000+09:00",
+          "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35478,7 +35478,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T21:05:26.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -36792,7 +36792,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T18:44:00.000+09:00",
           "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
@@ -36858,7 +36858,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-14T23:19:29.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
