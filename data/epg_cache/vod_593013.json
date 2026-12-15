@@ -1,0 +1,32 @@
+{
+  "id": 593013,
+  "title": "#2",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/b976cd71-cde2-46d3-98a7-4d247e73b5a1.jpg",
+  "description": "第2回もメンバー7人全員が出演。関西の思い出に関するエピソードや、メンバーそれぞれを紹介する「他己紹介」のコーナーをお届けする。出演：Appare!（朝比奈れい、永堀ゆめ、藤宮めい、七瀬れあ、藍井すず、橋本あみ、工藤のか）",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_438864/as_438864.m3u8",
+  "vodStart": "2026-01-01T00:00:00.000+09:00",
+  "vodEnd": "2029-01-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_438864/as_438864.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_438864/as_438864.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

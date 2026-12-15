@@ -1114,7 +1114,7 @@
       "rating": "G",
       "drm": null,
       "order": 106,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_news5",
       "maintenances": null,
       "programs": [
         {
@@ -7578,9 +7578,9 @@
           "seriesTitle": "今江大地の日本全国ラーメンTimeオーバー",
           "seasonId": 30470,
           "seasonTitle": "今江大地の日本全国ラーメンTimeオーバー",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 1,
+          "vodStart": "2026-12-16T00:00:00.000+09:00",
+          "vodEnd": "2027-12-14T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12486,7 +12486,7 @@
           "seriesTitle": "役者放談",
           "seasonId": 30381,
           "seasonTitle": "役者放談",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T23:30:16.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -12508,7 +12508,7 @@
           "seriesTitle": "役者放談",
           "seasonId": 30381,
           "seasonTitle": "役者放談",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T00:00:17.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -12552,7 +12552,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T00:55:18.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -19616,7 +19616,7 @@
           "seriesTitle": "Fix It With Piglet",
           "seasonId": 12112,
           "seasonTitle": "Fix It With Piglet",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T02:03:13.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -22433,7 +22433,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T22:50:42.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -24232,7 +24232,7 @@
       "rating": "G",
       "drm": null,
       "order": 181,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_military",
       "maintenances": null,
       "programs": [
         {
@@ -25986,7 +25986,7 @@
       "rating": "G",
       "drm": null,
       "order": 188,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_localcontents",
       "maintenances": null,
       "programs": [
         {
@@ -26665,7 +26665,7 @@
       "rating": "G",
       "drm": null,
       "order": 189,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_hokkaidotohoku",
       "maintenances": null,
       "programs": [
         {
@@ -35267,7 +35267,7 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T22:56:09.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -35946,7 +35946,7 @@
           "seriesTitle": "おじさん食堂",
           "seasonId": 11599,
           "seasonTitle": "おじさん食堂",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T02:56:44.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -36387,8 +36387,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-08T20:54:30.000+09:00",
-          "vodEnd": "2026-12-15T23:59:59.000+09:00",
+          "vodStart": "2026-12-11T19:41:48.000+09:00",
+          "vodEnd": "2026-12-18T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -36474,7 +36474,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T21:39:15.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -37873,7 +37873,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T23:54:21.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null

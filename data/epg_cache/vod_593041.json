@@ -1,0 +1,32 @@
+{
+  "id": 593041,
+  "title": "#25",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/476dab05-4d0a-4549-a259-9235688d2fea.jpg",
+  "description": "Appare!の七瀬れあと藍井すず、そしてMCとしてヒャダインが出演。リスナーから寄せられた「好きなアニメは？」という質問に、アニメが大好きな七瀬が大いに語る。また、Appare!のメンバーとヒャダインの3人に出題し、答えを合わせられるか、絆を試す「Appare!のせーの！で気持ちあわせるで〜」をお届け。",
+  "channelId": 132,
+  "duration": 1440.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 26078,
+  "seriesTitle": "まいどおおきに!!Appare!でーす！",
+  "seasonId": 28046,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_440675/as_440675.m3u8",
+  "vodStart": "2026-02-01T00:00:00.000+09:00",
+  "vodEnd": "2028-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_440675/as_440675.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_440675/as_440675.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

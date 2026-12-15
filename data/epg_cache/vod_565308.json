@@ -1,0 +1,32 @@
+{
+  "id": 565308,
+  "title": "卍まんじ[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/ffd07cfc-7be2-45db-8f14-d512b816871f.jpg",
+  "description": "弁護士の夫を持ち、社会的にも経済的にも恵まれた生活を送る園子。彼女は美術学校で出会った妖艶な光子に、ある頼みごとをされる。光子の婚約を破談にするため、光子と園子が同性愛の関係であるかのようにふるまってほしいという。当初は戸惑う園子だったが、光子の美しさに魅了され、やがて自分の夫も巻き込んでいく。",
+  "channelId": 122,
+  "duration": 4839.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "（ｃ） 2005アートポート",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100500/as_100500.m3u8",
+  "vodStart": "2022-08-30T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100500/as_100500.m3u8",
+  "_playableUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100500/as_100500.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

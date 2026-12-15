@@ -1114,7 +1114,7 @@
       "rating": "G",
       "drm": null,
       "order": 106,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_news5",
       "maintenances": null,
       "programs": [
         {
@@ -13718,7 +13718,7 @@
           "seriesTitle": "多聞くん今どっち！？",
           "seasonId": 28960,
           "seasonTitle": "多聞くん今どっち！？",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T19:00:13.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -13916,7 +13916,7 @@
           "seriesTitle": "役者放談",
           "seasonId": 30381,
           "seasonTitle": "役者放談",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T23:30:16.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -19705,8 +19705,8 @@
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
           "vodStatus": 1,
-          "vodStart": "2026-12-09T01:45:40.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-15T01:09:12.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -21464,7 +21464,7 @@
           "seriesTitle": "にこにこ・ぷん NEO",
           "seasonId": 29052,
           "seasonTitle": "にこにこ・ぷん NEO",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T23:37:46.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -21486,7 +21486,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T23:46:08.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -22873,7 +22873,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T19:56:35.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -22896,8 +22896,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-09T00:48:45.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-15T21:33:02.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22917,7 +22917,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T22:50:42.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -23205,7 +23205,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T20:33:53.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -24144,7 +24144,7 @@
       "rating": "G",
       "drm": null,
       "order": 181,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_military",
       "maintenances": null,
       "programs": [
         {
@@ -25700,7 +25700,7 @@
       "rating": "G",
       "drm": null,
       "order": 188,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_localcontents",
       "maintenances": null,
       "programs": [
         {
@@ -26313,7 +26313,7 @@
       "rating": "G",
       "drm": null,
       "order": 189,
-      "imasdkAdUnit": null,
+      "imasdkAdUnit": "synced/rchgg_hokkaidotohoku",
       "maintenances": null,
       "programs": [
         {
@@ -35641,7 +35641,7 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T22:56:09.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -36211,8 +36211,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-08T23:35:29.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-15T12:34:23.000+09:00",
+          "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -36474,7 +36474,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T21:39:15.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -37983,7 +37983,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T20:59:15.000+09:00",
           "vodEnd": "2026-12-22T23:59:59.000+09:00",
           "schedules": null
@@ -38027,7 +38027,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-15T23:54:21.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
