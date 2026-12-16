@@ -1,0 +1,32 @@
+{
+  "id": 362767,
+  "title": "ブラック・ジャック 劇場版",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270444_resized_BlackJack_Film.jpg",
+  "description": "1996年のオリンピックで驚異的な新記録が次々に打ち立てられ、世界は「超人類の出現！」と囃し立てる。さらに「超人類」たちの活躍は芸術や科学の分野にもおよび、世界は「超人類」たちのおかげで飛躍的な進歩を遂げようとしてた。しかし同じ時、ブラック・ジャックは90才の老人のように使い古された内臓を持つ少女の死に立ち会い、愕然となる。超人類たちとこの少女との間に隠されていた陰謀の魔の手が、真相を突き止めようとするブラック・ジャックに伸びる…。",
+  "channelId": 73,
+  "duration": 5575.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション/松竹",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270444/as_270444.m3u8",
+  "vodStart": "2026-12-16T14:00:27.000+09:00",
+  "vodEnd": "2026-12-23T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270444/as_270444.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270444/as_270444.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
