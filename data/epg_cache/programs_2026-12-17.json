@@ -12239,8 +12239,8 @@
           "seasonId": 30381,
           "seasonTitle": "役者放談",
           "vodStatus": 1,
-          "vodStart": "2026-12-09T17:00:08.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-16T23:30:18.000+09:00",
+          "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12261,8 +12261,8 @@
           "seasonId": 30381,
           "seasonTitle": "役者放談",
           "vodStatus": 1,
-          "vodStart": "2026-12-09T17:30:09.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-17T00:00:19.000+09:00",
+          "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12282,7 +12282,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-17T00:30:19.000+09:00",
           "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
@@ -12304,7 +12304,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-17T00:55:19.000+09:00",
           "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
@@ -19434,7 +19434,7 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-17T01:25:20.000+09:00",
           "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
@@ -19699,8 +19699,8 @@
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
           "vodStatus": 1,
-          "vodStart": "2026-12-09T16:08:51.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-14T00:41:56.000+09:00",
+          "vodEnd": "2026-12-21T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20556,9 +20556,9 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 1,
-          "vodStart": "2026-12-09T15:56:19.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-17T15:51:13.000+09:00",
+          "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22406,8 +22406,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-09T17:52:01.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-17T01:04:41.000+09:00",
+          "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -37801,9 +37801,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-10T00:25:13.000+09:00",
-          "vodEnd": "2026-12-17T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-17T15:19:34.000+09:00",
+          "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
         },
         {

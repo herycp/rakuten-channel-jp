@@ -13668,7 +13668,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T17:00:14.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -13690,7 +13690,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T17:30:15.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -13712,7 +13712,7 @@
           "seriesTitle": "多聞くん今どっち！？",
           "seasonId": 28960,
           "seasonTitle": "多聞くん今どっち！？",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T18:00:15.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -13734,7 +13734,7 @@
           "seriesTitle": "多聞くん今どっち！？",
           "seasonId": 28960,
           "seasonTitle": "多聞くん今どっち！？",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T18:30:16.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -13756,7 +13756,7 @@
           "seriesTitle": "多聞くん今どっち！？",
           "seasonId": 28960,
           "seasonTitle": "多聞くん今どっち！？",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T19:00:16.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -13955,8 +13955,8 @@
           "seasonId": 30381,
           "seasonTitle": "役者放談",
           "vodStatus": 1,
-          "vodStart": "2026-12-09T17:00:08.000+09:00",
-          "vodEnd": "2026-12-16T23:59:59.000+09:00",
+          "vodStart": "2026-12-16T23:30:18.000+09:00",
+          "vodEnd": "2026-12-24T23:59:59.000+09:00",
           "schedules": null
         }
       ]
@@ -21040,7 +21040,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T18:06:47.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -21150,7 +21150,7 @@
           "seriesTitle": "Sculpt It!",
           "seasonId": 12115,
           "seasonTitle": "Sculpt It!",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T19:50:42.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -21304,7 +21304,7 @@
           "seriesTitle": "Lubinho",
           "seasonId": 12114,
           "seasonTitle": "Lubinho",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T22:05:09.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -21348,7 +21348,7 @@
           "seriesTitle": "Bath Time",
           "seasonId": 11776,
           "seasonTitle": "Bath Time S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T22:45:06.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -21414,7 +21414,7 @@
           "seriesTitle": "にこにこ・ぷん NEO",
           "seasonId": 29052,
           "seasonTitle": "にこにこ・ぷん NEO",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T23:36:50.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -22824,8 +22824,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-09T23:25:02.000+09:00",
-          "vodEnd": "2026-12-17T23:59:59.000+09:00",
+          "vodStart": "2026-12-16T13:21:14.000+09:00",
+          "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22867,7 +22867,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T16:43:21.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -23243,7 +23243,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T18:56:39.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -36512,7 +36512,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T15:55:45.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null
@@ -36820,7 +36820,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-16T22:59:27.000+09:00",
           "vodEnd": "2026-12-23T23:59:59.000+09:00",
           "schedules": null

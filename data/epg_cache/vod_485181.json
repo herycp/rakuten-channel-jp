@@ -1,0 +1,32 @@
+{
+  "id": 485181,
+  "title": "プッシュ",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c1/hls/as_429462/images/as_429462_resized_push.jpg",
+  "description": "広島国際アニメーション・フェスティバルに出品されるはずだった『森の伝説』の完成が遅れ、フェスティバルに間に合わせるために慌てて製作されたのがこの作品です。何でも自動販売機で買える便利な世界。そこを旅する主人公は身の周りのものをすべて自動販売機で調達しながら、造物主に会いに行きます。彼が地球を買いなおそうとして、しかし造物主から「地球の新品はない」と首を振られる、というシンプルな物語が展開します。シンプルだからこそ、ここに込められた手塚治虫の絶望の深さが逆に浮かび上がってくる。そんな仕掛けの4分18秒です。",
+  "channelId": 73,
+  "duration": 254.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429462/as_429462.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-02-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429462/as_429462.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429462/as_429462.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

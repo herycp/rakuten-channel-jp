@@ -1,0 +1,32 @@
+{
+  "id": 485180,
+  "title": "おんぼろフィルム",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c1/hls/as_429461/images/as_429461_resized_onboro-film.jpg",
+  "description": "かつて「ダドリー・ドゥ・ライト」というアメリカのアニメが定番シーンにしていたのが線路にロープで縛られた女王が寝かされていて「助けてー!」と叫んでいる場面。これはもともとサイレント喜劇時代の連続活劇で使われたイメージです。さて、この短編は同じ状況の美女を救おうとする西部のヒーローが悪漢を倒して、美女のもとへ駆けつけて行くというお話しです。ところがこの古典的シーンは、さすがに古典だけあっていまやフィルムがボロボロ、キズがついていたり、コマが乱れたりゴミで汚れていたり、ヒーローは悪漢と戦うだけではなく、まず自分を映しているフィルムそのものを相手に悪戦苦闘しなきゃならなくなるのです。",
+  "channelId": 73,
+  "duration": 341.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429461/as_429461.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-02-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429461/as_429461.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429461/as_429461.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
