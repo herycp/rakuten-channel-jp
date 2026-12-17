@@ -19412,7 +19412,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:04:51.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -19434,7 +19434,7 @@
           "seriesTitle": "Panda's Cave of Dreams",
           "seasonId": 11779,
           "seasonTitle": "Panda's Cave of Dreams",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:17:18.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -19456,7 +19456,7 @@
           "seriesTitle": "Fix It With Piglet",
           "seasonId": 12112,
           "seasonTitle": "Fix It With Piglet",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:27:31.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -35104,7 +35104,7 @@
           "seriesTitle": "おじさんぽ",
           "seasonId": 11069,
           "seasonTitle": "おじさんぽ",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:29:12.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -35192,7 +35192,7 @@
           "seriesTitle": "おじさん食堂",
           "seasonId": 11599,
           "seasonTitle": "おじさん食堂",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T06:17:49.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -36767,7 +36767,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:43:01.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -36965,7 +36965,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:43:01.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null

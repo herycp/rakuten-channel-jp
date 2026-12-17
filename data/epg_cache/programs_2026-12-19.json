@@ -22779,9 +22779,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-11T04:14:27.000+09:00",
-          "vodEnd": "2026-12-18T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-19T11:07:33.000+09:00",
+          "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -36006,9 +36006,9 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 1,
-          "vodStart": "2026-12-11T03:41:53.000+09:00",
-          "vodEnd": "2026-12-18T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-19T00:25:58.000+09:00",
+          "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -38043,7 +38043,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T03:43:01.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
