@@ -1,0 +1,32 @@
+{
+  "id": 485174,
+  "title": "おす",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c1/hls/as_429454/images/as_429454_resized_osu.jpg",
+  "description": "手塚治虫が個人資産を投入して作ったアニメーション・スタジオ『虫プロ』。その第一回作品発表会に『鉄腕アトム』の第一話とともに上映された作品。発表会の日取りに合わせて急遽制作されたこの短編は、手塚治虫版の『吾輩は猫である』といった趣の物語になっています。夏目漱石の名作では、猫がご主人の平凡な日常をみつめていましたが、こちらの猫がみつめるのは、愛する女を殺して警察の到着を待っている男、という思いっきりの異常事態。猫と死んだ女と絶望した男、という登場人物は、そのまま「アニメは決して子供のためだけのものではない」という宣言にもなっているようです。",
+  "channelId": 73,
+  "duration": 188.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)手塚プロダクション",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429454/as_429454.m3u8",
+  "vodStart": "2025-07-01T00:00:00.000+09:00",
+  "vodEnd": "2027-02-18T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429454/as_429454.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429454/as_429454.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
