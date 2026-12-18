@@ -12832,9 +12832,9 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 1,
-          "vodStart": "2026-12-11T17:00:07.000+09:00",
-          "vodEnd": "2026-12-18T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-18T23:30:23.000+09:00",
+          "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12854,9 +12854,9 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 1,
-          "vodStart": "2026-12-11T17:30:08.000+09:00",
-          "vodEnd": "2026-12-18T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-19T00:00:23.000+09:00",
+          "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20116,7 +20116,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T13:51:18.000+09:00",
           "vodEnd": "2026-12-25T23:59:59.000+09:00",
           "schedules": null
@@ -21041,8 +21041,8 @@
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
           "vodStatus": 1,
-          "vodStart": "2026-12-11T14:02:21.000+09:00",
-          "vodEnd": "2026-12-18T23:59:59.000+09:00",
+          "vodStart": "2026-12-13T07:47:11.000+09:00",
+          "vodEnd": "2026-12-20T23:59:59.000+09:00",
           "schedules": null
         },
         {
