@@ -12832,7 +12832,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T23:30:23.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -12854,7 +12854,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T00:00:23.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -12876,7 +12876,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T00:30:24.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -12898,7 +12898,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T00:55:23.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -19764,7 +19764,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T00:03:04.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -19852,7 +19852,7 @@
           "seriesTitle": "Fix It With Piglet",
           "seasonId": 12112,
           "seasonTitle": "Fix It With Piglet",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T00:51:49.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -19918,7 +19918,7 @@
           "seriesTitle": "ZooMoo Specials",
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T01:44:15.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -20798,9 +20798,9 @@
           "seriesTitle": "Let's Dance",
           "seasonId": 11777,
           "seasonTitle": "Let's Dance",
-          "vodStatus": 1,
-          "vodStart": "2026-12-12T02:10:06.000+09:00",
-          "vodEnd": "2026-12-19T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-19T13:32:24.000+09:00",
+          "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22823,7 +22823,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T01:58:04.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -23111,7 +23111,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-18T23:44:01.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -36160,7 +36160,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T00:25:58.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -36557,8 +36557,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-12T02:20:47.000+09:00",
-          "vodEnd": "2026-12-19T23:59:59.000+09:00",
+          "vodStart": "2026-12-13T19:51:48.000+09:00",
+          "vodEnd": "2026-12-20T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -38043,7 +38043,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T01:01:59.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
