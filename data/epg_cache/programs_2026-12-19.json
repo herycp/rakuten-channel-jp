@@ -15647,7 +15647,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T04:00:10.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -16109,7 +16109,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T04:00:10.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -20072,7 +20072,7 @@
           "seriesTitle": "ZooMoo Specials",
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T04:15:50.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -20094,7 +20094,7 @@
           "seriesTitle": "Let's Dance",
           "seasonId": 11777,
           "seasonTitle": "Let's Dance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T04:45:49.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -22845,7 +22845,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T03:31:30.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
