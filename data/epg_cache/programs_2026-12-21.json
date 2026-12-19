@@ -15383,9 +15383,9 @@
           "seriesTitle": "ブラック・ジャック",
           "seasonId": 16668,
           "seasonTitle": "ブラック・ジャック",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T02:10:32.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T09:00:15.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -15405,9 +15405,9 @@
           "seriesTitle": "ブラック・ジャック",
           "seasonId": 16668,
           "seasonTitle": "ブラック・ジャック",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T02:40:32.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T09:30:16.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -15911,9 +15911,9 @@
           "seriesTitle": "ブラック・ジャック",
           "seasonId": 16668,
           "seasonTitle": "ブラック・ジャック",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T02:10:32.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T09:00:15.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -15933,9 +15933,9 @@
           "seriesTitle": "ブラック・ジャック",
           "seasonId": 16668,
           "seasonTitle": "ブラック・ジャック",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T02:40:32.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T09:30:16.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20776,9 +20776,9 @@
           "seriesTitle": "Bath Time",
           "seasonId": 11776,
           "seasonTitle": "Bath Time S1",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T02:53:49.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T14:53:36.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
