@@ -3524,6 +3524,9 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg0128
 #EXTINF:-1 tvg-name="[12/18 15:30] ジャングル大帝 (1965) 第8話 気ちがい雲" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270071_resized_jungle1965_08.jpg" group-title="VOD - 手塚プロダクションTV",[12/18 15:30] ジャングル大帝 (1965) 第8話 気ちがい雲
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270071/as_270071.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/19 04:00] クレオパトラ" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270441_resized_Cleopatra.jpg" group-title="VOD - 手塚プロダクションTV",[12/19 04:00] クレオパトラ
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270441/as_270441.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/19 06:10] ある街角の物語" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c1/hls/as_429453/images/as_429453_resized_aru-machikado.jpg" group-title="VOD - 手塚プロダクションTV",[12/19 06:10] ある街角の物語
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429453/as_429453.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
@@ -5777,6 +5780,12 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240512/as_240512.m3u8|R
 #EXTINF:-1 tvg-name="[12/19 01:44] ZooMoo Specials The World's Most Disgusting Dinner" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0844fbbd-9dd1-4700-9578-da4b62b338d8.jpg" group-title="VOD - キッズ",[12/19 01:44] ZooMoo Specials The World's Most Disgusting Dinner
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240567/as_240567.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/19 04:15] ZooMoo Specials Junior's Space Race" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/fa43d438-e74d-46f3-813e-5a1e947ef831.jpg" group-title="VOD - キッズ",[12/19 04:15] ZooMoo Specials Junior's Space Race
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240570/as_240570.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/19 04:45] Let's Dance vol.1" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/80117bb5-e6ed-4d83-a093-33ae4920dbcc.jpg" group-title="VOD - キッズ",[12/19 04:45] Let's Dance vol.1
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237078/as_237078.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/12 01:20] 長安 賢后伝 第2話 盛州の王子たち" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/RCADR/images/as_181993_resized_RTV_394927.jpg" group-title="VOD - アジアドラマ",[12/12 01:20] 長安 賢后伝 第2話 盛州の王子たち
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -7561,6 +7570,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230070/as_230070.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/19 03:31] 遊びの時間は終らない" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_229931_resized_144_asobinojikanwaowaranai.jpg" group-title="VOD - 映画＆ドラマ１",[12/19 03:31] 遊びの時間は終らない
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229931/as_229931.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/11 22:01] 人狼ゲーム ビーストサイド[R15+]" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_434743/images/as_434743_resized_jinrougame_beastside.jpg" group-title="VOD - 映画＆ドラマ２",[12/11 22:01] 人狼ゲーム ビーストサイド[R15+]
 #KODIPROP:inputstream=inputstream.adaptive
