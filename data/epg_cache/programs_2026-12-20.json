@@ -13052,7 +13052,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T23:30:15.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -13074,7 +13074,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T00:00:15.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -13096,7 +13096,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T00:30:16.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -13118,7 +13118,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T00:55:15.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -21304,7 +21304,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T21:37:59.000+09:00",
           "vodEnd": "2026-12-26T23:59:59.000+09:00",
           "schedules": null
@@ -22933,7 +22933,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T00:43:40.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -25893,9 +25893,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 1,
+          "vodStart": "2026-12-20T00:00:00.000+09:00",
+          "vodEnd": "2027-02-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -26245,9 +26245,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 1,
+          "vodStart": "2026-12-20T00:00:00.000+09:00",
+          "vodEnd": "2027-02-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35767,7 +35767,7 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-19T23:38:12.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -36292,7 +36292,7 @@
           "seriesTitle": "ホリのぶらり名作モノマネの旅",
           "seasonId": 11149,
           "seasonTitle": "ホリのぶらり名作モノマネの旅",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T01:12:18.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -36336,7 +36336,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T01:39:33.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null

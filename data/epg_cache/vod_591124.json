@@ -1,0 +1,32 @@
+{
+  "id": 591124,
+  "title": "#45 恐竜絶滅の謎",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/d612ccf6-d27d-4c5d-b37e-1ee4f7cd2ed8.jpg",
+  "description": "未だ謎の多い恐竜絶滅の真相。人類が生きるスペースを確保するため、宇宙人が恐竜を抹消したのだろうか？",
+  "channelId": 131,
+  "duration": 2659.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 2594,
+  "seriesTitle": "古代の宇宙人",
+  "seasonId": 5672,
+  "seasonTitle": "S4",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_79475/as_79475.m3u8",
+  "vodStart": "2022-05-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_79475/as_79475.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_79475/as_79475.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
