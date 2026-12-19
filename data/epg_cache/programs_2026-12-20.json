@@ -20314,7 +20314,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T04:46:50.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -20336,7 +20336,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T04:58:26.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -23109,9 +23109,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T03:44:16.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-20T15:05:15.000+09:00",
+          "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -23309,7 +23309,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T03:32:34.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
