@@ -1,0 +1,32 @@
+{
+  "id": 536491,
+  "title": "第4話 竦(すく)む",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_440943/images/as_440943_resized_ikokunikki_04.jpg",
+  "description": "すき焼き肉を携えた笠町が槙生と朝の元を訪れる。槙生や醍醐とは違った“大人”の笠町と、槙生の関係が気になる朝。高校の入学式ではえみりや友人たちと楽しい時間を過ごすが、いまいちうまくいかないことも。さらなる新しい環境に置かれ、自分の現状に気づき途惑う朝へ、槙生は歩み寄るための言葉を投げかける。",
+  "channelId": 52,
+  "duration": 1421.0,
+  "genreId": 8,
+  "genreName": "アニメ／特撮",
+  "rating": "G",
+  "copyright": "(C)ヤマシタトモコ・祥伝社／アニメ「違国日記」製作委員会",
+  "seriesId": 26932,
+  "seriesTitle": "違国日記",
+  "seasonId": 28969,
+  "seasonTitle": "",
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_440943/as_440943.m3u8",
+  "vodStart": "2026-12-20T12:00:08.000+09:00",
+  "vodEnd": "2026-12-27T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_440943/as_440943.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_440943/as_440943.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

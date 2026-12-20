@@ -1,0 +1,32 @@
+{
+  "id": 508187,
+  "title": "ディープ・インパクト2024【吹替版】",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_437565/images/as_437565_resized_deep_impact_2024.jpg",
+  "description": "宇宙研究所の職員ジトーは、自らの調査結果をもとにいち早く地球規模での危機を察知していた。その数日後、アメリカ、中国、ロシアなど世界各地に隕石が墜落。彼の仮説が確信へと変わった。隕石衝突から7時間、流星の破片と火山灰が地球を襲い太陽光線を遮った。地球全体が温度を下げ始め、地表において生命あるものが瞬時に凍りつく絶対零度の世界になりつつあった…。ジトーは娘のヘイリーとともに、極寒の地獄に挑み、山頂のシェルターを目指すが…。",
+  "channelId": 60,
+  "duration": 4696.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）2023 ITN FILMS",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_437565/as_437565.m3u8",
+  "vodStart": "2026-12-20T10:54:47.000+09:00",
+  "vodEnd": "2026-12-27T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_437565/as_437565.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_437565/as_437565.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
