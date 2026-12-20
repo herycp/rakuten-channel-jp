@@ -8185,7 +8185,13 @@
       "drm": null,
       "order": 119,
       "imasdkAdUnit": null,
-      "maintenances": null,
+      "maintenances": [
+        {
+          "message": "ただいまの時間はメンテナンス中です。他チャンネルをお楽しみください。",
+          "start": "2026-12-21T07:30:00.000+09:00",
+          "end": "2026-12-21T08:00:00.000+09:00"
+        }
+      ],
       "programs": [
         {
           "id": 13183022,

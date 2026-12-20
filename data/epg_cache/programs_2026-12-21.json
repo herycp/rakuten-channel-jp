@@ -8185,7 +8185,13 @@
       "drm": null,
       "order": 119,
       "imasdkAdUnit": null,
-      "maintenances": null,
+      "maintenances": [
+        {
+          "message": "ただいまの時間はメンテナンス中です。他チャンネルをお楽しみください。",
+          "start": "2026-12-21T07:30:00.000+09:00",
+          "end": "2026-12-21T08:00:00.000+09:00"
+        }
+      ],
       "programs": [
         {
           "id": 13183021,
@@ -19874,7 +19880,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T04:26:01.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -20666,9 +20672,9 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 1,
-          "vodStart": "2026-12-14T05:33:20.000+09:00",
-          "vodEnd": "2026-12-21T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T13:00:26.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -22757,7 +22763,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T03:22:33.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -22779,7 +22785,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T05:04:24.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -35962,7 +35968,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T05:13:36.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -36204,9 +36210,9 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 1,
-          "vodStart": "2026-12-14T04:42:01.000+09:00",
-          "vodEnd": "2026-12-21T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T13:14:37.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
