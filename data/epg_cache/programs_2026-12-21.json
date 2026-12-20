@@ -12348,7 +12348,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T23:30:28.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -12370,7 +12370,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T00:00:28.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -12392,7 +12392,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 28945,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T00:30:28.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -12436,9 +12436,9 @@
           "seriesTitle": "てつりょー！meet with 鉄道むすめ",
           "seasonId": 30348,
           "seasonTitle": "てつりょー！meet with 鉄道むすめ",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 1,
+          "vodStart": "2026-12-21T01:00:29.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -13008,9 +13008,9 @@
           "seriesTitle": "てつりょー！meet with 鉄道むすめ",
           "seasonId": 30348,
           "seasonTitle": "てつりょー！meet with 鉄道むすめ",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 1,
+          "vodStart": "2026-12-21T01:00:29.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -13360,9 +13360,9 @@
           "seriesTitle": "てつりょー！meet with 鉄道むすめ",
           "seasonId": 30348,
           "seasonTitle": "てつりょー！meet with 鉄道むすめ",
-          "vodStatus": 0,
-          "vodStart": null,
-          "vodEnd": null,
+          "vodStatus": 1,
+          "vodStart": "2026-12-21T01:00:29.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19478,7 +19478,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T23:48:41.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -19523,8 +19523,8 @@
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
           "vodStatus": 1,
-          "vodStart": "2026-12-14T00:02:20.000+09:00",
-          "vodEnd": "2026-12-21T23:59:59.000+09:00",
+          "vodStart": "2026-12-21T00:15:10.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -19566,7 +19566,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11774,
           "seasonTitle": "Jelly Jamm S2",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T00:54:46.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -19610,7 +19610,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T01:16:04.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -21129,8 +21129,8 @@
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
           "vodStatus": 1,
-          "vodStart": "2026-12-13T22:58:52.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStart": "2026-12-20T14:29:05.000+09:00",
+          "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -37625,7 +37625,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T00:59:12.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null

@@ -1,0 +1,32 @@
+{
+  "id": 434197,
+  "title": "ダーク・アンド・ウィケッド[PG12]",
+  "thumbnailUrl": "https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/e54669ab4134259d/as_361321_resized_the_dark_and_the_wicked.jpg",
+  "description": "両親から離れてそれぞれ暮らすルイーズとマイケルの姉弟は、父の病状が悪化したとの報せを聞き、久方ぶりに生家であるテキサスの人里離れた農場を訪れる。父はそこで母に見守られ、ひっそりと最期を迎えようとしていた。ところが母は「来るなと言ったのに—」と彼らを突き放す。やがて彼らは両親の様子がおかしいことに気づく。そしてその夜、母が首を吊って亡くなった。それは彼らを待ち受ける恐怖の幕開けにすぎなかった。",
+  "channelId": 60,
+  "duration": 5691.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "PG12",
+  "copyright": "（C) 2020, Panther Branch, LLC  All Rights Reserved",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361321/as_361321.m3u8",
+  "vodStart": "2024-09-01T00:00:00.000+09:00",
+  "vodEnd": "2028-08-26T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361321/as_361321.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_361321/as_361321.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}
