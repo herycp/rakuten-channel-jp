@@ -19676,7 +19676,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T02:08:16.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -19698,7 +19698,7 @@
           "seriesTitle": "Jelly Jamm",
           "seasonId": 11773,
           "seasonTitle": "Jelly Jamm S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T02:19:52.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -19742,7 +19742,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T02:44:12.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -35896,7 +35896,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-21T02:07:32.000+09:00",
           "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
@@ -35962,9 +35962,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-14T02:53:43.000+09:00",
-          "vodEnd": "2026-12-21T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T05:13:36.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
