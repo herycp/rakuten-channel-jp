@@ -13778,7 +13778,7 @@
           "seriesTitle": "ちょうみりょうぱーてぃー",
           "seasonId": 23318,
           "seasonTitle": "ちょうみりょうぱーてぃー しーずん3",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T13:30:09.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -13800,7 +13800,7 @@
           "seriesTitle": "ちょうみりょうぱーてぃー",
           "seasonId": 23318,
           "seasonTitle": "ちょうみりょうぱーてぃー しーずん3",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T14:10:09.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -14020,7 +14020,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T17:00:23.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -14042,7 +14042,7 @@
           "seriesTitle": "リィンカーネーションの花弁",
           "seasonId": 29554,
           "seasonTitle": "リィンカーネーションの花弁",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T17:30:23.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -14064,7 +14064,7 @@
           "seriesTitle": "エリスの聖杯",
           "seasonId": 28944,
           "seasonTitle": "エリスの聖杯",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T18:00:24.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -14086,7 +14086,7 @@
           "seriesTitle": "エリスの聖杯",
           "seasonId": 28944,
           "seasonTitle": "エリスの聖杯",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T18:30:24.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -14108,7 +14108,7 @@
           "seriesTitle": "エリスの聖杯",
           "seasonId": 28944,
           "seasonTitle": "エリスの聖杯",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T19:00:25.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -14306,9 +14306,9 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T17:00:24.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-20T23:30:28.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         }
       ]
@@ -20095,8 +20095,8 @@
           "seasonId": 12117,
           "seasonTitle": "ZooMoo Specials",
           "vodStatus": 1,
-          "vodStart": "2026-12-13T20:49:40.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStart": "2026-12-20T01:05:43.000+09:00",
+          "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20952,7 +20952,7 @@
           "seriesTitle": "Let's Dance",
           "seasonId": 11777,
           "seasonTitle": "Let's Dance",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T14:06:29.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -21040,7 +21040,7 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T15:16:11.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -21128,7 +21128,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T16:20:53.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -21370,7 +21370,7 @@
           "seriesTitle": "Fix It With Piglet",
           "seasonId": 12112,
           "seasonTitle": "Fix It With Piglet",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T18:37:00.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -21524,7 +21524,7 @@
           "seriesTitle": "My Drawing",
           "seasonId": 11778,
           "seasonTitle": "My Drawing",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T20:08:22.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -23109,7 +23109,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T15:05:15.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -23131,7 +23131,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T16:48:24.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -23153,7 +23153,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T18:43:58.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -23175,7 +23175,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T20:20:11.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -23551,7 +23551,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T17:49:23.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -36886,7 +36886,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T20:12:15.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -38286,8 +38286,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-13T15:51:20.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStart": "2026-12-19T23:16:23.000+09:00",
+          "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -38505,7 +38505,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T15:35:09.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null

@@ -12348,9 +12348,9 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T17:00:24.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-20T23:30:28.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -12370,9 +12370,9 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T17:30:25.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T00:00:28.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -20820,7 +20820,7 @@
           "seriesTitle": "Kooki's Crafty Show",
           "seasonId": 12116,
           "seasonTitle": "Kooki's Crafty Show",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-20T15:16:11.000+09:00",
           "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
@@ -22779,9 +22779,9 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 1,
-          "vodStart": "2026-12-13T18:27:49.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-21T05:04:24.000+09:00",
+          "vodEnd": "2026-12-28T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -37890,8 +37890,8 @@
           "seasonId": null,
           "seasonTitle": null,
           "vodStatus": 1,
-          "vodStart": "2026-12-13T15:51:20.000+09:00",
-          "vodEnd": "2026-12-20T23:59:59.000+09:00",
+          "vodStart": "2026-12-19T23:16:23.000+09:00",
+          "vodEnd": "2026-12-27T23:59:59.000+09:00",
           "schedules": null
         },
         {
