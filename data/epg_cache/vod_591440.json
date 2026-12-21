@@ -1,0 +1,32 @@
+{
+  "id": 591440,
+  "title": "#1 最強のチーム",
+  "thumbnailUrl": "https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/c473a95f-7c39-408f-950f-d258fc9123de.jpg",
+  "description": "50匹のホホジロザメを捕獲し追跡タグを装着する、調査船オーサーチの精鋭チーム。研究者と協力してサメ保護のため前代未聞の調査に挑む。",
+  "channelId": 131,
+  "duration": 2643.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10440,
+  "seriesTitle": "シャーク・ハンター 〜命知らずな奴ら〜",
+  "seasonId": 11107,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_207702/as_207702.m3u8",
+  "vodStart": "2023-06-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_207702/as_207702.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_207702/as_207702.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

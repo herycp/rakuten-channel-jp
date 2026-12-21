@@ -1,0 +1,32 @@
+{
+  "id": 592264,
+  "title": "#17",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/062373d4-52d4-438d-8081-6a88cd8052e0.jpg",
+  "description": "2019.4.10後楽園ホール大会から5.6金網戦MaxiMuM代表者決定戦「土井成樹／ドラゴン・キッド vs 吉野正人／石田凱士」＆5.6金網戦R・E・D代表者決定戦「Eita／吉田隆司 vs ビッグR清水／Ben-K」をお届けします。",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 4541,
+  "seriesTitle": "最先端バトル ドラゴンゲート!!",
+  "seasonId": 4457,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140276/as_140276.m3u8",
+  "vodStart": "2022-04-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140276/as_140276.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140276/as_140276.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

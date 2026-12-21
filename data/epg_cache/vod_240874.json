@@ -1,0 +1,32 @@
+{
+  "id": 240874,
+  "title": "尚衣院 -サンイウォン-",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/vod2/RCMIE/images/as_206593_resized_181624.jpg",
+  "description": "王室の衣服を作る部署、尚衣院＜サンイウォン＞を取り仕切るドルソクはその功績が認められ、6ヶ月後には両班となることが約束されていた。ある日、王の衣服を誤って燃やしてしまった王妃は巷で天才仕立師として話題を集めていたゴンジンの存在を知り、王宮入りを命じる。王妃の美しさに心奪われたゴンジンは生まれながらの美的センスと才能を発揮させ、たちまち王宮で活躍するようになる。王妃に対して無関心だった王は、美しい衣服を纏った彼女に惹きつけられるのと同時に、嫉妬に駆り立てられていく…。規則と伝統を重んじるドルソクはゴンジンが生み出す革命的デザインが王宮内外で評判となり、次第に危機感を抱くようになる。そして密かにゴンジンを陥れようと企てるのだが…。",
+  "channelId": 60,
+  "duration": 7648.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（ｃ）2014 WAW PICTURES All Rights Reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_206593/as_206593.m3u8",
+  "vodStart": "2022-12-01T00:00:00.000+09:00",
+  "vodEnd": "2030-02-09T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_206593/as_206593.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_206593/as_206593.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 500506,
+  "title": "ハワーズ・エンド",
+  "thumbnailUrl": "https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436669/images/as_436669_resized_Re_HowardsEnd_3840_2160.jpg",
+  "description": "知的中流階級で理想主義的なシュレーゲル家と、実業家で現実的なウィルコックス家。正反対な両家は旅行中に親しくなり、シュレーゲル家の次女ヘレンは、田舎にあるウィルコックス家の別荘、“ハワーズ_エンド”に招かれる。美しい田園風景と人々の歓待に囲まれ、ヘレンは次男_ポールに一目惚れ、ふたりは恋におちる。ヘレンは姉に宛てて「婚約しました」と綴る。この手紙の行き違いによる大騒ぎで物語は幕を開ける。運悪く、ロンドンのシュレーゲル家の向かいにウィルコックス家が越してきた。失恋の痛みは癒えたもののヘレンは彼らに会おうともしない。しかし、穏やかな姉、マーガレットは、老夫人ルースと親しくなった。現実を合理的に割り切るウィルコックス家の中で、ただひとり魂や自然の声に耳を傾けるルースとマーガレットは、血のつながりを越えて深くわかりあった。死を前にして「ハワーズ_エンドはマーガレットに」という遺言を残して逝ったルース夫人。しかし遺言はもみ消された。その後、マーガレットは残された夫、ヘンリーと結婚しウィルコックス家へ、ヘレンは、ヘンリーの失策から失業したパスト氏と、同情のあまり一夜をともにしてしまい、シュレーゲル家は崩壊してしまう。階級や立場を超えて、人は愛しあうことができるのだろうか。",
+  "channelId": 60,
+  "duration": 8543.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "G",
+  "copyright": "（C）1991 MERCHANT IVORY PRODUCTIONS All Rights Reserved",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436669/as_436669.m3u8",
+  "vodStart": "2025-09-01T00:00:00.000+09:00",
+  "vodEnd": "2029-08-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436669/as_436669.m3u8",
+  "_playableUrl": "https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_436669/as_436669.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": true,
+    "schemes": "Widevine/PlayReady/FairPlay",
+    "widevineToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "playreadyToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "fairplayToken": "b5c4e79ce6e5401386376d0260b2a62d",
+    "expiry": "2028-01-13T02:00:00.000+09:00",
+    "licenseUrl": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d",
+    "licenseKey": "https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|"
+  }
+}

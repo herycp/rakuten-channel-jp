@@ -1,0 +1,32 @@
+{
+  "id": 592507,
+  "title": "全日本プロレス 2003サマーアクションシリーズ①",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e553388b-f58f-4abd-8b0b-25a8f057b1d2.jpg",
+  "description": "2003年7月6日後楽園ホール大会の模様と7月13日に大阪府立体育会館で行われた三冠ヘビー級挑戦者決定戦「武藤敬司vs川田利明」の試合をお届け！（出場者：小島聡、カズ・ハヤシ、土方隆司、嵐、荒谷望誉、ケンドー・カシン、奥村茂雄、本間朋晃）",
+  "channelId": 132,
+  "duration": 6300.0,
+  "genreId": 2,
+  "genreName": "スポーツ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 7020,
+  "seriesTitle": "GAORAプロレスミュージアム",
+  "seasonId": 7134,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140521/as_140521.m3u8",
+  "vodStart": "2023-01-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140521/as_140521.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140521/as_140521.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

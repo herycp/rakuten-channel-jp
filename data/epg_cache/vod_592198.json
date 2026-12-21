@@ -1,0 +1,32 @@
+{
+  "id": 592198,
+  "title": "#1",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/d3aa1ae1-7046-46a7-8160-d5f7be60fff1.jpg",
+  "description": "じゅんいちダビッドソン初の冠レギュラー番組がスタート！初めてのロケは、キャンプ銀座と呼ばれる山梨県・道志村へ。しかし、まさかの雨!?大自然のなか、まずは基地となるテント設営。そして、お昼のキャンプ飯を作ろうとした時、衝撃のミスが発覚！",
+  "channelId": 132,
+  "duration": 1380.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)下手キャン製作委員会",
+  "seriesId": 5624,
+  "seriesTitle": "じゅんいちダビッドソンの下手なキャンプでごめんなさい",
+  "seasonId": 5384,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140210/as_140210.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140210/as_140210.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140210/as_140210.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
