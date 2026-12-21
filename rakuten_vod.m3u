@@ -5706,6 +5706,9 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236964/as_236964.m3u8|R
 #EXTINF:-1 tvg-name="[12/21 02:44] Animal All Stars S1 Nature's Noise Makers" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/4291eb3f-41d7-46b8-8aa3-b65a83177641.jpg" group-title="VOD - キッズ",[12/21 02:44] Animal All Stars S1 Nature's Noise Makers
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237023/as_237023.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/21 04:26] My Drawing Anteater / Zebra / Whale / Stingray" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/9e6b1627-f9d9-4153-a2d4-35f144e64818.jpg" group-title="VOD - キッズ",[12/21 04:26] My Drawing Anteater / Zebra / Whale / Stingray
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237112/as_237112.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/13 23:55] 傲慢と偏見 第5話" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/RCADR/images/as_316980_resized_goumantohenken_05.jpg" group-title="VOD - アジアドラマ",[12/13 23:55] 傲慢と偏見 第5話
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -7595,6 +7598,20 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229937/as_229937.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/21 03:22] ギター抱えたひとり旅" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_229901_resized_117gita-wokakaetahitoritabi.jpg" group-title="VOD - 映画＆ドラマ１",[12/21 03:22] ギター抱えたひとり旅
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229901/as_229901.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/21 05:04] 燃える大陸" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/3f103373626e13b0/as_229938_resized_149_moerutairiku.jpg" group-title="VOD - 映画＆ドラマ１",[12/21 05:04] 燃える大陸
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229938/as_229938.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/13 22:51] セルビア・クライシス" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436486/images/as_436486_resized_serbia_crisis.jpg" group-title="VOD - 映画＆ドラマ２",[12/13 22:51] セルビア・クライシス
 #KODIPROP:inputstream=inputstream.adaptive
