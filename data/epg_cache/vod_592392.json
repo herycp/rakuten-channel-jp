@@ -1,0 +1,32 @@
+{
+  "id": 592392,
+  "title": "#1 南伊豆町 絶壁の岩礁～マルコス編",
+  "thumbnailUrl": "https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/8488e09f-f969-4502-b838-0c15a8dbc51f.jpg",
+  "description": "釣りYouTuberマルコスが岩礁で釣りをしている人達に釣果を聞きに行く。マルコスお手製の味噌汁をみんなにふるまって、テンション高めにみんなの釣り人生を聞きまくる‼",
+  "channelId": 132,
+  "duration": 1320.0,
+  "genreId": 6,
+  "genreName": "バラエティ",
+  "rating": "G",
+  "copyright": "(c)GAORA",
+  "seriesId": 6677,
+  "seriesTitle": "こんなところに釣り人",
+  "seasonId": 6725,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140404/as_140404.m3u8",
+  "vodStart": "2022-07-01T00:00:00.000+09:00",
+  "vodEnd": "2026-12-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140404/as_140404.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c44/hls/as_140404/as_140404.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

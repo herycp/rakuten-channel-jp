@@ -1662,13 +1662,7 @@
       "drm": null,
       "order": 107,
       "imasdkAdUnit": "synced/rchgg_wni",
-      "maintenances": [
-        {
-          "message": "ただいまの時間はメンテナンス中です。他チャンネルをお楽しみください。",
-          "start": "2026-12-23T02:00:00.000+09:00",
-          "end": "2026-12-23T02:30:00.000+09:00"
-        }
-      ],
+      "maintenances": null,
       "programs": [
         {
           "id": 13201528,
@@ -12398,7 +12392,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-22T23:30:20.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -12420,7 +12414,7 @@
           "seriesTitle": "カナン様はあくまでチョロい",
           "seasonId": 29543,
           "seasonTitle": "カナン様はあくまでチョロい",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T00:00:20.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -12464,7 +12458,7 @@
           "seriesTitle": "シンデレラ・シェフ 〜萌妻食神〜",
           "seasonId": 29423,
           "seasonTitle": "シンデレラ・シェフ 〜萌妻食神〜 シーズン3",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T00:55:20.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -19374,7 +19368,7 @@
           "seriesTitle": "にこにこ・ぷん NEO",
           "seasonId": 29052,
           "seasonTitle": "にこにこ・ぷん NEO",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T00:26:54.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -19528,7 +19522,7 @@
           "seriesTitle": "Animal All Stars",
           "seasonId": 11775,
           "seasonTitle": "Animal All Stars S1",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T02:50:17.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -22411,7 +22405,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T00:05:25.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -22433,7 +22427,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T02:14:50.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -34651,7 +34645,7 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T00:09:34.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -34695,7 +34689,7 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T02:55:50.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
@@ -34959,9 +34953,9 @@
           "seriesTitle": "エロキン",
           "seasonId": 25078,
           "seasonTitle": "エロキン",
-          "vodStatus": 1,
-          "vodStart": "2026-12-15T22:56:09.000+09:00",
-          "vodEnd": "2026-12-23T23:59:59.000+09:00",
+          "vodStatus": 2,
+          "vodStart": "2026-12-23T15:09:40.000+09:00",
+          "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null
         },
         {
@@ -35748,7 +35742,7 @@
           "seriesTitle": "キャットファイト",
           "seasonId": 11066,
           "seasonTitle": "キャットファイト",
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-22T23:43:36.000+09:00",
           "vodEnd": "2026-12-29T23:59:59.000+09:00",
           "schedules": null
@@ -37235,7 +37229,7 @@
           "seriesTitle": null,
           "seasonId": null,
           "seasonTitle": null,
-          "vodStatus": 2,
+          "vodStatus": 1,
           "vodStart": "2026-12-23T02:47:37.000+09:00",
           "vodEnd": "2026-12-30T23:59:59.000+09:00",
           "schedules": null

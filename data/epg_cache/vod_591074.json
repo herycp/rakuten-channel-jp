@@ -1,0 +1,32 @@
+{
+  "id": 591074,
+  "title": "#14 空腹との戦い",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/5fd91e05-30d6-4e12-b70e-4013d178a984.jpg",
+  "description": "何日も食べ物を口にしていない挑戦者らは心身を日に日に蝕まれる。極限状態に追い込まれ彼らの決断はだんだんと揺らいでいくが。",
+  "channelId": 131,
+  "duration": 2567.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2022 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 3355,
+  "seriesTitle": "ALONE 〜孤独のサバイバー〜",
+  "seasonId": 5447,
+  "seasonTitle": "S2",
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_67673/as_67673.m3u8",
+  "vodStart": "2022-03-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_67673/as_67673.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_67673/as_67673.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 565524,
+  "title": "妹の体温[R15+]",
+  "thumbnailUrl": "https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/056bbf0d-f877-4067-8fb5-9ca3c5330a12.jpg",
+  "description": "ノルウェー・オスロに住むシャルロッテは、一見充実した日々を送っていたが、自分に無関心な母親とアルコール依存症の父親との冷め切った家族関係に心を痛めていた。そんな時、シャルロッテは会ったことのない異父兄がオスロに引っ越してきたことを知り、家族への愛情を取り戻すために偶然を装い彼の家を訪ねる。しかし、再会を祝い交流を重ねるうち、普通の家族を知らない２人は徐々に引かれ合い体を重ねていってしまう……。",
+  "channelId": 122,
+  "duration": 6153.0,
+  "genreId": 7,
+  "genreName": "映画",
+  "rating": "R15+",
+  "copyright": "(C)2015 Maipo Film AS. All rights reserved.",
+  "seriesId": null,
+  "seriesTitle": null,
+  "seasonId": null,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_361240/as_361240.m3u8",
+  "vodStart": "2024-09-01T00:00:00.000+09:00",
+  "vodEnd": "2027-05-31T23:59:59.000+09:00",
+  "_vodUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_361240/as_361240.m3u8",
+  "_playableUrl": "https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_361240/as_361240.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}

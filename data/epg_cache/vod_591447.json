@@ -1,0 +1,32 @@
+{
+  "id": 591447,
+  "title": "#8 ギガント・シャーク",
+  "thumbnailUrl": "https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/5ffb0d4e-f9d5-4c07-8c95-57992b55db7a.jpg",
+  "description": "フォルス湾で挑むのは体長約5mの巨大ザメ。疲労困ぱいのメンバーは無事に捕獲できるのか？一方、現地では調査チームへの非難の声が高まる。",
+  "channelId": 131,
+  "duration": 2642.0,
+  "genreId": 9,
+  "genreName": "ドキュメンタリー／教養",
+  "rating": "G",
+  "copyright": "(C)2023 A&E Television Networks. All Rights Reserved.",
+  "seriesId": 10440,
+  "seriesTitle": "シャーク・ハンター 〜命知らずな奴ら〜",
+  "seasonId": 11107,
+  "seasonTitle": null,
+  "vodStatus": 1,
+  "vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_207709/as_207709.m3u8",
+  "vodStart": "2023-06-01T00:00:00.000+09:00",
+  "vodEnd": "2027-07-31T23:59:59.000+09:00",
+  "_vodUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_207709/as_207709.m3u8",
+  "_playableUrl": "https://d2wiv778n2cx6n.cloudfront.net/amg01287c6/hls/as_207709/as_207709.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+  "_drm": {
+    "has_drm": false,
+    "schemes": "",
+    "widevineToken": "",
+    "playreadyToken": "",
+    "fairplayToken": "",
+    "expiry": "",
+    "licenseUrl": "",
+    "licenseKey": ""
+  }
+}
