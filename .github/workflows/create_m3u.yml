@@ -14,6 +14,10 @@ on:
         description: "Mode grup VOD M3U: 'channel' (VOD - Nama Channel) atau 'vod' (satu grup)"
         required: false
         default: "channel"
+      epg_lang:
+        description: "Bahasa EPG default di x-tvg-url: 'ja', 'en', atau 'id'"
+        required: false
+        default: "en"
 
 permissions:
   contents: write
@@ -31,14 +35,32 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Restore Rakuten cache (programs)
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/epg_cache/programs_*.json.gz
+            data/epg_cache/vod_cache.json.gz
+          key: rakuten-m3u-restore-${{ github.run_id }}
+          restore-keys: |
+            rakuten-epg-cache-
+
       - name: Generate Live & VOD M3U playlists
         run: |
           TARGET_DATE="${{ inputs.date || '' }}"
           GROUP_MODE="${{ inputs.group_mode || 'channel' }}"
-          EPG_RAW_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/epg.xml.gz"
+          EPG_LANG="${{ inputs.epg_lang || 'en' }}"
+
+          case "$EPG_LANG" in
+            en) EPG_FILE="epg_en.xml.gz" ;;
+            id) EPG_FILE="epg_id.xml.gz" ;;
+            *)  EPG_FILE="epg.xml.gz" ;;
+          esac
+          EPG_RAW_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/${EPG_FILE}"
 
           LIVE_ARGS=(
             --cache-dir data/epg_cache
+            --translate-cache data/epg_cache/epg_translate_cache.json
             --epg-url "$EPG_RAW_URL"
             --out-m3u rakuten.m3u
           )

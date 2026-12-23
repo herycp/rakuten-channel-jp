@@ -1,4 +1,4 @@
-name: Rotate Rakuten H-7 to H+1 XMLTV EPG
+name: Rotate Rakuten H-7 to H+1 XMLTV EPG (JA/EN/ID)
 
 on:
   schedule:
@@ -14,6 +14,10 @@ on:
         description: "Jumlah worker paralel VOD (default: 16)"
         required: false
         default: "16"
+      max_translate:
+        description: "Batas maksimal API call Google Translate per run (default: 200)"
+        required: false
+        default: "200"
       no_vod_cache:
         description: "Abaikan cache VOD dan ambil ulang semua dari API? (true/false)"
         required: false
@@ -25,7 +29,7 @@ permissions:
 jobs:
   rotate-epg:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -35,21 +39,36 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate H-7 to H+1 XMLTV & Gzip in parallel
+      - name: Restore Rakuten cache (programs & vod bundle)
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/epg_cache/programs_*.json.gz
+            data/epg_cache/vod_cache.json.gz
+          key: rakuten-epg-cache-${{ github.run_id }}
+          restore-keys: |
+            rakuten-epg-cache-
+
+      - name: Generate H-7 to H+1 XMLTV & Gzip (JA, EN, ID) in parallel
         run: |
           ANCHOR="${{ inputs.anchor_date || '' }}"
           WORKERS="${{ inputs.workers || '16' }}"
+          MAX_TR="${{ inputs.max_translate || '200' }}"
           NO_CACHE="${{ inputs.no_vod_cache || 'false' }}"
 
           ARGS=(
             --past-days 7
             --future-days 1
+            --langs ja,en,id
             --schedule-workers 6
             --workers "$WORKERS"
             --timeout 15
             --retries 2
             --backoff 0.5
+            --max-translate "$MAX_TR"
             --cache-dir data/epg_cache
+            --translate-cache data/epg_cache/epg_translate_cache.json
+            --status-json data/epg_cache/translate_status.json
             --out-xml epg.xml
             --out-gz epg.xml.gz
           )
@@ -64,23 +83,33 @@ jobs:
 
           python scripts/generate_xmltv.py "${ARGS[@]}"
 
-          # Pastikan kedua file output benar-benar terbentuk sebelum tahap git add
+          # Pastikan seluruh file output terbentuk sebelum tahap git add
           test -s epg.xml
           test -s epg.xml.gz
-          ls -lh epg.xml epg.xml.gz
+          test -s epg_en.xml
+          test -s epg_en.xml.gz
+          test -s epg_id.xml
+          test -s epg_id.xml.gz
+          ls -lh epg*.xml epg*.xml.gz
 
-      - name: Commit and push rotated EPG
+      - name: Commit and push rotated EPG & translate cache
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          mkdir -p data/epg_cache
-          git add -A epg.xml epg.xml.gz data/epg_cache
+          # Hanya commit output XMLTV dan cache terjemahan (bukan programs/vod cache mentah)
+          git add -A epg.xml epg.xml.gz epg_en.xml epg_en.xml.gz epg_id.xml epg_id.xml.gz
+          if [ -f data/epg_cache/epg_translate_cache.json ]; then
+            git add -f data/epg_cache/epg_translate_cache.json
+          fi
+          if [ -f data/epg_cache/translate_status.json ]; then
+            git add -f data/epg_cache/translate_status.json
+          fi
 
           if git diff --staged --quiet; then
-            echo "Tidak ada perubahan pada EPG."
+            echo "Tidak ada perubahan pada EPG maupun cache terjemahan."
           else
-            git commit -m "chore: rotate H-7..H+1 Rakuten XMLTV EPG ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "chore: rotate H-7..H+1 Rakuten XMLTV EPG JA/EN/ID ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi
