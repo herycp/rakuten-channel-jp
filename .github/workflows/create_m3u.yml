@@ -91,11 +91,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -A rakuten.m3u rakuten_vod.m3u
+          if [ -f data/epg_cache/epg_translate_cache.json ]; then
+            git add -f data/epg_cache/epg_translate_cache.json
+          fi
 
           if git diff --staged --quiet; then
             echo "Tidak ada perubahan pada rakuten.m3u maupun rakuten_vod.m3u."
           else
             git commit -m "chore: daily update Rakuten Live & VOD M3U playlists at 04:00 WIB ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin "${{ github.ref_name }}"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
             git push
           fi

@@ -111,6 +111,6 @@ jobs:
             echo "Tidak ada perubahan pada EPG maupun cache terjemahan."
           else
             git commit -m "chore: rotate H-7..H+1 Rakuten XMLTV EPG JA/EN/ID ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin "${{ github.ref_name }}"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
             git push
           fi
