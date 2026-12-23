@@ -1,0 +1,55 @@
+{
+  "updated_at": "2026-12-23T14:05:33.914761+09:00",
+  "window": "2026-12-16..2026-12-24",
+  "channels": 58,
+  "unique_fingerprints": 7534,
+  "vod_matched": "2062/2062",
+  "deduplicate_output": false,
+  "languages": {
+    "en": {
+      "xml": "epg_en.xml",
+      "gz": "epg_en.xml.gz",
+      "xml_kb": 10636.0,
+      "gz_kb": 1642.4,
+      "slots_pre_dedup": 14691,
+      "slots_post_dedup": 14691,
+      "dedup_dropped": 0,
+      "lang": "en",
+      "unique_fingerprints": 7534,
+      "cache_hits": 0,
+      "newly_translated": 0,
+      "pending": 7534,
+      "done": 0,
+      "percent": 0.0,
+      "api_calls": 4,
+      "stopped_reason": "HTTP 429 berulang dari Google Translate"
+    },
+    "id": {
+      "xml": "epg_id.xml",
+      "gz": "epg_id.xml.gz",
+      "xml_kb": 10378.4,
+      "gz_kb": 1633.0,
+      "slots_pre_dedup": 14691,
+      "slots_post_dedup": 14691,
+      "dedup_dropped": 0,
+      "lang": "id",
+      "unique_fingerprints": 7534,
+      "cache_hits": 0,
+      "newly_translated": 0,
+      "pending": 7534,
+      "done": 0,
+      "percent": 0.0,
+      "api_calls": 0,
+      "stopped_reason": "HTTP 429 berulang dari Google Translate"
+    },
+    "ja": {
+      "xml": "epg.xml",
+      "gz": "epg.xml.gz",
+      "xml_kb": 10636.0,
+      "gz_kb": 1642.4,
+      "slots_pre_dedup": 14691,
+      "slots_post_dedup": 14691,
+      "dedup_dropped": 0
+    }
+  }
+}
