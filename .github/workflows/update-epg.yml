@@ -39,6 +39,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install requests (for VPNGate fetcher)
+        run: pip install --quiet requests
+
       - name: Restore Rakuten cache (programs & vod bundle)
         uses: actions/cache@v4
         with:
@@ -49,12 +52,77 @@ jobs:
           restore-keys: |
             rakuten-epg-cache-
 
+      - name: Check Translate API & connect VPNGate if blocked
+        id: vpn
+        run: |
+          echo "=== Langkah 1: Uji langsung Google Translate API ==="
+          if python scripts/check_translate.py; then
+            echo "can_translate=true" >> "$GITHUB_OUTPUT"
+            echo "vpn_active=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo "=== Langkah 2: API diblokir, ambil daftar server VPNGate JP ==="
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn
+
+          OVPN_DIR=ovpn OVPN_TOP_N=3 python scripts/get_vpngate_ovpn.py
+
+          CONNECTED=false
+          for cfg in ovpn/jp*.ovpn; do
+            [ -f "$cfg" ] || continue
+            echo "--- Mencoba koneksi OpenVPN: $cfg ---"
+            sudo killall openvpn 2>/dev/null || true
+            sleep 1
+
+            sudo openvpn \
+              --config "$cfg" \
+              --daemon \
+              --log /tmp/openvpn.log \
+              --writepid /tmp/openvpn.pid \
+              --data-ciphers AES-256-GCM:AES-128-GCM:AES-128-CBC \
+              --data-ciphers-fallback AES-128-CBC \
+              --connect-retry 2 \
+              --connect-retry-max 2
+
+            # Tunggu interface tun0 naik maksimal 15 detik
+            for i in $(seq 1 15); do
+              if ip a show tun0 >/dev/null 2>&1; then
+                echo "tun0 aktif dalam ${i}s"
+                break
+              fi
+              sleep 1
+            done
+
+            if ip a show tun0 >/dev/null 2>&1; then
+              if python scripts/check_translate.py; then
+                echo "[SUCCESS] API bisa diakses melalui $cfg"
+                CONNECTED=true
+                break
+              fi
+            fi
+
+            echo "[WARN] Gagal melalui $cfg, mencoba server berikutnya..."
+            sudo killall openvpn 2>/dev/null || true
+            sleep 1
+          done
+
+          if [ "$CONNECTED" = "true" ]; then
+            echo "can_translate=true" >> "$GITHUB_OUTPUT"
+            echo "vpn_active=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "[WARN] Semua server VPNGate gagal melewati tes API. Lanjut tanpa API translate (pakai cache)."
+            echo "can_translate=false" >> "$GITHUB_OUTPUT"
+            echo "vpn_active=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Generate H-7 to H+1 XMLTV & Gzip (JA, EN, ID) in parallel
         run: |
           ANCHOR="${{ inputs.anchor_date || '' }}"
           WORKERS="${{ inputs.workers || '16' }}"
           MAX_TR="${{ inputs.max_translate || '80' }}"
           NO_CACHE="${{ inputs.no_vod_cache || 'false' }}"
+          CAN_TR="${{ steps.vpn.outputs.can_translate }}"
 
           ARGS=(
             --past-days 7
@@ -83,9 +151,12 @@ jobs:
             ARGS+=(--no-vod-cache)
           fi
 
+          if [ "$CAN_TR" != "true" ]; then
+            ARGS+=(--no-translate)
+          fi
+
           python scripts/generate_xmltv.py "${ARGS[@]}"
 
-          # Pastikan seluruh file output terbentuk sebelum tahap git add
           test -s epg.xml
           test -s epg.xml.gz
           test -s epg_en.xml
@@ -93,6 +164,12 @@ jobs:
           test -s epg_id.xml
           test -s epg_id.xml.gz
           ls -lh epg*.xml epg*.xml.gz
+
+      - name: Disconnect VPNGate (if active)
+        if: always() && steps.vpn.outputs.vpn_active == 'true'
+        run: |
+          sudo killall openvpn 2>/dev/null || true
+          sleep 2
 
       - name: Commit and push rotated EPG & translate cache
         run: |
