@@ -1,0 +1,4 @@
+data/epg_cache/programs_*.json
+data/epg_cache/programs_*.json.gz
+data/epg_cache/vod_*.json
+data/epg_cache/vod_cache.json.gz

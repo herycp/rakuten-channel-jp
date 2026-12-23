@@ -6,6 +6,13 @@ import os
 import re
 import urllib.parse
 
+from translator import (
+    EpgTranslator,
+    load_name_map_file,
+    resolve_channel_name,
+    resolve_group_name,
+)
+
 JST = timezone(timedelta(hours=9))
 
 DEFAULT_USER_AGENT = (
@@ -138,7 +145,14 @@ def sort_channels(channels: list[dict]) -> list[dict]:
     return sorted(channels, key=key_fn)
 
 
-def build_m3u(payload: dict, epg_url: str = "") -> tuple[str, int, int]:
+def build_m3u(
+    payload: dict,
+    epg_url: str = "",
+    translator: EpgTranslator | None = None,
+    channel_overrides: dict[str, str] | None = None,
+    group_overrides: dict[str, str] | None = None,
+    bilingual_names: bool = True,
+) -> tuple[str, int, int]:
     data = payload.get("data")
     if not isinstance(data, list):
         raise ValueError("Struktur JSON tidak valid: field 'data' bukan list.")
@@ -171,8 +185,25 @@ def build_m3u(payload: dict, epg_url: str = "") -> tuple[str, int, int]:
         if ch_id:
             seen_ids.add(ch_id)
 
-        title = clean_text(ch.get("title")) or ch_id or "Unknown Channel"
-        group_title = clean_text(ch.get("genreName")) or "Rakuten Channel"
+        raw_title = clean_text(ch.get("title")) or ch_id or "Unknown Channel"
+        raw_group = clean_text(ch.get("genreName")) or "Rakuten Channel"
+
+        # Format fleksibel: "Nama versi Inggris (Nama asli)"
+        title = resolve_channel_name(
+            original_title=raw_title,
+            channel_id=ch_id,
+            channel_overrides=channel_overrides,
+            translator=translator,
+            bilingual=bilingual_names,
+        )
+        group_title = resolve_group_name(
+            original_group=raw_group,
+            group_overrides=group_overrides,
+            translator=translator,
+            bilingual=bilingual_names,
+            fallback="Rakuten Channel",
+        )
+
         logo_url = pick_url(ch, ["thumbnailUrl", "altThumbnailUrl"])
         manifest_url = pick_url(ch, ["manifestUrl", "streamUrl", "url"])
         stream_line = build_stream_url(manifest_url)
@@ -204,16 +235,40 @@ def build_m3u(payload: dict, epg_url: str = "") -> tuple[str, int, int]:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate M3U playlist with DRM support from cached EPG JSON")
+    parser = argparse.ArgumentParser(description="Generate M3U playlist with DRM & bilingual channel/group names")
     parser.add_argument("--date", default="", help="Tanggal YYYY-MM-DD (default: hari ini JST)")
     parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori cache JSON harian")
     parser.add_argument("--epg-url", default="", help="URL EPG XML/GZ opsional untuk x-tvg-url")
     parser.add_argument("--out-m3u", default="rakuten.m3u", help="Path output file M3U")
+    parser.add_argument("--name-map", default="", help="Path JSON override manual channel/group (opsional)")
+    parser.add_argument("--translate-cache", default="", help="Path cache terjemahan JSON (default: <cache-dir>/epg_translate_cache.json)")
+    parser.add_argument("--translate-delay", type=float, default=0.15, help="Jeda detik antar request Google Translate")
+    parser.add_argument("--no-auto-translate", action="store_true", help="Gunakan hanya override & cache tanpa memanggil API")
+    parser.add_argument("--no-rename", action="store_true", help="Biarkan nama channel & group asli tanpa format dwibahasa")
     args = parser.parse_args()
 
     target_date = args.date.strip() if args.date.strip() else datetime.now(JST).date().isoformat()
     payload = load_cached_programs(cache_dir=args.cache_dir, date_str=target_date)
-    m3u_content, ch_count, drm_count = build_m3u(payload, epg_url=args.epg_url.strip())
+
+    translate_cache = args.translate_cache.strip() or os.path.join(args.cache_dir, "epg_translate_cache.json")
+    channel_overrides, group_overrides = load_name_map_file(args.name_map.strip())
+    translator = EpgTranslator(
+        cache_path=translate_cache,
+        delay_sec=args.translate_delay,
+        enabled=(not args.no_auto_translate) and (not args.no_rename),
+    )
+
+    try:
+        m3u_content, ch_count, drm_count = build_m3u(
+            payload,
+            epg_url=args.epg_url.strip(),
+            translator=translator,
+            channel_overrides=channel_overrides,
+            group_overrides=group_overrides,
+            bilingual_names=not args.no_rename,
+        )
+    finally:
+        translator.save_cache(force=True)
 
     out_dir = os.path.dirname(args.out_m3u)
     if out_dir:

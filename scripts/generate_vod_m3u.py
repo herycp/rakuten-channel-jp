@@ -1,6 +1,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
+import gzip
 import html
 import json
 import os
@@ -55,6 +56,20 @@ def parse_iso_dt(iso_str: str) -> datetime | None:
 def get_window_dates(anchor_str: str = "", past_days: int = 7, future_days: int = 1) -> list[date]:
     anchor = date.fromisoformat(anchor_str.strip()) if anchor_str else datetime.now(JST).date()
     return [anchor + timedelta(days=offset) for offset in range(-abs(past_days), abs(future_days) + 1)]
+
+
+def load_day_payload(cache_dir: str, day_str: str) -> dict | None:
+    gz_file = os.path.join(cache_dir, f"programs_{day_str}.json.gz")
+    if os.path.isfile(gz_file):
+        with gzip.open(gz_file, "rt", encoding="utf-8") as f:
+            return json.load(f)
+
+    raw_file = os.path.join(cache_dir, f"programs_{day_str}.json")
+    if os.path.isfile(raw_file):
+        with open(raw_file, "r", encoding="utf-8") as f:
+            return json.load(f)
+
+    return None
 
 
 def build_stream_url(vod_url: str) -> str:
@@ -212,7 +227,7 @@ def main():
     parser.add_argument("--anchor-date", default="", help="Tanggal acuan YYYY-MM-DD (default: hari ini JST)")
     parser.add_argument("--past-days", type=int, default=7, help="Hari ke belakang (default: 7 -> H-7)")
     parser.add_argument("--future-days", type=int, default=1, help="Hari ke depan (default: 1 -> H+1)")
-    parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori file programs_YYYY-MM-DD.json")
+    parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori file programs_YYYY-MM-DD.json.gz/.json")
     parser.add_argument("--platform", default="WEB", help="Platform API (default: WEB)")
     parser.add_argument("--workers", type=int, default=16, help="Worker paralel panggil API VOD (default: 16)")
     parser.add_argument("--timeout", type=float, default=15.0, help="Timeout HTTP detik (default: 15.0)")
@@ -230,14 +245,11 @@ def main():
     files_read = 0
 
     for day in window_dates:
-        day_file = os.path.join(args.cache_dir, f"programs_{day.isoformat()}.json")
-        if not os.path.isfile(day_file):
+        payload = load_day_payload(args.cache_dir, day.isoformat())
+        if not payload:
             continue
 
         files_read += 1
-        with open(day_file, "r", encoding="utf-8") as f:
-            payload = json.load(f)
-
         for ch in payload.get("data") or []:
             if not isinstance(ch, dict):
                 continue
@@ -326,9 +338,7 @@ def main():
 
     sorted_programs = sorted(vod_programs, key=sort_key)
 
-    # Header M3U murni tanpa x-tvg-url (tanpa EPG)
     lines: list[str] = ["#EXTM3U"]
-
     written_count = 0
     drm_count = 0
 
@@ -344,7 +354,6 @@ def main():
         group_title = "Rakuten VOD" if args.group_mode == "vod" else f"VOD - {ch_name}"
         logo = pick_url(vod_data, ["thumbnailUrl", "posterUrl"], fallback=item["logo"])
 
-        # Tanpa tvg-id agar tidak terikat dengan EPG
         extinf = [
             "#EXTINF:-1",
             f'tvg-name="{escape_attr(display_title)}"',
