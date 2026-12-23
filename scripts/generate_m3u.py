@@ -1,5 +1,6 @@
 import argparse
 from datetime import datetime, timedelta, timezone
+import gzip
 import html
 import json
 import os
@@ -46,13 +47,19 @@ def pick_url(item: dict, keys: list[str]) -> str:
 
 
 def load_cached_programs(cache_dir: str, date_str: str) -> dict:
-    cache_file = os.path.join(cache_dir, f"programs_{date_str}.json")
-    if not os.path.isfile(cache_file):
-        raise FileNotFoundError(
-            f"File cache tidak ditemukan: {cache_file}. Jalankan script generate EPG terlebih dahulu."
-        )
-    with open(cache_file, "r", encoding="utf-8") as f:
-        return json.load(f)
+    gz_file = os.path.join(cache_dir, f"programs_{date_str}.json.gz")
+    if os.path.isfile(gz_file):
+        with gzip.open(gz_file, "rt", encoding="utf-8") as f:
+            return json.load(f)
+
+    raw_file = os.path.join(cache_dir, f"programs_{date_str}.json")
+    if os.path.isfile(raw_file):
+        with open(raw_file, "r", encoding="utf-8") as f:
+            return json.load(f)
+
+    raise FileNotFoundError(
+        f"File cache tidak ditemukan: {gz_file} atau {raw_file}. Jalankan script generate EPG terlebih dahulu."
+    )
 
 
 def build_stream_url(
@@ -188,7 +195,6 @@ def build_m3u(
         raw_title = clean_text(ch.get("title")) or ch_id or "Unknown Channel"
         raw_group = clean_text(ch.get("genreName")) or "Rakuten Channel"
 
-        # Format fleksibel: "Nama versi Inggris (Nama asli)"
         title = resolve_channel_name(
             original_title=raw_title,
             channel_id=ch_id,
@@ -237,12 +243,12 @@ def build_m3u(
 def main():
     parser = argparse.ArgumentParser(description="Generate M3U playlist with DRM & bilingual channel/group names")
     parser.add_argument("--date", default="", help="Tanggal YYYY-MM-DD (default: hari ini JST)")
-    parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori cache JSON harian")
+    parser.add_argument("--cache-dir", default="data/epg_cache", help="Direktori cache JSON/GZ harian")
     parser.add_argument("--epg-url", default="", help="URL EPG XML/GZ opsional untuk x-tvg-url")
     parser.add_argument("--out-m3u", default="rakuten.m3u", help="Path output file M3U")
     parser.add_argument("--name-map", default="", help="Path JSON override manual channel/group (opsional)")
-    parser.add_argument("--translate-cache", default="", help="Path cache terjemahan JSON (default: <cache-dir>/epg_translate_cache.json)")
-    parser.add_argument("--translate-delay", type=float, default=0.15, help="Jeda detik antar request Google Translate")
+    parser.add_argument("--translate-cache", default="", help="Path cache terjemahan JSON")
+    parser.add_argument("--translate-delay", type=float, default=1.0, help="Jeda detik antar request Google Translate")
     parser.add_argument("--no-auto-translate", action="store_true", help="Gunakan hanya override & cache tanpa memanggil API")
     parser.add_argument("--no-rename", action="store_true", help="Biarkan nama channel & group asli tanpa format dwibahasa")
     args = parser.parse_args()
