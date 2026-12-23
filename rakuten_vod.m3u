@@ -560,13 +560,6 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_440442/as_440442.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/16 00:55] シンデレラ・シェフ 〜萌妻食神〜 シーズン2 第2話 対決！陸小天" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_440443/images/as_440443_resized_cinderella_chef_S2_KV.jpg" group-title="VOD - アニメ",[12/16 00:55] シンデレラ・シェフ 〜萌妻食神〜 シーズン2 第2話 対決！陸小天
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_440443/as_440443.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/16 01:30] 【てつりょー！】てつりょー会活動日誌 Vol.2 秩父鉄道 長瀞駅編" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_450130/images/tetsuryo_vol2_1788774802404.jpg" group-title="VOD - アニメ",[12/16 01:30] 【てつりょー！】てつりょー会活動日誌 Vol.2 秩父鉄道 長瀞駅編
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -615,27 +608,6 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_412134/as_412134.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 08:00] 8P channel 14 第3回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_441987/images/resized_8P_channel_S14_03.jpg" group-title="VOD - アニメ",[12/16 08:00] 8P channel 14 第3回
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441987/as_441987.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 08:35] 8P channel 14 第4回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_441988/images/resized_8P_channel_S14_04.jpg" group-title="VOD - アニメ",[12/16 08:35] 8P channel 14 第4回
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_441988/as_441988.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 13:30] ちょうみりょうぱーてぃー しーずん2 第11食目 1周年記念 後編" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/d524e4218f5ba83f/as_402595_resized_chomipa_season2_11.jpg" group-title="VOD - アニメ",[12/16 13:30] ちょうみりょうぱーてぃー しーずん2 第11食目 1周年記念 後編
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_402595/as_402595.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/16 14:10] ちょうみりょうぱーてぃー しーずん2 第12食目 1周年記念イベント ダイジェスト" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/8e726f3fbd5590fc/as_402596_resized_chomipa_season2_12.jpg" group-title="VOD - アニメ",[12/16 14:10] ちょうみりょうぱーてぃー しーずん2 第12食目 1周年記念イベント ダイジェスト
 #KODIPROP:inputstream=inputstream.adaptive
@@ -1834,12 +1806,47 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_411881/as_411881.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/23 08:00] 8P channel 15 第5回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_442001/images/resized_8P_channel_S15_05.jpg" group-title="VOD - アニメ",[12/23 08:00] 8P channel 15 第5回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_442001/as_442001.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 08:40] 8P channel 15 第6回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_442002/images/resized_8P_channel_S15_06.jpg" group-title="VOD - アニメ",[12/23 08:40] 8P channel 15 第6回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_442002/as_442002.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 12:00] 違国日記 第12話 見つける" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_442097/images/resized_ikokunikki_12.jpg" group-title="VOD - アニメ",[12/23 12:00] 違国日記 第12話 見つける
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_442097/as_442097.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 12:30] 違国日記 第13話 朝（あした）が来る" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_442140/images/resized_ikokunikki_13.jpg" group-title="VOD - アニメ",[12/23 12:30] 違国日記 第13話 朝（あした）が来る
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_442140/as_442140.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/23 13:30] ちょうみりょうぱーてぃー しーずん4 第1食目 4コマ回" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/80bc715e23d0a335/as_402609_resized_chomipa_season4_01.jpg" group-title="VOD - アニメ",[12/23 13:30] ちょうみりょうぱーてぃー しーずん4 第1食目 4コマ回
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_402609/as_402609.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 14:05] ちょうみりょうぱーてぃー しーずん4 第2食目 焼きそば回" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/ede31b9991ddd488/as_402610_resized_chomipa_season4_02.jpg" group-title="VOD - アニメ",[12/23 14:05] ちょうみりょうぱーてぃー しーずん4 第2食目 焼きそば回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_402610/as_402610.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/23 15:30] VS騎士ラムネ＆40 炎 第19話 勇者様は3歳児!?" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c28/hls-drm/as_422381/images/as_422381_resized_VSkishiramune_40_honoo_19.jpg" group-title="VOD - アニメ",[12/23 15:30] VS騎士ラムネ＆40 炎 第19話 勇者様は3歳児!?
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3486,6 +3493,12 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg0128
 
 #EXTINF:-1 tvg-name="[12/23 09:30] バンパイヤ 第26話 亡びゆく悪魔" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_281081_resized_vampire_26.jpg" group-title="VOD - 手塚プロダクションTV",[12/23 09:30] バンパイヤ 第26話 亡びゆく悪魔
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_281081/as_281081.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 10:00] ブラック・ジャックFINAL＜OVA＞ 第1話 おとずれた思い出" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270423_resized_BJOVAFINAL_KARTE11.jpg" group-title="VOD - 手塚プロダクションTV",[12/23 10:00] ブラック・ジャックFINAL＜OVA＞ 第1話 おとずれた思い出
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270423/as_270423.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 11:00] ブラック・ジャックFINAL＜OVA＞ 第2話 美しき報復者" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270424_resized_BJOVAFINAL_KARTE12.jpg" group-title="VOD - 手塚プロダクションTV",[12/23 11:00] ブラック・ジャックFINAL＜OVA＞ 第2話 美しき報復者
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270424/as_270424.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/23 11:55] 三つ目がとおる 第9話 三つ岩山の秘密" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270280_resized_mitsume09.jpg" group-title="VOD - 手塚プロダクションTV",[12/23 11:55] 三つ目がとおる 第9話 三つ岩山の秘密
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270280/as_270280.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -5321,12 +5334,6 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240511/as_240511.m3u8|R
 #EXTINF:-1 tvg-name="[12/16 02:45] Animal All Stars S1 Supersize" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8c3fb164-9515-493a-89ff-cf6939b4501c.jpg" group-title="VOD - キッズ",[12/16 02:45] Animal All Stars S1 Supersize
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237020/as_237020.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/16 03:25] Lubinho vol.2" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e6cb6158-683a-4b97-9929-5071963d41b7.jpg" group-title="VOD - キッズ",[12/16 03:25] Lubinho vol.2
-https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240525/as_240525.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 03:51] Jelly Jamm S1 Promises, Promises" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/8e15ecff-9c57-47e2-898f-f87cd6a9fdbf.jpg" group-title="VOD - キッズ",[12/16 03:51] Jelly Jamm S1 Promises, Promises
-https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236944/as_236944.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/16 05:13] Jelly Jamm S2 Grandpa Dodo" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/ac6f799c-8075-44a0-acb7-80e8e0931b6a.jpg" group-title="VOD - キッズ",[12/16 05:13] Jelly Jamm S2 Grandpa Dodo
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236994/as_236994.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
@@ -5344,12 +5351,6 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236961/as_236961.m3u8|R
 
 #EXTINF:-1 tvg-name="[12/16 08:17] Flash vol.2" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/4100564b-ef93-4fa0-a03a-74bf3236f9be.jpg" group-title="VOD - キッズ",[12/16 08:17] Flash vol.2
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240517/as_240517.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 12:18] Panda's Cave of Dreams Good Deed is its own Reward" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/c4d39e52-5aa1-4573-95af-5c04c8cff7e5.jpg" group-title="VOD - キッズ",[12/16 12:18] Panda's Cave of Dreams Good Deed is its own Reward
-https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237132/as_237132.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 13:23] Kooki's Crafty Show Play it for me Kooki" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0ed8b758-e4b5-4de8-b88e-c8bb5e26f32c.jpg" group-title="VOD - キッズ",[12/16 13:23] Kooki's Crafty Show Play it for me Kooki
-https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240538/as_240538.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/16 14:16] Animal All Stars S1 Extraordinary Ears" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/7cafb61d-1a5f-47f6-a392-6da8d64a91de.jpg" group-title="VOD - キッズ",[12/16 14:16] Animal All Stars S1 Extraordinary Ears
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237069/as_237069.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -5746,6 +5747,30 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237074/as_237074.m3u8|R
 
 #EXTINF:-1 tvg-name="[12/23 06:57] Jelly Jamm S1 Jammbo's Rhythm" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/9d284a18-e7fb-46a6-857b-f59505ca1203.jpg" group-title="VOD - キッズ",[12/23 06:57] Jelly Jamm S1 Jammbo's Rhythm
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236992/as_236992.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 08:14] Jelly Jamm S1 Bello Sound Detective" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/57825067-e585-4b44-8f5e-229f4f988c38.jpg" group-title="VOD - キッズ",[12/23 08:14] Jelly Jamm S1 Bello Sound Detective
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236955/as_236955.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 09:04] Panda's Cave of Dreams Mind Your Manners" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/9a819031-e07f-422b-9406-ed0a74bdd847.jpg" group-title="VOD - キッズ",[12/23 09:04] Panda's Cave of Dreams Mind Your Manners
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237123/as_237123.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 10:09] Jelly Jamm S1 Super speed" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/0e3290b0-3e69-4914-9161-4bf439eff12c.jpg" group-title="VOD - キッズ",[12/23 10:09] Jelly Jamm S1 Super speed
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236989/as_236989.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 11:18] にこにこ・ぷん NEO 第16話 がまんがまん" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/57fd774b-558e-45a4-87ad-2c797fee8b5d.jpg" group-title="VOD - キッズ",[12/23 11:18] にこにこ・ぷん NEO 第16話 がまんがまん
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_440665/as_440665.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 12:35] Kooki's Crafty Show Let Down Your Drawbridge" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/26ff69e4-606d-4bb8-afd3-0a919e7fd37f.jpg" group-title="VOD - キッズ",[12/23 12:35] Kooki's Crafty Show Let Down Your Drawbridge
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240549/as_240549.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 12:47] Jelly Jamm S2 Princess Smile" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/2ee9aba1-4f80-4073-87fc-22363d08bd2d.jpg" group-title="VOD - キッズ",[12/23 12:47] Jelly Jamm S2 Princess Smile
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237007/as_237007.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 14:17] Animal All Stars S1 Terrific Teeth" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/97d223da-2b06-4098-89b1-32e00268b3b9.jpg" group-title="VOD - キッズ",[12/23 14:17] Animal All Stars S1 Terrific Teeth
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237051/as_237051.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 14:28] Lubinho vol.2" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e6cb6158-683a-4b97-9929-5071963d41b7.jpg" group-title="VOD - キッズ",[12/23 14:28] Lubinho vol.2
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240525/as_240525.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/15 23:35] 大胆な彼女 第100話" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/RCADR/images/as_330065_resized_daitannakanojo_100.jpg" group-title="VOD - アジアドラマ",[12/15 23:35] 大胆な彼女 第100話
 #KODIPROP:inputstream=inputstream.adaptive
@@ -7203,68 +7228,12 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c20-amgplt0018-default-amg01287-avod-AsianDrama-avod-hls-drm-avod/as_421437/as_421437.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/15 22:50] 川上哲治物語 背番号16" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c17/hls-drm/as_436698/images/as_436698_resized_349_kawakami.jpg" group-title="VOD - 映画＆ドラマ１",[12/15 22:50] 川上哲治物語 背番号16
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436698/as_436698.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 00:25] 愛と死のかたみ" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/5fbc418bc3e4feea/as_230056_resized_251_aitoshinokatami.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 00:25] 愛と死のかたみ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230056/as_230056.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 02:25] 非行少女" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/91b943df7a1d05ee/as_229814_029hikoshojo.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 02:25] 非行少女
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229814/as_229814.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 04:37] 姿なき追跡者" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_230068_resized_262_sugatanakitsuisekishya.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 04:37] 姿なき追跡者
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230068/as_230068.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 06:12] 若い港" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/6e3d635b76426d38/as_230025_resized_232_wakaiminato.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 06:12] 若い港
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230025/as_230025.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 08:04] 野良猫ロック マシン・アニマル" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c17/hls-drm/as_436704/images/as_436704_resized_355_noranekorock4.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 08:04] 野良猫ロック マシン・アニマル
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436704/as_436704.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/16 09:40] 二人の世界" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/40fa4fd2e0616610/as_229789_004futarinosekai.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 09:40] 二人の世界
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229789/as_229789.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 11:26] 大空に乾杯" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_230063_resized_257_oozoranikanpai.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 11:26] 大空に乾杯
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230063/as_230063.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 13:21] 女番長 野良猫ロック" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c17/hls-drm/as_436701/images/as_436701_resized_352_noranekorock.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 13:21] 女番長 野良猫ロック
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436701/as_436701.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/16 14:56] ノサップの銃" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_230066_resized_260_nosattpunogan.jpg" group-title="VOD - 映画＆ドラマ１",[12/16 14:56] ノサップの銃
 #KODIPROP:inputstream=inputstream.adaptive
@@ -7811,6 +7780,20 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229807/as_229807.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 08:10] ハレンチ学園" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c17/hls-drm/as_436708/images/as_436708_resized_359_harenchigakuen.jpg" group-title="VOD - 映画＆ドラマ１",[12/23 08:10] ハレンチ学園
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436708/as_436708.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 09:46] 学生野郎と娘たち" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_230046_resized_241_gakuseiyaroutomusumetachi.jpg" group-title="VOD - 映画＆ドラマ１",[12/23 09:46] 学生野郎と娘たち
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230046/as_230046.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/15 22:13] 人狼ゲーム マッドランド[PG12]" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_434747/images/as_434747_resized_jinrougame_madland.jpg" group-title="VOD - 映画＆ドラマ２",[12/15 22:13] 人狼ゲーム マッドランド[PG12]
 #KODIPROP:inputstream=inputstream.adaptive
@@ -9015,191 +8998,101 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c62/hls/as_138515/as_138515.m3u8|R
 #EXTINF:-1 tvg-name="[12/23 10:11] 第2回琵琶湖艇王 準決勝" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/70cb05f2-ecc3-4422-ae50-e394c59afc1a.jpg" group-title="VOD - 釣り",[12/23 10:11] 第2回琵琶湖艇王 準決勝
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c62/hls/as_138503/as_138503.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/15 23:03] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第二局 其の三" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_441121/images/as_441121_kv_black.jpg" group-title="VOD - 将棋",[12/15 23:03] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第二局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441121/as_441121.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/16 00:59] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第三局 其の二" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/bf058600-8f95-47fd-92de-d579891314fc.jpg" group-title="VOD - 将棋",[12/16 00:59] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第三局 其の二
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_450443/as_450443.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/16 02:14] 【第7期叡王戦段位別予選】名勝負！振り返り解説 渡辺大夢六段 vs. 本田奎五段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_149232.jpg" group-title="VOD - 将棋",[12/16 02:14] 【第7期叡王戦段位別予選】名勝負！振り返り解説 渡辺大夢六段 vs. 本田奎五段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149232/as_149232.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 02:42] 【第7期叡王戦段位別予選】名勝負！振り返り解説 出口若武五段 vs. 黒田尭之五段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92523.jpg" group-title="VOD - 将棋",[12/16 02:42] 【第7期叡王戦段位別予選】名勝負！振り返り解説 出口若武五段 vs. 黒田尭之五段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92523/as_92523.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 03:22] 【第7期叡王戦段位別予選】名勝負！振り返り解説 折田翔吾四段 vs. 冨田誠也四段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92524.jpg" group-title="VOD - 将棋",[12/16 03:22] 【第7期叡王戦段位別予選】名勝負！振り返り解説 折田翔吾四段 vs. 冨田誠也四段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92524/as_92524.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 03:56] 【第1期ヒューリック杯白玲戦七番勝負】振り返り解説 第1局 西山女流三冠vs.渡部女流三段" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81348.jpg" group-title="VOD - 将棋",[12/16 03:56] 【第1期ヒューリック杯白玲戦七番勝負】振り返り解説 第1局 西山女流三冠vs.渡部女流三段
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81348/as_81348.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 04:34] 【第1期ヒューリック杯白玲戦七番勝負】振り返り解説 第2局 西山女流三冠vs.渡部女流三段" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81349.jpg" group-title="VOD - 将棋",[12/16 04:34] 【第1期ヒューリック杯白玲戦七番勝負】振り返り解説 第2局 西山女流三冠vs.渡部女流三段
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81349/as_81349.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 05:13] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 中倉女流二段 vs. 山口女流2級戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92526.jpg" group-title="VOD - 将棋",[12/16 05:13] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 中倉女流二段 vs. 山口女流2級戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92526/as_92526.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 05:40] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 甲斐女流五段 vs. 伊藤女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92527.jpg" group-title="VOD - 将棋",[12/16 05:40] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 甲斐女流五段 vs. 伊藤女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92527/as_92527.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 06:07] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 上田初美女流四段 vs.頼本奈菜女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_100628.jpg" group-title="VOD - 将棋",[12/16 06:07] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 上田初美女流四段 vs.頼本奈菜女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_100628/as_100628.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 06:42] 【第7期叡王戦段位別予選】名勝負！振り返り解説 平藤眞吾七段 vs. 村田智弘七段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92534.jpg" group-title="VOD - 将棋",[12/16 06:42] 【第7期叡王戦段位別予選】名勝負！振り返り解説 平藤眞吾七段 vs. 村田智弘七段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92534/as_92534.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 07:10] 【第1期ヒューリック杯女流順位戦】名勝負！振り返り解説 西山女流三冠 vs. 加藤女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81346.jpg" group-title="VOD - 将棋",[12/16 07:10] 【第1期ヒューリック杯女流順位戦】名勝負！振り返り解説 西山女流三冠 vs. 加藤女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81346/as_81346.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 07:48] 【第1期ヒューリック杯女流順位戦】名勝負！振り返り解説 里見女流四冠 vs. 渡部女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81347.jpg" group-title="VOD - 将棋",[12/16 07:48] 【第1期ヒューリック杯女流順位戦】名勝負！振り返り解説 里見女流四冠 vs. 渡部女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81347/as_81347.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 08:27] 【第7期叡王戦段位別予選】名勝負！振り返り解説 伊藤真吾六段 vs. 増田康宏六段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92525.jpg" group-title="VOD - 将棋",[12/16 08:27] 【第7期叡王戦段位別予選】名勝負！振り返り解説 伊藤真吾六段 vs. 増田康宏六段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92525/as_92525.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 09:02] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 里見女流四冠 vs. 山根女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92530.jpg" group-title="VOD - 将棋",[12/16 09:02] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 里見女流四冠 vs. 山根女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92530/as_92530.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 10:24] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 千葉女流四段 vs.小高女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81365.jpg" group-title="VOD - 将棋",[12/16 10:24] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 千葉女流四段 vs.小高女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81365/as_81365.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 10:55] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 加藤桃子清麗 vs.中井広恵女流六段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81366.jpg" group-title="VOD - 将棋",[12/16 10:55] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 加藤桃子清麗 vs.中井広恵女流六段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81366/as_81366.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 11:24] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 貞升南女流二段 vs.内山あや女流2級戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_100625.jpg" group-title="VOD - 将棋",[12/16 11:24] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 貞升南女流二段 vs.内山あや女流2級戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_100625/as_100625.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 11:55] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の一" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_441264/images/as_441264_kv_black.jpg" group-title="VOD - 将棋",[12/16 11:55] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441264/as_441264.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 14:55] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の二" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_441265/images/as_441265_kv_black.jpg" group-title="VOD - 将棋",[12/16 14:55] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441265/as_441265.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 17:49] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の三" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_441266/images/as_441266_kv_black.jpg" group-title="VOD - 将棋",[12/16 17:49] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441266/as_441266.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 00:13] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の一" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_442882/images/as_442882_2604_mynavi.jpg" group-title="VOD - 将棋",[12/17 00:13] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_442882/as_442882.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 02:47] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の二" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_442883/images/as_442883_2604_mynavi.jpg" group-title="VOD - 将棋",[12/17 02:47] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_442883/as_442883.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 06:03] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の三" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_442884/images/as_442884_2604_mynavi.jpg" group-title="VOD - 将棋",[12/17 06:03] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_442884/as_442884.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 08:52] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 甲斐智美女流五段 vs.藤井奈々女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_100627.jpg" group-title="VOD - 将棋",[12/17 08:52] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 甲斐智美女流五段 vs.藤井奈々女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_100627/as_100627.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 12:28] 【第3期大成建設杯清麗戦五番勝負】名勝負！振り返り解説 第3局 里見清麗vs.加藤女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81338.jpg" group-title="VOD - 将棋",[12/17 12:28] 【第3期大成建設杯清麗戦五番勝負】名勝負！振り返り解説 第3局 里見清麗vs.加藤女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81338/as_81338.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 12:55] 【第3期大成建設杯清麗戦五番勝負】名勝負！振り返り解説 第4局 里見清麗vs.加藤女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81339.jpg" group-title="VOD - 将棋",[12/17 12:55] 【第3期大成建設杯清麗戦五番勝負】名勝負！振り返り解説 第4局 里見清麗vs.加藤女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81339/as_81339.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 13:29] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 香川女流四段 vs.北村女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81362.jpg" group-title="VOD - 将棋",[12/17 13:29] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 香川女流四段 vs.北村女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81362/as_81362.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 13:59] 【第3期大成建設杯清麗戦五番勝負】名勝負！振り返り解説 第5局 里見清麗vs.加藤女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81340.jpg" group-title="VOD - 将棋",[12/17 13:59] 【第3期大成建設杯清麗戦五番勝負】名勝負！振り返り解説 第5局 里見清麗vs.加藤女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81340/as_81340.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 15:34] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 山田女流四段vs藤井女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_149235.jpg" group-title="VOD - 将棋",[12/17 15:34] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 山田女流四段vs藤井女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149235/as_149235.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 16:04] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 矢内女流五段 vs 礒谷女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_149234.jpg" group-title="VOD - 将棋",[12/17 16:04] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 矢内女流五段 vs 礒谷女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149234/as_149234.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 16:34] 【第7期叡王戦段位別予選】名勝負！振り返り解説 宮本広志五段 vs. 黒田尭之五段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81341.jpg" group-title="VOD - 将棋",[12/17 16:34] 【第7期叡王戦段位別予選】名勝負！振り返り解説 宮本広志五段 vs. 黒田尭之五段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81341/as_81341.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/17 17:32] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 北尾まどか女流二段 vs.中村桃子女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_100626.jpg" group-title="VOD - 将棋",[12/17 17:32] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 北尾まどか女流二段 vs.中村桃子女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_100626/as_100626.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 01:17] 【第7期叡王戦段位別予選】名勝負！振り返り解説 森内俊之九段 vs. 佐藤康光九段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81345.jpg" group-title="VOD - 将棋",[12/18 01:17] 【第7期叡王戦段位別予選】名勝負！振り返り解説 森内俊之九段 vs. 佐藤康光九段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81345/as_81345.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 01:52] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 伊奈川愛菓女流二段 vs. 山口仁子梨女流2級戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81354.jpg" group-title="VOD - 将棋",[12/18 01:52] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 伊奈川愛菓女流二段 vs. 山口仁子梨女流2級戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81354/as_81354.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 03:02] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 鈴木女流三段 vs. 石本女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92528.jpg" group-title="VOD - 将棋",[12/18 03:02] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 鈴木女流三段 vs. 石本女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92528/as_92528.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 03:27] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 鈴木女流三段 vs.山根女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81367.jpg" group-title="VOD - 将棋",[12/18 03:27] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 鈴木女流三段 vs.山根女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81367/as_81367.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 03:56] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 長沢女流四段 vs.北尾女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81369.jpg" group-title="VOD - 将棋",[12/18 03:56] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 長沢女流四段 vs.北尾女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81369/as_81369.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 04:32] 【第7期叡王戦段位別予選】名勝負！振り返り解説 古賀悠聖四段 vs. 井田明宏四段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92531.jpg" group-title="VOD - 将棋",[12/18 04:32] 【第7期叡王戦段位別予選】名勝負！振り返り解説 古賀悠聖四段 vs. 井田明宏四段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92531/as_92531.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 05:09] 【第7期叡王戦段位別予選】名勝負！振り返り解説 竹内雄悟五段 vs. 黒田尭之五段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_92532.jpg" group-title="VOD - 将棋",[12/18 05:09] 【第7期叡王戦段位別予選】名勝負！振り返り解説 竹内雄悟五段 vs. 黒田尭之五段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_92532/as_92532.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 06:46] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 長谷川優貴女流二段vs堀彩乃女流1級戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_149238.jpg" group-title="VOD - 将棋",[12/18 06:46] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 長谷川優貴女流二段vs堀彩乃女流1級戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149238/as_149238.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 07:17] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 里見香奈女流五冠vs室谷由紀女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_149239.jpg" group-title="VOD - 将棋",[12/18 07:17] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 里見香奈女流五冠vs室谷由紀女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149239/as_149239.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 07:45] 【第6期叡王戦五番勝負】名勝負！振り返り解説 第5局 豊島将之叡王vs.藤井聡太二冠戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81335.jpg" group-title="VOD - 将棋",[12/18 07:45] 【第6期叡王戦五番勝負】名勝負！振り返り解説 第5局 豊島将之叡王vs.藤井聡太二冠戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81335/as_81335.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 08:23] 【第7期叡王戦段位別予選】名勝負！振り返り解説 上村亘五段 vs. 井出隼平五段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_100622.jpg" group-title="VOD - 将棋",[12/18 08:23] 【第7期叡王戦段位別予選】名勝負！振り返り解説 上村亘五段 vs. 井出隼平五段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_100622/as_100622.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 09:27] 【第7期叡王戦段位別予選】名勝負！振り返り解説 佐藤慎一五段 vs. 井出隼平五段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81342.jpg" group-title="VOD - 将棋",[12/18 09:27] 【第7期叡王戦段位別予選】名勝負！振り返り解説 佐藤慎一五段 vs. 井出隼平五段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81342/as_81342.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 10:03] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の一" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_443134/images/72840a3f-4083-4210-9d21-88d7950b1a90.jpg" group-title="VOD - 将棋",[12/18 10:03] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443134/as_443134.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 12:31] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の二" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_443135/images/a3f81ae1-389d-4163-9b48-4e3a219b31f5.jpg" group-title="VOD - 将棋",[12/18 12:31] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443135/as_443135.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/18 15:15] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の三" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_443136/images/cbf2b200-e7fa-45f1-8894-3f1433b58f4a.jpg" group-title="VOD - 将棋",[12/18 15:15] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443136/as_443136.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 00:39] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 室谷女流三段 vs.野原女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81368.jpg" group-title="VOD - 将棋",[12/19 00:39] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 室谷女流三段 vs.野原女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81368/as_81368.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 01:14] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 渡部女流三段 vs.石本女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81363.jpg" group-title="VOD - 将棋",[12/19 01:14] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 渡部女流三段 vs.石本女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81363/as_81363.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 01:46] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 上田女流四段 vs.伊奈川女流二段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81364.jpg" group-title="VOD - 将棋",[12/19 01:46] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 上田女流四段 vs.伊奈川女流二段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81364/as_81364.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 02:16] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 鈴木環那女流三段 vs. 伊藤沙恵女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81356.jpg" group-title="VOD - 将棋",[12/19 02:16] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 鈴木環那女流三段 vs. 伊藤沙恵女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81356/as_81356.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 02:50] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 室谷由紀女流三段 vs. 塚田恵梨花女流初段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81357.jpg" group-title="VOD - 将棋",[12/19 02:50] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 室谷由紀女流三段 vs. 塚田恵梨花女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81357/as_81357.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 07:26] 【第7期叡王戦段位別予選】名勝負！振り返り解説 中田功八段 vs. 杉本昌隆八段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81344.jpg" group-title="VOD - 将棋",[12/19 07:26] 【第7期叡王戦段位別予選】名勝負！振り返り解説 中田功八段 vs. 杉本昌隆八段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81344/as_81344.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/19 20:53] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の一" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_443424/images/as_443424_2604_mynavi.jpg" group-title="VOD - 将棋",[12/19 20:53] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の一
+#EXTINF:-1 tvg-name="[12/16 05:25] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の一" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/45128715-8455-4094-8da4-218bfc6eed07.jpg" group-title="VOD - 将棋",[12/16 05:25] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の一
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443424/as_443424.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/19 22:21] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の二" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_443425/images/as_443425_2604_mynavi.jpg" group-title="VOD - 将棋",[12/19 22:21] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の二
+#EXTINF:-1 tvg-name="[12/16 06:55] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 中井広恵女流六段vs石本さくら女流二段戦" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/814e7e1d-8107-42d1-9058-b7c69f1cd1fd.jpg" group-title="VOD - 将棋",[12/16 06:55] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 中井広恵女流六段vs石本さくら女流二段戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149240/as_149240.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/16 07:21] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の二" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/a5568934-1434-4287-8449-6a6eb68da83c.jpg" group-title="VOD - 将棋",[12/16 07:21] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の二
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448753/as_448753.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/16 11:11] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第一局 其の二" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/376f5a07-167d-4b22-85d5-5715a30dbaa1.jpg" group-title="VOD - 将棋",[12/16 11:11] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第一局 其の二
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449333/as_449333.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/16 15:51] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の三" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/b0131340-4f2c-494f-9e14-e7819c200ea2.jpg" group-title="VOD - 将棋",[12/16 15:51] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448754/as_448754.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/16 19:37] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第一局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/613d0310-6b6c-4339-91e6-0396c3cf4ce3.jpg" group-title="VOD - 将棋",[12/16 19:37] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第一局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449334/as_449334.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/16 22:16] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の二" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/e64d6b73-39bb-46f6-8fed-df11e5be10e4.jpg" group-title="VOD - 将棋",[12/16 22:16] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の二
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443135/as_443135.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/17 01:05] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 和田あき女流初段vs加藤結李愛女流初段戦" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/74d54839-e38b-47f6-81a2-2946118d85ed.jpg" group-title="VOD - 将棋",[12/17 01:05] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 和田あき女流初段vs加藤結李愛女流初段戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149237/as_149237.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/17 01:36] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第四局 其の一" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/cd09a6e6-1292-4b5b-81eb-253b2d1a7d5e.jpg" group-title="VOD - 将棋",[12/17 01:36] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第四局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_450778/as_450778.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/17 05:15] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第三局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/db40961d-fa3b-4569-8d06-89ea74e6ce8f.jpg" group-title="VOD - 将棋",[12/17 05:15] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第三局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449048/as_449048.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/17 07:51] 【第7期叡王戦段位別予選】名勝負！振り返り解説 田村康介七段 vs. 川上猛七段戦" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/03972307-bfd7-493d-87e7-63b710b73d84.jpg" group-title="VOD - 将棋",[12/17 07:51] 【第7期叡王戦段位別予選】名勝負！振り返り解説 田村康介七段 vs. 川上猛七段戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149229/as_149229.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/17 10:59] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の三" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/23f342cc-40d1-4664-841b-b5d6449091da.jpg" group-title="VOD - 将棋",[12/17 10:59] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449953/as_449953.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/17 19:53] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の二" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/1db4d35d-4e9c-4f39-bbdc-828a8b4af1f6.jpg" group-title="VOD - 将棋",[12/17 19:53] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の二
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449952/as_449952.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 00:47] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の一" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/878fa023-a0bd-48a9-935e-e95dde4a7740.jpg" group-title="VOD - 将棋",[12/18 00:47] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441264/as_441264.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 03:53] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第三局 其の一" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/a0d78539-2377-4a62-9a7a-53aefbfb7c35.jpg" group-title="VOD - 将棋",[12/18 03:53] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第三局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449046/as_449046.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 07:53] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第一局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/146f2aef-6c32-4f1d-871c-524b73a18816.jpg" group-title="VOD - 将棋",[12/18 07:53] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第一局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448642/as_448642.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 12:08] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の一" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/eced0d8f-3120-4202-8f18-de502ca45561.jpg" group-title="VOD - 将棋",[12/18 12:08] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449951/as_449951.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 16:20] 【第7期叡王戦段位別予選】名勝負！振り返り解説 今泉健司五段 vs. 黒田堯之五段戦" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/99df08f1-5f13-4b22-8b34-df63c985617b.jpg" group-title="VOD - 将棋",[12/18 16:20] 【第7期叡王戦段位別予選】名勝負！振り返り解説 今泉健司五段 vs. 黒田堯之五段戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149228/as_149228.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 16:50] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/b880d2fd-40a7-484d-bb77-8128e7732682.jpg" group-title="VOD - 将棋",[12/18 16:50] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444069/as_444069.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 20:57] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第一局 其の一" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/264d2ac9-1352-4d90-9ec6-d46a1d755d53.jpg" group-title="VOD - 将棋",[12/18 20:57] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第一局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448640/as_448640.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/18 23:58] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 里見香奈女流五冠vs室谷由紀女流三段戦" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/5d11eb46-3b55-4b5d-b5a0-7f8f3b7d8a7f.jpg" group-title="VOD - 将棋",[12/18 23:58] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 里見香奈女流五冠vs室谷由紀女流三段戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149239/as_149239.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/19 00:56] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の二" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/4b0458fa-c956-4c38-8c32-aa475ef1d77e.jpg" group-title="VOD - 将棋",[12/19 00:56] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の二
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443425/as_443425.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 00:45] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 中井広恵女流六段vs伊藤沙恵女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_149236.jpg" group-title="VOD - 将棋",[12/20 00:45] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 中井広恵女流六段vs伊藤沙恵女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149236/as_149236.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 03:24] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 斎田晴子女流五段vs内山あや女流2級戦" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/02e8798b-25fa-4652-9f2c-fbceea1f3c44.jpg" group-title="VOD - 将棋",[12/19 03:24] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 斎田晴子女流五段vs内山あや女流2級戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149233/as_149233.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 01:14] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 清水市代女流七段vs山田久美女流四段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_149241/images/as_149241_as_149241_converted.jpg" group-title="VOD - 将棋",[12/20 01:14] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 清水市代女流七段vs山田久美女流四段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149241/as_149241.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 03:55] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の一" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/ef100f3e-1bab-4601-ac61-d39cf4967f8e.jpg" group-title="VOD - 将棋",[12/19 03:55] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443134/as_443134.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 07:01] 【第7期叡王戦段位別予選】名勝負！振り返り解説 遠山雄亮六段 vs. 伊藤真吾六段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_100623.jpg" group-title="VOD - 将棋",[12/20 07:01] 【第7期叡王戦段位別予選】名勝負！振り返り解説 遠山雄亮六段 vs. 伊藤真吾六段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_100623/as_100623.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 06:30] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第五局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/2c9eafeb-4b2b-41c9-b81f-5b4501f750a9.jpg" group-title="VOD - 将棋",[12/19 06:30] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第五局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444287/as_444287.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 08:43] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 香川愛生女流四段 vs. 岩根忍女流三段戦" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/SHOGI/images/as_81358.jpg" group-title="VOD - 将棋",[12/20 08:43] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 香川愛生女流四段 vs. 岩根忍女流三段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_81358/as_81358.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 13:33] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第二局 其の一" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/215c7879-0e16-432e-92fe-962a230b086e.jpg" group-title="VOD - 将棋",[12/19 13:33] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第二局 其の一
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441119/as_441119.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 09:13] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の一" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_444067/images/as_444067_2604_mynavi.jpg" group-title="VOD - 将棋",[12/20 09:13] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444067/as_444067.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 17:23] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の三" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/50b2cafc-2816-4330-8cf9-9f5be880f2e8.jpg" group-title="VOD - 将棋",[12/19 17:23] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443136/as_443136.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 11:39] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の二" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_444068/images/as_444068_2604_mynavi.jpg" group-title="VOD - 将棋",[12/20 11:39] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444068/as_444068.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 19:58] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 山田女流四段vs藤井女流初段戦" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/27569939-32ef-429a-af87-f6cda4d9d4b8.jpg" group-title="VOD - 将棋",[12/19 19:58] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 山田女流四段vs藤井女流初段戦
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149235/as_149235.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/20 12:53] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の三" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c31/hls/as_444069/images/as_444069_2604_mynavi.jpg" group-title="VOD - 将棋",[12/20 12:53] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444069/as_444069.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-name="[12/19 20:28] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第四局 其の二" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/73c95456-1e1c-4755-802b-92be60fc2391.jpg" group-title="VOD - 将棋",[12/19 20:28] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第四局 其の二
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_450779/as_450779.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/20 11:25] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第三局 其の三" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/bf3f9e3b-65bd-4a8a-b82f-54b3394dcc80.jpg" group-title="VOD - 将棋",[12/20 11:25] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第三局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_450444/as_450444.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/20 18:34] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第五局 其の三" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/ad6712a1-5f67-4857-80f0-372ae694eb8d.jpg" group-title="VOD - 将棋",[12/20 18:34] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第五局 其の三
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_456048/as_456048.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/20 23:25] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第三局 其の二" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/e0a9f320-ffdc-4582-9645-d325dd278559.jpg" group-title="VOD - 将棋",[12/20 23:25] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第三局 其の二
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449047/as_449047.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -9210,23 +9103,11 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg012
 #EXTINF:-1 tvg-name="[12/21 06:09] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の二" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/7d00c6b4-fcab-45b0-931e-c0c6b29ba52b.jpg" group-title="VOD - 将棋",[12/21 06:09] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の二
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_442883/as_442883.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/21 11:02] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の二" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/1db4d35d-4e9c-4f39-bbdc-828a8b4af1f6.jpg" group-title="VOD - 将棋",[12/21 11:02] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449952/as_449952.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/21 14:52] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の三" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/93596e04-c5c6-4dbb-99cc-4dca995bc814.jpg" group-title="VOD - 将棋",[12/21 14:52] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第一局 其の三
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_442884/as_442884.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/21 17:47] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の三" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/23f342cc-40d1-4664-841b-b5d6449091da.jpg" group-title="VOD - 将棋",[12/21 17:47] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449953/as_449953.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/21 22:19] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の一" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/0ceb8a80-604e-4c7c-aeab-17c4dcb8875f.jpg" group-title="VOD - 将棋",[12/21 22:19] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の一
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448752/as_448752.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/22 01:48] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第五局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/2c9eafeb-4b2b-41c9-b81f-5b4501f750a9.jpg" group-title="VOD - 将棋",[12/22 01:48] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第五局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444287/as_444287.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/22 04:39] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の三" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/50b2cafc-2816-4330-8cf9-9f5be880f2e8.jpg" group-title="VOD - 将棋",[12/22 04:39] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443136/as_443136.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/22 09:11] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第五局 其の一" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/32ab49e1-25ad-4d03-8c93-095543804735.jpg" group-title="VOD - 将棋",[12/22 09:11] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第五局 其の一
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444285/as_444285.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -9234,41 +9115,8 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg012
 #EXTINF:-1 tvg-name="[12/22 11:46] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の二" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/79b2def5-d418-492b-94ca-a8958031a798.jpg" group-title="VOD - 将棋",[12/22 11:46] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の二
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444068/as_444068.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/22 13:02] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の一" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/eced0d8f-3120-4202-8f18-de502ca45561.jpg" group-title="VOD - 将棋",[12/22 13:02] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第二局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449951/as_449951.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/22 17:45] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第一局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/613d0310-6b6c-4339-91e6-0396c3cf4ce3.jpg" group-title="VOD - 将棋",[12/22 17:45] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第一局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_449334/as_449334.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/22 20:23] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第三局 其の二" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/bf058600-8f95-47fd-92de-d579891314fc.jpg" group-title="VOD - 将棋",[12/22 20:23] ヒューリック杯 第6期 白玲戦 七番勝負 西山朋佳白玲 vs. 福間香奈女流五冠 第三局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_450443/as_450443.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/23 00:49] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第一局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/146f2aef-6c32-4f1d-871c-524b73a18816.jpg" group-title="VOD - 将棋",[12/23 00:49] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第一局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448642/as_448642.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/23 04:39] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 山田女流四段vs藤井女流初段戦" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/27569939-32ef-429a-af87-f6cda4d9d4b8.jpg" group-title="VOD - 将棋",[12/23 04:39] 【第2期ヒューリック杯女流順位戦】名勝負！振り返り解説 山田女流四段vs藤井女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149235/as_149235.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/23 05:09] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の一" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/878fa023-a0bd-48a9-935e-e95dde4a7740.jpg" group-title="VOD - 将棋",[12/23 05:09] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第三局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441264/as_441264.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/23 12:25] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の一" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/3bd46f9e-5933-49d6-b941-06bbe96ece0c.jpg" group-title="VOD - 将棋",[12/23 12:25] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の一
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444067/as_444067.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/23 14:57] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の一" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/ef100f3e-1bab-4601-ac61-d39cf4967f8e.jpg" group-title="VOD - 将棋",[12/23 14:57] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第二局 其の一
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443134/as_443134.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/23 18:00] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/b880d2fd-40a7-484d-bb77-8128e7732682.jpg" group-title="VOD - 将棋",[12/23 18:00] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第四局 其の三
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_444069/as_444069.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/23 21:05] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 和田あき女流初段vs加藤結李愛女流初段戦" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/74d54839-e38b-47f6-81a2-2946118d85ed.jpg" group-title="VOD - 将棋",[12/23 21:05] 【第4期大成建設杯清麗戦】名勝負！振り返り解説 和田あき女流初段vs加藤結李愛女流初段戦
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_149237/as_149237.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/24 00:31] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の二" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/a5568934-1434-4287-8449-6a6eb68da83c.jpg" group-title="VOD - 将棋",[12/24 00:31] 大成建設杯 第8期 清麗戦 五番勝負 福間香奈清麗 vs. 西山朋佳女流三冠 第二局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_448753/as_448753.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/24 08:51] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の二" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/4b0458fa-c956-4c38-8c32-aa475ef1d77e.jpg" group-title="VOD - 将棋",[12/24 08:51] 第19期 マイナビ女子オープン 五番勝負 福間香奈女王 vs. 西山朋佳女流三冠 第三局 其の二
-https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_443425/as_443425.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/24 11:51] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第二局 其の三" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/a31826ac-e770-426d-a6fd-e9c805010e7e.jpg" group-title="VOD - 将棋",[12/24 11:51] ユニバーサル杯 第52期 女流名人戦 福間香奈 女流名人 vs. 西山朋佳 女流二冠 第二局 其の三
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c31-amgplt0018-default-amg01287-avod-Shogi-avod-hls-avod/as_441121/as_441121.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -9339,9 +9187,6 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c40-amgplt0018-default-amg012
 #EXTINF:-1 tvg-name="[12/23 18:18] 昭和の歌謡百貨店 永遠の若者たち フォークソングと歌謡曲" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/bc0b63ce825ff648/as_329791_resized_kayouhyakkaten_thumb04.jpg" group-title="VOD - 演歌・歌謡",[12/23 18:18] 昭和の歌謡百貨店 永遠の若者たち フォークソングと歌謡曲
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c40-amgplt0018-default-amg01287-avod-Enka-avod-hls-avod/as_329791/as_329791.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/15 22:56] エロキン ボッキ禁止のオフィス生活[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/500dd323-ffef-4ddc-aaa2-1bf7dbaa2558.jpg" group-title="VOD - セクシーエンタメチャンネル",[12/15 22:56] エロキン ボッキ禁止のオフィス生活[R15+]
-https://9dec77ff325548a3a6d86ef70a94f558.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/SexyentermVoD/amg01287c52/as_414057/as_414057.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/18 18:27] エロキン サンタと聖夜の集い[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/0bfdf9b6-3cf3-46df-9992-ecbb802e3acd.jpg" group-title="VOD - セクシーエンタメチャンネル",[12/18 18:27] エロキン サンタと聖夜の集い[R15+]
 https://9dec77ff325548a3a6d86ef70a94f558.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/SexyentermVoD/amg01287c52/as_414076/as_414076.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
@@ -9362,27 +9207,6 @@ https://9dec77ff325548a3a6d86ef70a94f558.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/15 23:35] おじさん食堂 #1 「乙葉ななせ」 B83(Cカップ) W55 H83" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/e2001dfc-9257-4913-b44e-78a9f0de6bde.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/15 23:35] おじさん食堂 #1 「乙葉ななせ」 B83(Cカップ) W55 H83
 https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_230818/as_230818.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 00:40] キャットファイト #1" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/c1c0852e-0ef5-480d-b7d8-edcb2f10d142.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 00:40] キャットファイト #1
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_202985/as_202985.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 02:04] 一夜限りの恥ずかしい体験[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/55bb63a0-61c0-4013-a292-dc9961e2b5c4.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 02:04] 一夜限りの恥ずかしい体験[R15+]
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_203003/as_203003.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 02:56] おじさん食堂 #4 「大槻ひびき」 B87(Dカップ) W57 H88" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/a044df56-ed22-4e87-8358-97c72edb83e7.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 02:56] おじさん食堂 #4 「大槻ひびき」 B87(Dカップ) W57 H88
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_266150/as_266150.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 07:21] タベホの女〜女3世代満腹日記〜 2【招福門編】" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/441f14f8-1767-4760-a4ab-c375895e43b9.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 07:21] タベホの女〜女3世代満腹日記〜 2【招福門編】
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_251733/as_251733.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 11:24] 抱かれたい女[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/6c3709d8-26ca-4444-bd7c-968ca5dab3cb.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 11:24] 抱かれたい女[R15+]
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_202997/as_202997.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 12:59] どきッ！女だらけのキャットファイト祭 胸熱！オールスター大性人式VOL2[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/711df008-7f74-4a2f-b573-70bd40d297ba.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 12:59] どきッ！女だらけのキャットファイト祭 胸熱！オールスター大性人式VOL2[R15+]
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_230805/as_230805.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 13:39] タベホの女〜女3世代満腹日記〜 1【すたみな太郎NEXT編】" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/dbe5de04-4cd0-4fa6-b513-71f3ce031021.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 13:39] タベホの女〜女3世代満腹日記〜 1【すたみな太郎NEXT編】
-https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_243907/as_243907.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/16 14:05] 人妻不倫旅行 #5 「二人きりだから、指輪をはずさせて下さい…」瀬戸ありさ31歳" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/17a3151f-30fb-4c79-be40-051df6ccbc0a.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/16 14:05] 人妻不倫旅行 #5 「二人きりだから、指輪をはずさせて下さい…」瀬戸ありさ31歳
 https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_237650/as_237650.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -9557,6 +9381,15 @@ https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/23 07:37] おじさん食堂 #2 「初美沙希」 B86(Eカップ) W58 H86" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b4f4cfc9-817e-483e-a235-e1e5e5e1d0dc.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/23 07:37] おじさん食堂 #2 「初美沙希」 B86(Eカップ) W58 H86
 https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_251730/as_251730.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 08:50] 出番ですよ！オニギリズ 1" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/6200f414-5a04-4366-9bce-82b990bfafc2.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/23 08:50] 出番ですよ！オニギリズ 1
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_251734/as_251734.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 10:50] ホリのぶらり名作モノマネの旅 #3 101回目のプロポーズ" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/afa4ce3d-8431-44f0-8642-6360fc0699a6.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/23 10:50] ホリのぶらり名作モノマネの旅 #3 101回目のプロポーズ
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_220701/as_220701.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 12:18] キャットファイト #11" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b80619e8-27eb-4c69-a135-0612cba5f50f.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/23 12:18] キャットファイト #11
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_230821/as_230821.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/20 11:47] 永井里菜 君がいたから[PG12]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/7fdbda16-ecb6-46ea-a47d-520fdc915396.jpg" group-title="VOD - アイドル・グラビア",[12/20 11:47] 永井里菜 君がいたから[PG12]
 https://0fd5dc56af9b4604b8abcfecd8bf96ba.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/GravureVOD/amg01287c14/hls/as_405544/as_405544.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -10044,9 +9877,6 @@ https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/m
 #EXTINF:-1 tvg-name="[12/24 22:01] どぶろっくと山岸逢花のやらかしジャッジメント！ 【撮影会〜被写体〜】やらかしガールズ：蓮実クレア 若月みいな 宮沢ちはる MC代理：架乃ゆら[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/6747dc20-6140-4118-85c1-8bb39098cfa3.jpg" group-title="VOD - 刺激ストロング",[12/24 22:01] どぶろっくと山岸逢花のやらかしジャッジメント！ 【撮影会〜被写体〜】やらかしガールズ：蓮実クレア 若月みいな 宮沢ちはる MC代理：架乃ゆら[R15+]
 https://284b0962f5c44b32bc371127066854d3.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/ShigekistrongVOD/amg01287c59/as_125302/as_125302.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="[12/15 23:54] 純情濡らし、愛情暮らし[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/c95fdeb9-56e9-4e83-a7b5-11f60925a2ee.jpg" group-title="VOD - 映画（年齢制限あり）",[12/15 23:54] 純情濡らし、愛情暮らし[R15+]
-https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_149152/as_149152.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="[12/16 01:17] ともしび[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/b013568c-79bd-4cca-845c-62481831d507.jpg" group-title="VOD - 映画（年齢制限あり）",[12/16 01:17] ともしび[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100501/as_100501.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
@@ -10064,9 +9894,6 @@ https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/16 09:18] けっこう仮面 SURPRISE[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/1bf27154-d850-4ca7-ae9d-778dc28089c1.jpg" group-title="VOD - 映画（年齢制限あり）",[12/16 09:18] けっこう仮面 SURPRISE[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100530/as_100530.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="[12/16 10:41] マジカル・ミチコ[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/f2c746c1-fae3-4814-9833-71f576a22427.jpg" group-title="VOD - 映画（年齢制限あり）",[12/16 10:41] マジカル・ミチコ[R15+]
-https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_248246/as_248246.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/16 12:22] 静寂に抱かれる女[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0ef397c2-ad0e-45bf-9254-0e3bda34fb23.jpg" group-title="VOD - 映画（年齢制限あり）",[12/16 12:22] 静寂に抱かれる女[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_164322/as_164322.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -10295,6 +10122,9 @@ https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/23 07:31] 方舟の女たち[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/eb676a4b-f0a0-49d4-bc0b-d381a961d339.jpg" group-title="VOD - 映画（年齢制限あり）",[12/23 07:31] 方舟の女たち[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_164324/as_164324.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/23 14:28] 柔らかい檻[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/001e865b-3756-4ccd-8f58-45b760e498e0.jpg" group-title="VOD - 映画（年齢制限あり）",[12/23 14:28] 柔らかい檻[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_190324/as_190324.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/23 16:09] くりいむレモン[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/18afd2e7-c40b-4443-b970-5859cc286071.jpg" group-title="VOD - 映画（年齢制限あり）",[12/23 16:09] くりいむレモン[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429619/as_429619.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
