@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install requests (for VPNGate fetcher)
+      - name: Install requests
         run: pip install --quiet requests
 
       - name: Restore Rakuten cache (programs & vod bundle)
@@ -66,13 +66,14 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq openvpn
 
-          OVPN_DIR=ovpn OVPN_TOP_N=3 python scripts/get_vpngate_ovpn.py
+          OVPN_DIR=ovpn OVPN_TOP_N=5 python scripts/get_vpngate_ovpn.py
 
           CONNECTED=false
           for cfg in ovpn/jp*.ovpn; do
             [ -f "$cfg" ] || continue
             echo "--- Mencoba koneksi OpenVPN: $cfg ---"
             sudo killall openvpn 2>/dev/null || true
+            sudo rm -f /tmp/openvpn.log /tmp/openvpn.pid
             sleep 1
 
             sudo openvpn \
@@ -83,23 +84,29 @@ jobs:
               --data-ciphers AES-256-GCM:AES-128-GCM:AES-128-CBC \
               --data-ciphers-fallback AES-128-CBC \
               --connect-retry 2 \
-              --connect-retry-max 2
+              --connect-retry-max 2 \
+              --resolv-retry 10
 
-            # Tunggu interface tun0 naik maksimal 15 detik
-            for i in $(seq 1 15); do
+            TUN_UP=false
+            for i in $(seq 1 25); do
               if ip a show tun0 >/dev/null 2>&1; then
                 echo "tun0 aktif dalam ${i}s"
+                TUN_UP=true
                 break
               fi
               sleep 1
             done
 
-            if ip a show tun0 >/dev/null 2>&1; then
+            if [ "$TUN_UP" = "true" ]; then
+              sleep 2
               if python scripts/check_translate.py; then
                 echo "[SUCCESS] API bisa diakses melalui $cfg"
                 CONNECTED=true
                 break
               fi
+            else
+              echo "[WARN] tun0 tidak naik untuk $cfg. Isi terakhir /tmp/openvpn.log:"
+              sudo tail -n 20 /tmp/openvpn.log 2>/dev/null || true
             fi
 
             echo "[WARN] Gagal melalui $cfg, mencoba server berikutnya..."

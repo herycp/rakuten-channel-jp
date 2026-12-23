@@ -7,18 +7,11 @@ import os
 import re
 import threading
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
+
+import requests
 
 JST = timezone(timedelta(hours=9))
-GOOGLE_TRANSLATE_URL = "https://translate.googleapis.com/translate_a/single"
-
-DEFAULT_USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/128.0.0.0 Safari/537.36"
-)
 
 HAS_JAPANESE_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff66-\uff9f]")
 
@@ -171,7 +164,6 @@ def make_text_key(text: str) -> str:
 
 
 def make_slot_fingerprint(title: str, desc: str = "", genre: str = "") -> str:
-    """Fingerprint unik tanpa timestamp (mengikuti algoritma epg-Abema)."""
     raw = "\x1f".join(
         [
             normalize_text(title),
@@ -211,13 +203,6 @@ def split_text_chunks(text: str, max_chars: int = 1200) -> list[str]:
 
 
 def load_name_map_file(path: str) -> tuple[dict[str, str], dict[str, str]]:
-    """
-    Memuat override manual dari file JSON opsional:
-    {
-      "channels": {"92": "MX Tokyo", "TOKYO MX チャンネル": "MX Tokyo"},
-      "groups": {"アニメ／特撮": "Anime & Tokusatsu"}
-    }
-    """
     channels = dict(CHANNEL_NAME_OVERRIDES)
     groups = dict(GROUP_NAME_OVERRIDES)
     if not path or not os.path.isfile(path):
@@ -241,22 +226,16 @@ def load_name_map_file(path: str) -> tuple[dict[str, str], dict[str, str]]:
 
 
 class EpgTranslator:
-    """
-    Translator Google Translate gratis dengan cache persisten JSON,
-    fingerprint slot tanpa jam tayang, rate-limit guard, dan statistik progres.
-    """
-
     def __init__(
         self,
         cache_path: str = "data/epg_cache/epg_translate_cache.json",
         source_lang: str = "ja",
         timeout: float = 12.0,
         retries: int = 2,
-        delay_sec: float = 0.15,
+        delay_sec: float = 1.0,
         max_api_calls: int = 0,
         enabled: bool = True,
         flush_every: int = 20,
-        user_agent: str = DEFAULT_USER_AGENT,
     ):
         self.cache_path = cache_path
         self.source_lang = source_lang
@@ -266,7 +245,6 @@ class EpgTranslator:
         self.max_api_calls = max(0, max_api_calls)
         self.enabled = enabled
         self.flush_every = max(1, flush_every)
-        self.user_agent = user_agent
 
         self._lock = threading.Lock()
         self._dirty_count = 0
@@ -328,16 +306,11 @@ class EpgTranslator:
             return True
 
     def _call_google_translate_chunk(self, chunk: str, target_lang: str) -> str | None:
-        params = urllib.parse.urlencode(
-            {
-                "client": "gtx",
-                "sl": self.source_lang,
-                "tl": target_lang,
-                "dt": "t",
-            }
+        url = (
+            "https://translate.googleapis.com/translate_a/single"
+            f"?client=gtx&sl={self.source_lang}&tl={urllib.parse.quote(target_lang)}"
+            f"&dt=t&q={urllib.parse.quote(chunk)}"
         )
-        url = f"{GOOGLE_TRANSLATE_URL}?{params}"
-        body = urllib.parse.urlencode({"q": chunk}).encode("utf-8")
 
         attempts = max(1, self.retries + 1)
         for attempt in range(1, attempts + 1):
@@ -351,33 +324,22 @@ class EpgTranslator:
                 self._api_calls_made += 1
 
             try:
-                req = urllib.request.Request(
-                    url,
-                    data=body,
-                    method="POST",
-                    headers={
-                        "User-Agent": self.user_agent,
-                        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                        "Accept": "application/json, text/plain, */*",
-                    },
-                )
-                with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                    payload = json.loads(resp.read().decode("utf-8"))
+                resp = requests.get(url, timeout=(5, self.timeout))
+                if resp.status_code == 200:
+                    payload = resp.json()
+                    segments: list[str] = []
+                    if isinstance(payload, list) and payload and isinstance(payload[0], list):
+                        for seg in payload[0]:
+                            if isinstance(seg, list) and seg and isinstance(seg[0], str):
+                                segments.append(seg[0])
 
-                segments: list[str] = []
-                if isinstance(payload, list) and payload and isinstance(payload[0], list):
-                    for seg in payload[0]:
-                        if isinstance(seg, list) and seg and isinstance(seg[0], str):
-                            segments.append(seg[0])
-
-                translated = normalize_text("".join(segments))
-                if translated:
-                    with self._lock:
-                        self._consecutive_429 = 0
-                    return translated
-                return None
-            except urllib.error.HTTPError as exc:
-                if exc.code == 429:
+                    translated = normalize_text("".join(segments))
+                    if translated:
+                        with self._lock:
+                            self._consecutive_429 = 0
+                        return translated
+                    return None
+                elif resp.status_code == 429:
                     with self._lock:
                         self._consecutive_429 += 1
                         if self._consecutive_429 >= 3:
@@ -388,7 +350,7 @@ class EpgTranslator:
                     if attempt < attempts:
                         time.sleep(1.0 * attempt)
                     else:
-                        self._log_error(f"HTTP {exc.code} saat translate -> {target_lang}")
+                        self._log_error(f"HTTP {resp.status_code} saat translate -> {target_lang}")
             except Exception as exc:
                 if attempt < attempts:
                     time.sleep(1.0 * attempt)
@@ -481,7 +443,7 @@ class EpgTranslator:
         self,
         slots_by_fp: dict[str, dict[str, str]],
         target_lang: str,
-        workers: int = 4,
+        workers: int = 1,
     ) -> tuple[dict[str, dict[str, str]], dict[str, object]]:
         results: dict[str, dict[str, str]] = {}
         to_translate: list[tuple[str, dict[str, str]]] = []
@@ -568,12 +530,6 @@ def format_bilingual_name(
     translator: EpgTranslator | None = None,
     target_lang: str = "en",
 ) -> str:
-    """
-    Format output: 'Nama versi Inggris (Nama asli)'.
-    - Prioritas 1: override manual (match berdasarkan ID atau nama asli).
-    - Prioritas 2: cache / API Google Translate gratis jika teks mengandung huruf Jepang.
-    - Jika tidak mengandung huruf Jepang atau sama dengan nama asli, kembalikan nama asli saja.
-    """
     orig = normalize_text(original)
     if not orig:
         return normalize_text(item_id)

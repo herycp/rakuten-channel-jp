@@ -35,6 +35,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install requests
+        run: pip install --quiet requests
+
       - name: Restore Rakuten cache (programs)
         uses: actions/cache@v4
         with:

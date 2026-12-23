@@ -1,42 +1,25 @@
-import json
 import sys
-import urllib.error
-import urllib.parse
-import urllib.request
+from urllib.parse import quote
 
-URL = (
-    "https://translate.googleapis.com/translate_a/single?"
-    + urllib.parse.urlencode({"client": "gtx", "sl": "ja", "tl": "en", "dt": "t"})
-)
+import requests
 
 
 def main() -> None:
-    body = urllib.parse.urlencode({"q": "テスト"}).encode("utf-8")
-    req = urllib.request.Request(
-        URL,
-        data=body,
-        method="POST",
-        headers={
-            "User-Agent": (
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-            ),
-            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-        },
+    url = (
+        "https://translate.googleapis.com/translate_a/single"
+        f"?client=gtx&sl=ja&tl=en&dt=t&q={quote('テスト')}"
     )
     try:
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            if isinstance(data, list) and data and isinstance(data[0], list):
-                print(f"[OK] Google Translate API dapat digunakan (HTTP {resp.status}).")
+        resp = requests.get(url, timeout=(5, 12))
+        if resp.status_code == 200:
+            payload = resp.json()
+            if isinstance(payload, list) and payload and isinstance(payload[0], list):
+                print(f"[OK] Google Translate API berhasil (HTTP {resp.status_code}).")
                 sys.exit(0)
-            print("[FAIL] Respons Google Translate tidak valid.")
-            sys.exit(1)
-    except urllib.error.HTTPError as e:
-        print(f"[FAIL] Google Translate HTTP {e.code}")
+        print(f"[FAIL] HTTP {resp.status_code}: {(resp.text or '')[:160]}")
         sys.exit(1)
     except Exception as e:
-        print(f"[FAIL] Google Translate error: {e}")
+        print(f"[FAIL] Error: {e}")
         sys.exit(1)
 
 

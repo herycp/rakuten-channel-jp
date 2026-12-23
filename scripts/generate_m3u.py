@@ -79,10 +79,9 @@ def build_license_key(license_url: str, referer: str = DEFAULT_REFERER) -> str:
         return ""
     if "|R{SSM}|" in license_url:
         return license_url
-    sep = "&" if "?" in license_url else "?"
     if "Content-Type=" not in license_url:
         return f"{license_url}|Content-Type=application/octet-stream&Referer={referer}|R{{SSM}}|"
-    return f"{license_url}{sep if False else ''}|R{{SSM}}|"
+    return f"{license_url}|R{{SSM}}|"
 
 
 def extract_drm_info(ch: dict, manifest_url: str) -> dict:
