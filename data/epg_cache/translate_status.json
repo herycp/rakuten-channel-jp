@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:20:33.036813+09:00",
+  "updated_at": "2026-12-24T17:28:21.873271+09:00",
   "window": "2026-12-17..2026-12-25",
   "channels": 58,
   "unique_fingerprints": 7511,
@@ -34,13 +34,13 @@
       "dedup_dropped": 0,
       "lang": "id",
       "unique_fingerprints": 7511,
-      "cache_hits": 7420,
-      "newly_translated": 75,
+      "cache_hits": 7495,
+      "newly_translated": 0,
       "pending": 16,
       "done": 7495,
       "percent": 99.79,
-      "api_calls": 130,
-      "stopped_reason": "batas --max-translate (130) tercapai"
+      "api_calls": 0,
+      "stopped_reason": ""
     },
     "ja": {
       "xml": "epg.xml",
