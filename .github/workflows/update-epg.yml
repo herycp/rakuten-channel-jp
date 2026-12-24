@@ -1,4 +1,4 @@
-name: Rotate Rakuten H-7 to H+1 XMLTV EPG (JA/EN/ID)
+name: Rotate Rakuten H-7 to H+3 XMLTV EPG (JA/EN/ID)
 
 on:
   schedule:
@@ -123,7 +123,7 @@ jobs:
             echo "vpn_active=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Generate H-7 to H+1 XMLTV & Gzip (JA, EN, ID) in parallel
+      - name: Generate H-7 to H+3 XMLTV & Gzip (JA, EN, ID) in parallel
         run: |
           ANCHOR="${{ inputs.anchor_date || '' }}"
           WORKERS="${{ inputs.workers || '16' }}"
@@ -133,7 +133,7 @@ jobs:
 
           ARGS=(
             --past-days 7
-            --future-days 1
+            --future-days 3
             --langs ja,en,id
             --schedule-workers 6
             --workers "$WORKERS"
