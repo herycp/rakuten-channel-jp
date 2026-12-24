@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:25:26.455472+09:00",
+  "updated_at": "2026-12-24T12:30:35.263814+09:00",
   "window": "2026-12-17..2026-12-25",
   "channels": 58,
   "unique_fingerprints": 7511,
@@ -27,20 +27,20 @@
     "id": {
       "xml": "epg_id.xml",
       "gz": "epg_id.xml.gz",
-      "xml_kb": 10190.6,
-      "gz_kb": 1644.1,
+      "xml_kb": 10188.8,
+      "gz_kb": 1642.1,
       "slots_pre_dedup": 14681,
       "slots_post_dedup": 14681,
       "dedup_dropped": 0,
       "lang": "id",
       "unique_fingerprints": 7511,
-      "cache_hits": 5537,
-      "newly_translated": 65,
-      "pending": 1909,
-      "done": 5602,
-      "percent": 74.58,
-      "api_calls": 130,
-      "stopped_reason": "batas --max-translate (130) tercapai"
+      "cache_hits": 5602,
+      "newly_translated": 60,
+      "pending": 1849,
+      "done": 5662,
+      "percent": 75.38,
+      "api_calls": 109,
+      "stopped_reason": "HTTP 429 berulang dari Google Translate"
     },
     "ja": {
       "xml": "epg.xml",
