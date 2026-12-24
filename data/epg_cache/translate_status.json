@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:30:35.263814+09:00",
+  "updated_at": "2026-12-24T12:42:52.463743+09:00",
   "window": "2026-12-17..2026-12-25",
   "channels": 58,
   "unique_fingerprints": 7511,
@@ -34,13 +34,13 @@
       "dedup_dropped": 0,
       "lang": "id",
       "unique_fingerprints": 7511,
-      "cache_hits": 5602,
-      "newly_translated": 60,
+      "cache_hits": 5662,
+      "newly_translated": 0,
       "pending": 1849,
       "done": 5662,
       "percent": 75.38,
-      "api_calls": 109,
-      "stopped_reason": "HTTP 429 berulang dari Google Translate"
+      "api_calls": 0,
+      "stopped_reason": ""
     },
     "ja": {
       "xml": "epg.xml",
