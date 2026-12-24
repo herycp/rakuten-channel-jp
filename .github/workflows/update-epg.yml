@@ -17,7 +17,7 @@ on:
       max_translate:
         description: "Batas maksimal API call Google Translate per run (default: 80)"
         required: false
-        default: "130"
+        default: "250"
       no_vod_cache:
         description: "Abaikan cache VOD dan ambil ulang semua dari API? (true/false)"
         required: false
