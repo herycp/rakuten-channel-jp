@@ -5838,6 +5838,15 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237034/as_237034.m3u8|R
 #EXTINF:-1 tvg-name="[12/26 23:54] My Drawing Spotted Hyena / Llama / Goose / Sheep" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/789a054b-4888-4ce5-a8c3-0367fb705f42.jpg" group-title="VOD - キッズ",[12/26 23:54] My Drawing Spotted Hyena / Llama / Goose / Sheep
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237110/as_237110.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/27 04:03] Panda's Cave of Dreams Perfect Just the Way You Are" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/0a9926d0-d6af-4b07-8fdb-0f5199f0a7d6.jpg" group-title="VOD - キッズ",[12/27 04:03] Panda's Cave of Dreams Perfect Just the Way You Are
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237115/as_237115.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/27 07:12] Jelly Jamm S1 Mama Mina" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/45a0c7e1-cfd1-413f-948b-abaac7c204d7.jpg" group-title="VOD - キッズ",[12/27 07:12] Jelly Jamm S1 Mama Mina
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236943/as_236943.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/27 07:25] Animal All Stars S1 Play Time" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/6598c92c-4718-41aa-9aa7-c61bd3926965.jpg" group-title="VOD - キッズ",[12/27 07:25] Animal All Stars S1 Play Time
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237033/as_237033.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/19 22:55] ホテルキング 第19話" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/e50d605b5422ce16/as_317015_resized_hotelking_19.jpg" group-title="VOD - アジアドラマ",[12/19 22:55] ホテルキング 第19話
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -7686,6 +7695,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230056/as_230056.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/27 07:17] ハレンチ学園 タックルキッスの巻" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c17/hls-drm/as_436710/images/as_436710_resized_361_harenchigakuen3.jpg" group-title="VOD - 映画＆ドラマ１",[12/27 07:17] ハレンチ学園 タックルキッスの巻
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_436710/as_436710.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/19 23:39] ゴーギャン タヒチ、楽園への旅 Gauguin: Voyage de Tahiti[R15+]" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/RCMIE/images/as_262719_resized_Gauguin_KV.jpg" group-title="VOD - 映画＆ドラマ２",[12/19 23:39] ゴーギャン タヒチ、楽園への旅 Gauguin: Voyage de Tahiti[R15+]
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -9281,6 +9297,12 @@ https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/m
 #EXTINF:-1 tvg-name="[12/26 23:41] 芸人たちの身の毛もよだつ怖い話 1" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/e3442524-3be8-471c-aa34-2416d36b3428.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/26 23:41] 芸人たちの身の毛もよだつ怖い話 1
 https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_203044/as_203044.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/27 04:32] キャットファイト #12" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/2d592aa2-c521-4ab2-b16c-0ac17b3eb029.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/27 04:32] キャットファイト #12
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_237635/as_237635.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/27 06:18] 旧車探して、地元めし #3【愛知編】" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/f8d10eac-b8d0-47d3-8d22-63ba61a2ddd0.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[12/27 06:18] 旧車探して、地元めし #3【愛知編】
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_230819/as_230819.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/20 11:47] 永井里菜 君がいたから[PG12]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/7fdbda16-ecb6-46ea-a47d-520fdc915396.jpg" group-title="VOD - アイドル・グラビア",[12/20 11:47] 永井里菜 君がいたから[PG12]
 https://0fd5dc56af9b4604b8abcfecd8bf96ba.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/GravureVOD/amg01287c14/hls/as_405544/as_405544.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
@@ -10027,6 +10049,12 @@ https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/27 00:01] ラバーズ 〜覆う女〜[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/dfce6f7f-a821-4be5-894c-c4deb2ae34ba.jpg" group-title="VOD - 映画（年齢制限あり）",[12/27 00:01] ラバーズ 〜覆う女〜[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429650/as_429650.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/27 04:48] 揉めよドラゴン 爆乳死亡遊戯[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/a1d1ebe8-4ee5-4bf8-a29a-468d902d7e74.jpg" group-title="VOD - 映画（年齢制限あり）",[12/27 04:48] 揉めよドラゴン 爆乳死亡遊戯[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_330478/as_330478.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/27 07:39] 平成風俗史[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/623b65b8-71df-4d00-829c-7fc34b78972a.jpg" group-title="VOD - 映画（年齢制限あり）",[12/27 07:39] 平成風俗史[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_330475/as_330475.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/27 12:19] 新エマニエル[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/eea5945e-6eb8-40ed-bd67-4af461dd2adf.jpg" group-title="VOD - 映画（年齢制限あり）",[12/27 12:19] 新エマニエル[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_437596/as_437596.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
