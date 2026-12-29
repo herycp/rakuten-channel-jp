@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:12:27.010767+09:00",
+  "updated_at": "2026-12-30T06:22:26.065915+09:00",
   "window": "2026-12-23..2027-01-02",
   "channels": 58,
   "unique_fingerprints": 8603,
@@ -10,7 +10,7 @@
       "xml": "epg_en.xml",
       "gz": "epg_en.xml.gz",
       "xml_kb": 12613.5,
-      "gz_kb": 1892.3,
+      "gz_kb": 1892.2,
       "slots_pre_dedup": 18051,
       "slots_post_dedup": 18051,
       "dedup_dropped": 0,
