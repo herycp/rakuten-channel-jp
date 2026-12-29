@@ -2169,6 +2169,20 @@ https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM3-rakutenJP-all-
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d3lz3061imcwu3.cloudfront.net/avod/Rakuten-TV-Japan-ANIM3-rakutenJP-all-avod/as_190844/as_190844.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/29 08:15] 8p channel 第5回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_155089_anime-2018031304_005.jpg" group-title="VOD - アニメ",[12/29 08:15] 8p channel 第5回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155089/as_155089.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 08:45] 8p channel 第6回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_155090_anime-2018031304_006.jpg" group-title="VOD - アニメ",[12/29 08:45] 8p channel 第6回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155090/as_155090.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/29 14:15] ちょうみりょうぱーてぃー しーずん5 第1食目 新衣装お披露目回" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/afc462ee77a72719/as_402622_resized_chomipa_season5_01.jpg" group-title="VOD - アニメ",[12/29 14:15] ちょうみりょうぱーてぃー しーずん5 第1食目 新衣装お披露目回
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -3553,6 +3567,15 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg0128
 
 #EXTINF:-1 tvg-name="[12/29 07:30] 悟空の大冒険 第16話 59作戦" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg01287/asset_artifacts/image/fetch_media/059b860359e4169a/as_409651_resized_Gokuu_Daibouken_116.jpg" group-title="VOD - 手塚プロダクションTV",[12/29 07:30] 悟空の大冒険 第16話 59作戦
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_409651/as_409651.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 08:00] ブラック・ジャック 第61話 過去ある二人めぐり逢い" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270380_resized_BJ_60.jpg" group-title="VOD - 手塚プロダクションTV",[12/29 08:00] ブラック・ジャック 第61話 過去ある二人めぐり逢い
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270380/as_270380.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 08:30] ブラック・ジャック 第62話 二人のピノコ" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270381_resized_BJ_61.jpg" group-title="VOD - 手塚プロダクションTV",[12/29 08:30] ブラック・ジャック 第62話 二人のピノコ
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270381/as_270381.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 09:00] ブラック・ジャック 第63話 樹海のかまいたち" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM5/images/as_270382_resized_BJ_62SP.jpg" group-title="VOD - 手塚プロダクションTV",[12/29 09:00] ブラック・ジャック 第63話 樹海のかまいたち
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_270382/as_270382.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/29 09:30] 悪右衛門" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c1/hls/as_429451/images/as_429451_resized_lionbooks_akuemon.jpg" group-title="VOD - 手塚プロダクションTV",[12/29 09:30] 悪右衛門
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c1-amgplt0018-default-amg01287-avod-Anime5-avod-hls-avod/as_429451/as_429451.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -5969,6 +5992,21 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237080/as_237080.m3u8|R
 #EXTINF:-1 tvg-name="[12/29 03:12] Jelly Jamm S1 Silent Sheriff" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/7137b6fd-0979-41a6-ad90-a320f2d62e0d.jpg" group-title="VOD - キッズ",[12/29 03:12] Jelly Jamm S1 Silent Sheriff
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236983/as_236983.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/29 04:04] Let's Dance vol.2" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b2b79612-2380-418e-9813-ddfeab0798dc.jpg" group-title="VOD - キッズ",[12/29 04:04] Let's Dance vol.2
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237079/as_237079.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 06:47] Jelly Jamm S1 Flying Lies" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/56c996bd-ffe0-4119-8720-6e66a9612de1.jpg" group-title="VOD - キッズ",[12/29 06:47] Jelly Jamm S1 Flying Lies
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236959/as_236959.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 07:00] Bath Time S1 Down On The Farm / Shell Castle Chiclids" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/9213bcf7-b81b-412e-8478-32effc9d3127.jpg" group-title="VOD - キッズ",[12/29 07:00] Bath Time S1 Down On The Farm / Shell Castle Chiclids
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237076/as_237076.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 07:12] My Drawing Polar Bear / Baboon / Electric Eel / Emu" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/90f5c599-c7ad-490b-b36c-2f7d8a03664e.jpg" group-title="VOD - キッズ",[12/29 07:12] My Drawing Polar Bear / Baboon / Electric Eel / Emu
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237102/as_237102.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 09:42] Animal All Stars S1 Fussy Eaters" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/0d023b64-f909-4b86-99b7-9d70c341a110.jpg" group-title="VOD - キッズ",[12/29 09:42] Animal All Stars S1 Fussy Eaters
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237031/as_237031.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/21 23:45] 一度行ってきました 第22話 冷めない怒り" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c20/hls-drm/as_421415/images/as_421415_resized_ichido_ittekimashita_22.jpg" group-title="VOD - アジアドラマ",[12/21 23:45] 一度行ってきました 第22話 冷めない怒り
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -7907,6 +7945,20 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229924/as_229924.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 06:32] さすらいの賭博師" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_229796_011sasurainogyambura.jpg" group-title="VOD - 映画＆ドラマ１",[12/29 06:32] さすらいの賭博師
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_229796/as_229796.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 08:14] 赤いハンカチ" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/NikkatsuMovies/images/as_230062_resized_256_akaihankachi.jpg" group-title="VOD - 映画＆ドラマ１",[12/29 08:14] 赤いハンカチ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c17-amgplt0018-default-amg01287-avod-Nikkatsu-avod-hls-drm-avod/as_230062/as_230062.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/22 00:38] コードネーム：プリンス[R15+]" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/RCMIE/images/as_206487_resized_RTV_182527.jpg" group-title="VOD - 映画＆ドラマ２",[12/22 00:38] コードネーム：プリンス[R15+]
 #KODIPROP:inputstream=inputstream.adaptive
@@ -10219,6 +10271,9 @@ https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/29 03:36] 映画版ふたりエッチ ラブアンドフォーエバー" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/e3cb7f29-c9a9-4f8e-a1b2-fed03523353e.jpg" group-title="VOD - 映画（年齢制限あり）",[12/29 03:36] 映画版ふたりエッチ ラブアンドフォーエバー
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429615/as_429615.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/29 06:32] 巨乳だらけ 渚の乳喧嘩[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/2e68da33-02e2-4153-a33e-defce9478090.jpg" group-title="VOD - 映画（年齢制限あり）",[12/29 06:32] 巨乳だらけ 渚の乳喧嘩[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_149161/as_149161.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/29 18:37] 完全なる飼育 赤い殺意[R15+]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/7811b8b6-0655-462b-be38-bc793821b244.jpg" group-title="VOD - 映画（年齢制限あり）",[12/29 18:37] 完全なる飼育 赤い殺意[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_100512/as_100512.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
