@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01T03:32:23.130963+09:00",
+  "updated_at": "2027-01-01T03:42:26.807421+09:00",
   "window": "2026-12-25..2027-01-04",
   "channels": 58,
   "unique_fingerprints": 8702,
-  "vod_matched": "2387/2387",
+  "vod_matched": "2388/2388",
   "deduplicate_output": false,
   "languages": {
     "en": {
       "xml": "epg_en.xml",
       "gz": "epg_en.xml.gz",
-      "xml_kb": 12651.6,
-      "gz_kb": 1877.4,
+      "xml_kb": 12652.0,
+      "gz_kb": 1877.5,
       "slots_pre_dedup": 18218,
       "slots_post_dedup": 18218,
       "dedup_dropped": 0,
@@ -27,8 +27,8 @@
     "id": {
       "xml": "epg_id.xml",
       "gz": "epg_id.xml.gz",
-      "xml_kb": 12526.1,
-      "gz_kb": 1862.9,
+      "xml_kb": 12526.5,
+      "gz_kb": 1863.0,
       "slots_pre_dedup": 18218,
       "slots_post_dedup": 18218,
       "dedup_dropped": 0,
@@ -45,7 +45,7 @@
     "ja": {
       "xml": "epg.xml",
       "gz": "epg.xml.gz",
-      "xml_kb": 13110.9,
+      "xml_kb": 13111.2,
       "gz_kb": 1986.6,
       "slots_pre_dedup": 18218,
       "slots_post_dedup": 18218,
