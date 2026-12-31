@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T03:52:21.989878+09:00",
+  "updated_at": "2027-01-01T06:02:28.317121+09:00",
   "window": "2026-12-25..2027-01-04",
   "channels": 58,
   "unique_fingerprints": 8702,
-  "vod_matched": "2388/2388",
+  "vod_matched": "2390/2390",
   "deduplicate_output": false,
   "languages": {
     "en": {
@@ -45,7 +45,7 @@
     "ja": {
       "xml": "epg.xml",
       "gz": "epg.xml.gz",
-      "xml_kb": 13111.2,
+      "xml_kb": 13111.3,
       "gz_kb": 1986.6,
       "slots_pre_dedup": 18218,
       "slots_post_dedup": 18218,
