@@ -2244,6 +2244,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_411904/as_411904.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/31 08:00] 8p channel 第9回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_155093_anime-2018031304_009.jpg" group-title="VOD - アニメ",[12/31 08:00] 8p channel 第9回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155093/as_155093.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/31 09:05] ヤンキーハムスター シーズン1 第1話〜第10話" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_250842_resized__E3_83_A4_E3_83_B3_E3_82_AD_E3_83_BC_E3_83_8F_E3_83_A0_E3_82_B9_E3_82_BF_E3_83_BC__E3_82_B7_E3_83_BC_E3_82_B9_E3_82_99_E3_83_B31_ep01_E3_80_9C10.jpg" group-title="VOD - アニメ",[12/31 09:05] ヤンキーハムスター シーズン1 第1話〜第10話
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6142,6 +6149,18 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240515/as_240515.m3u8|R
 #EXTINF:-1 tvg-name="[12/31 03:01] Panda's Cave of Dreams Afrina's Plant Puzzle" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/bf4d52a0-5f61-4e69-a5af-8a60d8e53100.jpg" group-title="VOD - キッズ",[12/31 03:01] Panda's Cave of Dreams Afrina's Plant Puzzle
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237118/as_237118.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/31 03:52] My Drawing Mouse / Starfish / Earthworm / Dragonfly" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/87936212-6b35-45a2-8c91-37c706d5f6e9.jpg" group-title="VOD - キッズ",[12/31 03:52] My Drawing Mouse / Starfish / Earthworm / Dragonfly
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237108/as_237108.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/31 04:58] Fix It With Piglet vol.8" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/174b18c6-3d30-47ec-b821-b0cabb9cf53b.jpg" group-title="VOD - キッズ",[12/31 04:58] Fix It With Piglet vol.8
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240508/as_240508.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/31 07:03] Kooki's Crafty Show Eat Me" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/00d3f925-b8a6-4df7-a6e5-f350080a42fc.jpg" group-title="VOD - キッズ",[12/31 07:03] Kooki's Crafty Show Eat Me
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240545/as_240545.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/31 07:16] Panda's Cave of Dreams Aiming for the Moon" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/b01dce5b-55ad-4c8e-bc55-244bd6895cb7.jpg" group-title="VOD - キッズ",[12/31 07:16] Panda's Cave of Dreams Aiming for the Moon
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237116/as_237116.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/23 23:15] 一度行ってきました 第36話 決戦の時" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c20/hls-drm/as_421429/images/as_421429_resized_ichido_ittekimashita_36.jpg" group-title="VOD - アジアドラマ",[12/23 23:15] 一度行ってきました 第36話 決戦の時
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -8690,6 +8709,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_206331/as_206331.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[12/31 03:58] 杉沢村都市伝説 劇場版" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/RCMIE/images/as_206324_sugisawamuratosidensetu_gekijouban.jpg" group-title="VOD - 映画＆ドラマ２",[12/31 03:58] 杉沢村都市伝説 劇場版
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c33-amgplt0018-default-amg01287-avod-Movie3-avod-hls-drm-avod/as_206324/as_206324.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/31 07:45] POP!" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c33/hls-drm/as_436509/images/as_436509_resized_pop.jpg" group-title="VOD - 映画＆ドラマ２",[12/31 07:45] POP!
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -10445,6 +10471,9 @@ https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[12/31 03:15] やさしい男 ＜インターナショナル・バージョン＞[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/a0a439aa-e038-4146-8b0f-1a4c7244eb41.jpg" group-title="VOD - 映画（年齢制限あり）",[12/31 03:15] やさしい男 ＜インターナショナル・バージョン＞[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_330476/as_330476.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[12/31 08:13] 死にたくなるよと夜泣くタニシ[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/235e2d5d-3c97-4d53-b55c-42ecc89edfb0.jpg" group-title="VOD - 映画（年齢制限あり）",[12/31 08:13] 死にたくなるよと夜泣くタニシ[R15+]
+https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/as_248257/as_248257.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/31 11:07] くりいむレモン 魔人形（マ・ドール）[R15+]" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/bbe72e11-39da-431c-81d2-ce0d9250f7e3.jpg" group-title="VOD - 映画（年齢制限あり）",[12/31 11:07] くりいむレモン 魔人形（マ・ドール）[R15+]
 https://885113e5952a436298c8ced94bdba0fa.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/AdultmovieVOD/amg01287c60/hls/as_429622/as_429622.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
