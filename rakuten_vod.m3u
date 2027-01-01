@@ -2082,6 +2082,13 @@ https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg012
 #KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
 https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_411907/as_411907.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[01/01 08:00] 8p channel 第11回" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_155095_anime-2018031304_011.jpg" group-title="VOD - アニメ",[01/01 08:00] 8p channel 第11回
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://widevine-dash.ezdrm.com/proxy?pX=97B7F0&token=b5c4e79ce6e5401386376d0260b2a62d|Content-Type=application/octet-stream&Referer=https://channel.rakuten.co.jp/|R{SSM}|
+https://d1f1xur7ye45ow.cloudfront.net/avod/amg01287c28-amgplt0018-default-amg01287-avod-Anime1-avod-hls-drm-avod/as_155095/as_155095.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[01/01 09:05] ヤンキーハムスター シーズン1 第41話〜第50話" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/vod2/ANIM1/images/as_250846_resized__E3_83_A4_E3_83_B3_E3_82_AD_E3_83_BC_E3_83_8F_E3_83_A0_E3_82_B9_E3_82_BF_E3_83_BC__E3_82_B7_E3_83_BC_E3_82_B9_E3_82_99_E3_83_B31_ep41_E3_80_9C50.jpg" group-title="VOD - アニメ",[01/01 09:05] ヤンキーハムスター シーズン1 第41話〜第50話
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -6091,6 +6098,12 @@ https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236941/as_236941.m3u8|R
 #EXTINF:-1 tvg-name="[01/01 02:44] Jelly Jamm S1 Queen's Birthday" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/7e2f669d-9d13-4a8e-bab3-1349fdd51536.jpg" group-title="VOD - キッズ",[01/01 02:44] Jelly Jamm S1 Queen's Birthday
 https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_236968/as_236968.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="[01/01 05:38] Fix It With Piglet vol.12" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/cc6fd82c-38c7-4e02-a149-8202fce0f1d4.jpg" group-title="VOD - キッズ",[01/01 05:38] Fix It With Piglet vol.12
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_240512/as_240512.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[01/01 07:09] My Drawing Anteater / Zebra / Whale / Stingray" tvg-logo="https://images-1.rakuten.tv/rchannels/storage/snapshot/shot/9e6b1627-f9d9-4153-a2d4-35f144e64818.jpg" group-title="VOD - キッズ",[01/01 07:09] My Drawing Anteater / Zebra / Whale / Stingray
+https://d2wiv778n2cx6n.cloudfront.net/amg01287c70/hls/as_237112/as_237112.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="[12/24 23:55] 一度行ってきました 第44話 夜空の下でプロポーズ" tvg-logo="https://drdr2v6k7gt0.cloudfront.net/amg01287c20/hls-drm/as_421437/images/as_421437_resized_ichido_ittekimashita_44.jpg" group-title="VOD - アジアドラマ",[12/24 23:55] 一度行ってきました 第44話 夜空の下でプロポーズ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -9548,6 +9561,9 @@ https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/m
 
 #EXTINF:-1 tvg-name="[01/01 03:35] ちょっとだけでいいので、ボクのオ●ニー手伝ってくれませんか？ 1[R15+]" tvg-logo="https://images-0.rakuten.tv/rchannels/storage/snapshot/shot/c7da3110-7a59-490e-bff4-2387e3ddf16a.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[01/01 03:35] ちょっとだけでいいので、ボクのオ●ニー手伝ってくれませんか？ 1[R15+]
 https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_203033/as_203033.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="[01/01 05:05] 禁断のサイコロゲームに挑戦！友達同士でエッチなこと出来ますか？ のぞみちゃん＆ももちゃん[R15+]" tvg-logo="https://images-2.rakuten.tv/rchannels/storage/snapshot/shot/385664ea-d2e6-4b05-b55c-d42353854519.jpg" group-title="VOD - おとなの歓楽街 by MEN’S NECO",[01/01 05:05] 禁断のサイコロゲームに挑戦！友達同士でエッチなこと出来ますか？ のぞみちゃん＆ももちゃん[R15+]
+https://d3cac9af53d549549b627a2f9611de53.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/MensnecoVOD/amg01287c67/as_266151/as_266151.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="[12/30 13:40] 今野杏南 アンナあなたに恋をして[PG12]" tvg-logo="https://images-3.rakuten.tv/rchannels/storage/snapshot/shot/6e862af1-9745-4d1c-8fed-654df7f0a722.jpg" group-title="VOD - アイドル・グラビア",[12/30 13:40] 今野杏南 アンナあなたに恋をして[PG12]
 https://0fd5dc56af9b4604b8abcfecd8bf96ba.mediatailor.ap-northeast-1.api.aws/v1/master/2324855bb9dfb9b579edee2419f88a657286ab01/GravureVOD/amg01287c14/hls/as_405547/as_405547.m3u8|Referer=https://channel.rakuten.co.jp/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
