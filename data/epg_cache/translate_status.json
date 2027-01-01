@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:32:25.912487+09:00",
+  "updated_at": "2027-01-02T00:42:22.949459+09:00",
   "window": "2026-12-26..2027-01-05",
   "channels": 58,
   "unique_fingerprints": 8674,
@@ -34,12 +34,12 @@
       "dedup_dropped": 0,
       "lang": "id",
       "unique_fingerprints": 8674,
-      "cache_hits": 8573,
-      "newly_translated": 101,
+      "cache_hits": 8674,
+      "newly_translated": 0,
       "pending": 0,
       "done": 8674,
       "percent": 100.0,
-      "api_calls": 192,
+      "api_calls": 0,
       "stopped_reason": ""
     },
     "ja": {
